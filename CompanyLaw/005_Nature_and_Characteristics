@@ -33,17 +33,15 @@ Nature
 ArtCo CitCom LimitPer SueTran
 
 Company ->
-  Com (association/
-       common economic benefit)
+  Com (association/ common economic benefit)
   panier (bread)
 
 2013, Companies Act
   CoI.51.g:environment law
   CoI.253:Implementation of
     International Laws
-  Pressure from international
-    community also responsible for
-    enactment
+  Pressure from international community also
+    responsible for enactment
   E-signature
   E-commerce
   Types of company
