@@ -1,0 +1,8 @@
+texmaker &
+
+image to pdf
+run handwritten.tex
+  should get handwritten.pdf
+
+merge specific pages in pdf
+next, run handNonline.tex
