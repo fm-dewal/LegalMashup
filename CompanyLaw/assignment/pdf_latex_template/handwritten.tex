@@ -1,0 +1,40 @@
+\documentclass{article}
+
+\RequirePackage{graphicx}
+
+\usepackage[portrait, margin=0mm]{geometry}
+\usepackage{pgffor}
+\usepackage[utf8]{inputenc}
+
+\def\assignimages {
+  "../images/20250312_091854.jpg",
+  "../images/20250312_091905.jpg",
+  "../images/20250312_091917.jpg",
+  "../images/20250312_091925.jpg",
+  "../images/20250312_091932.jpg",
+  "../images/20250312_091940.jpg",
+  "../images/20250312_091949.jpg",
+  "../images/20250312_091957.jpg",
+  "../images/20250312_092008.jpg",
+  "../images/20250312_092016.jpg",
+  "../images/20250312_092026.jpg",
+  "../images/20250312_092040.jpg",
+  "../images/20250312_092049.jpg",
+  "../images/20250312_092057.jpg",
+  "../images/20250312_092109.jpg",
+  "../images/20250312_092120.jpg"
+}
+
+\begin{document}
+\foreach \n in \assignimages{
+      \begin{figure}[htp]
+            \includegraphics[width=1.3\columnwidth, angle=270]{\n}
+      \end{figure}
+
+   \newpage
+}
+
+\newpage
+
+
+\end{document}

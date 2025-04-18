@@ -1,0 +1,28 @@
+\documentclass{article}
+
+\RequirePackage{graphicx}
+
+\usepackage[portrait, margin=0mm]{geometry}
+\usepackage{pgffor}
+\usepackage[utf8]{inputenc}
+\usepackage{pdfpages}
+
+\def\mergepdfs {
+  "../BarnedBankingCompany.pdf",
+  "../AndhraPrabha.pdf",
+  "../GaimanMentalHealth.pdf",
+  "../kLeelaKumarGoI.pdf",
+  "../salim_akbarali_nanji.pdf"
+}
+
+\begin{document}
+\includepdf[pages=-]{./hand_written.pdf}
+\foreach \n in \mergepdfs{
+      \includepdf[pages=1]{\n}
+   \newpage
+}
+
+\newpage
+
+
+\end{document}
