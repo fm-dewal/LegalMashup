@@ -2,6 +2,7 @@ For Tex
 *.log
 *.aux
 *.gz
+*.orig
 *#
 
 *.pdf
