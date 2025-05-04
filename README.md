@@ -1,2 +1,5 @@
 # WIP_LegalMashup
-A set of notes from study of LLB at the Uttaranchal University
+Study notes for LLB degree
+
+Note: All mistakes (of law or facts) herein in these
+are of the author's.
