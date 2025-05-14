@@ -99,6 +99,7 @@ sec 8: Rules of succession
   class II: shadowed within the list
   agnate  : male led relationship chart s2(a)
   cognate : a female lined relationship char s2(c)
+  see Schedule
 
 sec 9: Order of succession among heirs in the
   Schedule
@@ -236,3 +237,50 @@ sec 30 Testamentary succession
      v Narzeem Khalid Qureshi       BOM
   class 1 heir allowed
   class 2 heir not allowed
+
+----------------------------------------------------
+Schedule (section 8: Hindu succession Act)
+pds: predeceased-son
+pdd: predeceased-daughter
+
+
+Class I heirs
+  self(
+      mother,
+      son,
+      daughter,
+      widow
+      pds(son,
+          daughter,
+          widow,
+          pds(son, daughter, widow),
+          pdd(daughter),
+        )
+      pdd(son,
+          daughter,
+          pds(daughter),
+          pdd(son, daughter),
+        )
+  )
+
+Class II heirs
+  Father
+
+  son(daughter(son, daughter)), brother, sister
+
+  daughter(son(son, daughter),
+           daughter(son, daughter))
+
+  brother(son, daughter), sister(son, daughter)
+
+  Father(father, mother)
+
+  Father(widow), brother(widow)
+
+  Father(brother,sister)
+
+  Mother(father, mother)
+
+  Mother(brother, sister)
+Explanation: brother or sister do not include
+references to a brother or sister by uterine blood
