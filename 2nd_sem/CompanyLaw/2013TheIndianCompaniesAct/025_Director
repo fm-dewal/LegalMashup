@@ -1,7 +1,7 @@
 2013CA.2.34: Director
        2.10: Board of Directors
        2.69: Promoter
-       0164:
+       0164: disqualifications for director
 
 Introduction
   Need of Director
@@ -16,18 +16,18 @@ Responsibilities:
 3. To guide
 4. Strategies
 
-164:Qualifications
-a) Age
-b) Contract
-c) DSC and DIN
-d) Insolvency
-e) Criminal charge
-f) Nationality
-g) Soundness
-h) Natural person
-i) AoA
+Qualifications
+(a) Age
+(b) Contract
+(c) DSC and DIN
+(d) Insolvency
+(e) Criminal charge
+(f) Nationality
+(g) Soundness
+(h) Natural person
+(i) AoA
 
-Disqualifications
+164:Disqualifications
 1. Failure in submission of Financial Statement
 2. No DIN
 3. Debt or Dividend
@@ -70,7 +70,7 @@ Responsibilities (BoD):
 4. Define strategies - prepare for uncertainty,
   future aspects
 
-164: Qualifications
+Qualifications
 1.age of majority: 18+
   minor not entitled to be Director
 2.contract: must sign to abide by all rules and

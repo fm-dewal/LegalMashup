@@ -7,7 +7,7 @@ By Security
    - Mortgage
    - Fixed or Floating
   Unsecured Debenture
-   - No security
+   - No security - company's creditworthiness
    - Dissolution
 
 By Tenure
@@ -28,7 +28,7 @@ Rate of Interest
 
   ============================================
 company:
-  debenture is kind of a loan
+  debenture is a kind of loan
   security pawned by company for raising funds
   evidence of debt of the company
   may also include stocks
@@ -82,3 +82,10 @@ Bearer: company does not maintain records
   legacy compatibility - obsolete
 
 Rate of Interest: Specific and Zero coupon rate
+ zero-coupon bond is a bond that doesn't pay
+ periodic interest (coupons) during its lifespan.
+ Instead, investors purchase it at a discount to its
+ face value and receive the full face value at
+ maturity, with the difference between the purchase
+ price and the face value being the return on
+ investment.
