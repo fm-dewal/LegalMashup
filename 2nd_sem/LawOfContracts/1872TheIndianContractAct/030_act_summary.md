@@ -1,295 +1,185 @@
-The Indian Contract Act, 1872
-  Drafted: April 25, 1872
-  Enacted: September 01, 1872
+# The Indian Contract Act, 1872
+Drafted: April 25, 1872 \
+Enacted: September 01, 1872
 
-Preamble - uddeshika
+## Preamble - uddeshika
 To define and amend law relating to contracts
 
-Preliminary
-  1. Scope and extent
-    whole of India
+## Preliminary
+1. Scope and extent - whole of India \
+no effect on custom and usage of trade not inconsistent with provisions of this Act
 
-    no effect on custom and usage of trade not
-    inconsistent with provisions of this Act
-  2. Interpretation clause
-    a. proposal
-        person signifies willingness
-        to do or abstain from doing anything
-        with the view to obtain assent of another
-    b. promise, acceptance
-        person signifies assent to a proposal
-    c. promisor, promisee
-        promisor: person signifying willingness
-        promisee: person signifying assent
-    d. consideration
-        desire of the promisor for act or omission
-    e. acceptance
-        promise or set of promises fulfilling the
-        desire of the promisor
-    f. reciprocal promises
-        promise to fulfil the desire of the promisor
-    g. void agreements
-        not enforceable by law
-    h. contract
-        agreements enforceable by law
-    i. voidable contract
-        agreement not enforceable by law by any of
-        the party to the contract
-    j. contract when void
-        agreement when ceases to be enforceable
-* Kedarnath Bhattacharji v Gorie Mohomed
-  consideration
-  suit would lie for the recovery of the promised
-  subscription where on the faith of the promisee,
-  the proposer entered into a contract with a
-  contractor
-(1886) ILR 14 Cal 64
-* Chidambaram v PS Renga
-  The consideration should be something which not
-  only the parties regard by the law can also regard
-  as having some value.
+### Interpretation clause
+Keyword|Meaning
+:--|:--
+a. proposal|person signifies **willingness** to do or abstain from doing anything with the view to obtain **assent** of another
+b. promise, acceptance|person signifies **assent** to a proposal
+c. promisor, promisee|promisor: person signifying willingness<br>promisee: person signifying assent
+d. consideration|desire of the promisor for act or omission
+e. acceptance|promise or set of promises fulfilling the desire of the promisor
+f. reciprocal promises|promise to fulfil the desire of the promisor
+g. void agreements|not enforceable by law
+h. contract|agreements enforceable by law
+i. voidable contract|agreement not enforceable by law by any of the party to the contract
+j. contract when void|agreement when ceases to be enforceable
+|
 
-  It must be real and not illusory, whether adequate
-  or not.
-AIR 1965 SC 193
+### Kedarnath Bhattacharji v Gorie Mohomed, (1886) ILR 14 Cal 64
+**consideration**: suit would lie for the recovery of the promised subscription where on the faith of the promisee, the proposer entered into a contract with a contractor
 
-----------------------------------------------------
-Chapter I: proposals, communication, acceptance
-revocation
-3. communication
-  subject matter
-    i   proposals
-    ii  acceptance of proposals
-    iii revocation of proposals
-    iv  revocation of acceptances
-  modes
+### Chidambaram v PS Renga, AIR 1965 SC 193
+The consideration should be something which not only the parties regard by the law can also regard as having some value.\
+It must be real and not illusory, whether adequate
+or not.
+
+## Chapter I: proposals, communication, acceptance and revocation
+### 3. communication
+#### subject matter
+      i   proposals
+      ii  acceptance of proposals
+      iii revocation of proposals
+      iv  revocation of acceptances
+
+#### modes
     i   action
     ii  omission
     iii intention
     iv  implicit
     v   explicit
-* Felthouse v Bindley
-  An offer is accepted when the acceptance is
-  communicated.
 
-  The communication must be made to the offeror and
-  a communication of acceptance made to a third
-  person creates no contact.
-(1862) 6 LT 157
-* Lalman Shukul v Gauri Dat
-  Though an offer may be made to the whole world, a
-  contract can arise only by acceptance of the offer
+#### Felthouse v Bindley, (1862) 6 LT 157
+An offer is accepted when the acceptance is
+communicated.\
+The communication must be made to the offeror and
+a communication of acceptance made to a third
+person creates no contact.
 
-  The servant tasked to search the boy could not
-  claim as consideration for an offer of reward the
-  finding of the boy.
-(1913) 11 All. L.J. 489
-* Pharmaceutical Society of Great Britain   v
-  Boots Cash Chemists (Southern) Ltd.
+#### Lalman Shukul v Gauri Dat, (1913) 11 All. L.J. 489
+Though an offer may be made to the whole world, a contract can arise only by acceptance of the offer.\
+The servant tasked to search the boy could not claim as consideration for an offer of reward the finding of the boy.
 
-  The exposure of goods by a shopkeeper does not
-  amount to an offer to see. On picking the goods,
-  it is an offer by the customer to buy, and sale is
-  not effected until the buyer's offer price is
-  accepted by the shopkeeper.
-(1952) 2 QB 795
-* Bhagwan Das Goverdhan Das Kedia           v
-  Girdhari Lal & Co.
+#### Pharmaceutical Society of Great Britain v Boots Cash Chemists (Southern) Ltd., (1952) 2 QB 795
+The exposure of goods by a shopkeeper does not amount to an offer to see. On picking the goods, it is an offer by the customer to buy, and sale is not effected until the buyer's offer price is accepted by the shopkeeper.
 
-  A mere making of an offer does not form part of
-  the cause of action for damages for breach of
-  contract which has resulted from the acceptance of
-  the offer.
+#### Bhagwan Das Goverdhan Das Kedia v Girdhari Lal & Co., AIR 1966 SC 543
+A mere making of an offer does not form part of the cause of action for damages for breach of contract which has resulted from the acceptance of the offer. \
+Ordinarily it is the acceptance of the offer and intimation of that acceptance which results in a contract.
 
-  Ordinarily it is the acceptance of the offer and
-  intimation of that acceptance which results in a
-  contract.
-AIR 1966 SC 543
+### 4. communication when complete
+||||
+|:-|:-|:-|
+proposal||when it comes to the knowledge of the acceptor
+acceptance
+||against the proposer|when transmitted and out of power of the acceptor
+||against the acceptor|when it comes to the knowledge of the proposer
+revocation
+||against the person who makes it|when transmitted and out of power of the person who made it
+||against the person to whom it is made|when it comes to the knowledge of that person
+|
+#### Illustration
+##### A proposes, by letter, to sell a house to B at a certain price.
+The communication is complete when B receives the letter
 
-4. communication when complete
-  proposal: when it comes to the knowledge of the
-    acceptor
-  acceptance
-    against the proposer: when transmitted and out
-      of power of the acceptor
-    against the acceptor: when it comes to the
-      knowledge of the proposer
-  revocation
-    against the person who makes it: when
-      transmitted and out of power of the person who
-      made it
-    against the person to whom it is made: when it
-      comes to the knowledge of that person
-* Illustration
-  (a) A proposes, by letter, to sell a house to B
-  at a certain price.
-    The communication is complete when B receives
-    the letter
-  (b) B accepts A's proposal by a letter sent by
-  post
-    The communication of the acceptance is complete,
-      as against A when the letter is posted
-      as against B when the letter is received by A
-  (c.1) A revokes his proposal by a telegram
-    The revocation is complete
-      as against A when the telegram is dispatched
-      as against B when B receives the telegram
-  (c.2) B revokes his acceptance by telegram
-    as against B when the telegram is dispatched
-    as against A when the telegram reaches A
-* Carlil v Carbolic Smoke Ball Co.
-  A notification of acceptance is required for the
-  benefit of the person making the offer
+##### B accepts A's proposal by a letter sent by post.
+|||
+:-|:-
+The communication of the acceptance is complete,|
+as against A|when the letter is posted
+as against B|when the letter is received by A
+|
 
-  The person who is making the offer may dispense
-  with notice to himself if he thinks it is
-  desirable to do so
+##### A revokes his proposal by a telegram.
+|||
+:-|:-
+The revocation is complete|
+as against A|when the telegram is dispatched
+as against B|when B receives the telegram
+|
 
-  Where the person in an offer made by him to
-  another person expressly or impliedly, intimates a
-  particular mode of acceptance as sufficient to
-  make the bargain binding, it is only necessary for
-  the other person to whom such offer is made to
-  follow the indicated mode of acceptance
+##### B revokes his acceptance by telegram
+|||
+:-|:-
+The revocation is complete|
+as against B|when the telegram is dispatched
+as against A|when the telegram reaches A
+|
 
-  if the person making the offer expressly or
-  impliedly intimates in his offer that it will be
-  sufficient to act on the proposal without
-  communicating the acceptance of it to himself,
-  performance of the condition is a sufficient
-  acceptance without notification
-(1893) 1 QBD 256
-* Entores Ltd. v Miles Far East Corporation
-  Where an offer is made by a method of
-  instantaneous communication like telex,
+#### Carlil v Carbolic Smoke Ball Co., (1893) 1 QBD 256
+A notification of acceptance is required for the benefit of the person making the offer\
+The person who is making the offer may dispense with notice to himself if he thinks it is desirable to do so\
+Where the person in an offer made by him to another person expressly or impliedly, intimates a particular mode of acceptance as sufficient to make the bargain binding, it is only necessary for the other person to whom such offer is made to follow the indicated mode of acceptance\
+if the person making the offer expressly or impliedly intimates in his offer that it will be sufficient to act on the proposal without communicating the acceptance of it to himself, performance of the condition is a sufficient acceptance without notification
+#### Entores Ltd. v Miles Far East Corporation, (1955) 3 WLR 48
+Where an offer is made by a method of instantaneous communication like telex, \
+the contact is only complete when the acceptance is received by the offerer,\
+and the contract is made at the place where the acceptance is received.
 
-  the contact is only complete when the acceptance
-  is received by the offerer,
 
-  and the contract is made at the place where the
-  acceptance is received.
-(1955) 3 WLR 48
+### 5. revocation of proposals and acceptance
+|||
+:-|:-
+as against the proposer|proposal may be revoked before complete communication of its acceptance
+as against the acceptor|acceptance may be revoked before complete communication of acceptance
+|
+#### Illustration
+1. A proposes, by a letter sent by post, to sell his house to B
+1. B accepts the proposal by a letter sent by post
+1. A may revoke his proposal any time before or at the moment when B posts his letter of acceptance, but not afterwards.
+1. B may revoke his acceptance at any time before or at the moment when the letter communicating the acceptance reaches A, but not afterwards.
 
-5. revocation of proposals and acceptance
-  as against the proposer: proposal may be revoked
-    before complete communication of its acceptance
-  as against the acceptor: acceptance may be revoked
-    before complete communication of acceptance
-* Illustration
-  A proposes, by a letter sent by post, to sell his
-  house to B
-  B accepts the proposal by a letter sent by post
-  A may revoke his proposal any time before or at
-  the moment when B posts his letter of acceptance,
-  but not afterwards.
-  B may revoke his acceptance at any time before or
-  at the moment when the letter communicating the
-  acceptance reaches A, but not afterwards.
+### 6. revocation how made
+1. communication of notice of revocation by proposer
+1. lapse of time, reasonable or as prescribed in the offer, of the acceptance of the proposal
+1. failure to fulfill condition precedent to acceptance
+1. death or insanity of proposal, if the fact is known before the complete communication of acceptance
+#### Airfred Schonlank v Muthurayna Chetty, (1892) 2 Mad LJ 57
+Where an offer gives the offeror an option to accept within a fixed period, it may be withdrawn even before the expiry of that period unless there is some consideration for keeping it open.
 
-6. revocation how made
-  (1) communication of notice of revocation by
-    proposer
-  (2) lapse of time, reasonable or as prescribed in
-    the offer, of the acceptance of the proposal
-  (3) failure to fulfill condition precedent to
-    acceptance
-  (4) death or insanity of proposal, if the fact is
-    known before the complete communication of
-    acceptance
-* Airfred Schonlank v Muthurayna Chetty
-  Where an offer gives the offeror an option to
-  accept within a fixed period, it may be withdrawn
-  even before the expiry of that period unless there
-  is some consideration for keeping it open
-(1892) 2 Mad LJ 57
+### 7. consensus ad idem
+1. acceptance must be absolute and unqualified
+1.
+    1. expressed in some usual and acceptable manner
+    1. as prescribed and insisted upon
 
-7. consensus ad idem
-  (1) acceptance must be absolute and unqualified
-  (2) i.  expressed in some usual and acceptable
-            manner
-      ii. as prescribed and insisted upon
-* Dickinson v Dodds
-  The rule of law is that a mere offer to sell
-  property, which can be withdrawn at any time, and
-  which is made dependant on the acceptance of the
-  person to whom it is made, is a mere nudum pactum.
+#### Dickinson v Dodds, 1876 Ch. D. 462
+The rule of law is that a mere offer to sell property, which can be withdrawn at any time, and which is made dependant on the acceptance of the person to whom it is made, is a mere nudum pactum.\
+The person to whom, the offer has been made, cannot, by acceptance make a binding contract after he knows that the person who has made the offer has sold the property to someone else.
 
-  The person to whom, the offer has been made,
-  cannot, by acceptance make a binding contract
-  after he knows that the person who has made the
-  offer has sold the property to someone else.
-1876 Ch. D. 462
-* Haji Mohd Haji Jiva v E Spinner
-  An acceptance with a variation is no acceptance;
-  it is simply a counter proposal which must be
-  accepted by the original proposer before a
-  contract is made
-(1900) 24 Bom 510
-* Hardiwar Singh v Begum Sumbrui
-  When the acceptor puts in a new condition while
-  accepting, the contract already signed by the
-  proposer is not complete until the proposer
-  accepted the condition
-AIR 1972 SC 1942
-* Rakesh Kumar Dinesh Kumar         v
-  UG Hotels and Resort Ltd
+#### Haji Mohd Haji Jiva v E Spinner, (1900) 24 Bom 510
+An acceptance with a variation is no acceptance; it is simply a counter proposal which must be accepted by the original proposer before a contract is made
 
-  The acceptance of a promise can be in express
-  terms and can be in implied terms.
+#### Hardiwar Singh v Begum Sumbrui, AIR 1972 SC 1942
+When the acceptor puts in a new condition while accepting, the contract already signed by the proposer is not complete until the proposer accepted the condition
 
-  Conduct of the parties showed that plaintiff had
-  impliedly accepted offer and received part of the
-  amount
-AIR 2006 HP 135
+#### Rakesh Kumar Dinesh Kumar v UG Hotels and Resort Ltd, AIR 2006 HP 135
+The acceptance of a promise can be in express terms and can be in implied terms.\
+Conduct of the parties showed that plaintiff had impliedly accepted offer and received part of the amount.
 
-8. acceptance by performing conditions, or receiving
-consideration
-* Carlil v Carbolic Smoke Ball Co.
-  The defendant company advertised that they would
-  pay 1000 pounds to any person who used their
-  carbolic smoke ball for a certain time and yet
-  contracted influenza.
+### 8. acceptance by performing conditions, or receiving consideration
 
-  The plaintiff purchased the medicine, used it for
-  the stated time but contracted the disease.
+#### Carlil v Carbolic Smoke Ball Co., (1893) 1 QBD 256
+The defendant company advertised that they would pay 1000 pounds to any person who used their carbolic smoke ball for a certain time and yet contracted influenza.\
+The plaintiff purchased the medicine, used it for the stated time but contracted the disease.\
+It was held that the contract was accepted by being acted upon, that the defendant had not stipulated for any communication of acceptance and therefore the plaintiff was entitled to recover the amount.
 
-  It was held that the contract was accepted by
-  being acted upon, that the defendant had not
-  stipulated for any communication of acceptance and
-  therefore the plaintiff was entitled to recover
-  the amount.
-(1893) 1 QBD 256
-
-9. proposal or promise: express and implied
+### 9. proposal or promise: express and implied
   express: made in words
   implied: made otherwise than in words
-* State of Maharashtra v Saifuddin M Saifi
-                                  Mujjaffarali
-  It is a fundamental principle of law that the
-  court should not make a contract for the parties.
 
-  A contract implied in fact requires meeting of
-  mind.
+#### State of Maharashtra v Saifuddin Mujjaffarali Saifi, AIR 1994 Bom 48
+It is a fundamental principle of law that the court should not make a contract for the parties.\
+A contract implied in fact requires meeting of mind.\
+The court should refuse to read an implied term into a contract which is silent on the point or did not clearly indicate the nature of the term.\
+However, when the stipulations are clear and in contemplation of the parties or which necessarily arise out of the contract between the parties, they will be implied.
 
-  The court should refuse to read an implied term
-  into a contract which is silent on the point or
-  did not clearly indicate the nature of the term.
+## Chapter II: agreements and contracts: valid, voidable, void
+### 10. all agreements are contracts if
+    i    by free consent
+    ii   by parties competent to consent
+    iii  for lawful consideration
+    iv   with lawful object
+    v    not expressly declared void
 
-  However, when the stipulations are clear and in
-  contemplation of the parties or
-  which necessarily arise out of the contract
-  between the parties, they will be implied.
-AIR 1994 Bom 48
-
-----------------------------------------------------
-Chapter II: agreements and contracts: valid,
-voidable, void
-10. all agreements are contracts if
-  i    by free consent
-  ii   by parties competent to consent
-  iii  for lawful consideration
-  iv   with lawful object
-  v    not expressly declared void
   and as need be or required by law
   vi   in writing
   vii  in the present of witness
