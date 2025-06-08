@@ -1,6 +1,7 @@
 {
   "files.associations": {
-    "*": "plain text"
+    "*.md": "markdown",
+    "*": "plain text",
   },
   "editor.tabSize": 2,
   "editor.rulers": [

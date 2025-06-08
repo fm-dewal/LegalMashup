@@ -6,10 +6,11 @@ Enacted: September 01, 1872
 To define and amend law relating to contracts
 
 ## Preliminary
-1. Scope and extent - whole of India \
+### 1. Scope and extent
+whole of India\
 no effect on custom and usage of trade not inconsistent with provisions of this Act
 
-### Interpretation clause
+### 2.Interpretation clause
 Keyword|Meaning
 :--|:--
 a. proposal|person signifies **willingness** to do or abstain from doing anything with the view to obtain **assent** of another
@@ -22,7 +23,6 @@ g. void agreements|not enforceable by law
 h. contract|agreements enforceable by law
 i. voidable contract|agreement not enforceable by law by any of the party to the contract
 j. contract when void|agreement when ceases to be enforceable
-|
 
 ### Kedarnath Bhattacharji v Gorie Mohomed, (1886) ILR 14 Cal 64
 **consideration**: suit would lie for the recovery of the promised subscription where on the faith of the promisee, the proposer entered into a contract with a contractor
@@ -35,10 +35,10 @@ or not.
 ## Chapter I: proposals, communication, acceptance and revocation
 ### 3. communication
 #### subject matter
-      i   proposals
-      ii  acceptance of proposals
-      iii revocation of proposals
-      iv  revocation of acceptances
+    i   proposals
+    ii  acceptance of proposals
+    iii revocation of proposals
+    iv  revocation of acceptances
 
 #### modes
     i   action
@@ -75,7 +75,7 @@ acceptance
 revocation
 ||against the person who makes it|when transmitted and out of power of the person who made it
 ||against the person to whom it is made|when it comes to the knowledge of that person
-|
+
 #### Illustration
 ##### A proposes, by letter, to sell a house to B at a certain price.
 The communication is complete when B receives the letter
@@ -120,7 +120,8 @@ and the contract is made at the place where the acceptance is received.
 :-|:-
 as against the proposer|proposal may be revoked before complete communication of its acceptance
 as against the acceptor|acceptance may be revoked before complete communication of acceptance
-|
+
+
 #### Illustration
 1. A proposes, by a letter sent by post, to sell his house to B
 1. B accepts the proposal by a letter sent by post
