@@ -2,7 +2,7 @@
 # L-169
 ## Faras Mohan Dewal, Prof. Sachin Kumar
 
-Ritu Raj Bhowal
+Rituraj Bhowal
 
 ----------------------------------------------------
 ## Subject : ARTIFICIAL INTELLIGENCE AND LAW
