@@ -2,6 +2,8 @@
 # L-115
 ## Faras Mohan Dewal, Dr. Khaleeq Ahmad
 
+BN Tripathi, Paranjape
+
 ----------------------------------------------------
 #### Programme:      LL.B. (Hons.)
 #### Programme Code: 14
