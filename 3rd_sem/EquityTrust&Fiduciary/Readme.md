@@ -6,6 +6,8 @@ Dr. Ambar Shrivastava
   LLB/LLM: BHU
   Faculty since 2014
 
+GP Singh
+
 ----------------------------------------------------
 #### Programme:      LL.B. (Hons.)
 #### Programme Code: 14
