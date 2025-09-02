@@ -5,6 +5,9 @@
 Dr. Ambar Shrivastava
   LLB/LLM: BHU
   Faculty since 2014
+Notes:
+1. Marginal Note/Node of a Section
+    - the key phrase/word
 
 GP Singh
 
