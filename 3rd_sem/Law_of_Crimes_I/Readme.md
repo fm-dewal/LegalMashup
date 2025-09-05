@@ -29,7 +29,7 @@ Samsarodha
 5. Constructive Liability ,
 6. Common Intention ,
 7. Common Object ,
-8. Preliminary Offenses or Inchoate Offense ,
+8. Preliminary offences or Inchoate offence ,
 9. Abetment ,
 10. Attempt ,
 11. Criminal Conspiracy ,
@@ -64,7 +64,7 @@ Samsarodha
 9. Assault ,
 10. Kidnapping, Abduction and Trafficking of Persons ,
 11. Offences against the child,
-12. Sexual Offences : Rape, Sexual Intercourse employing deceitful means and Gang Rape, Offense relating to marriage-Dowry Death, Bigamy, causing miscarriage,  Criminal force and assault against woman. ,
+12. Sexual Offences : Rape, Sexual Intercourse employing deceitful means and Gang Rape, offence relating to marriage-Dowry Death, Bigamy, causing miscarriage,  Criminal force and assault against woman. ,
 13. Organised Crime, Petty Organized Crime, Terrorist Act,
 
 ## UNIT-4 Offences Against Property & Reputation

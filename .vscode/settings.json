@@ -10,5 +10,10 @@
   "cSpell.words": [
     "Sapinda",
     "vires"
-  ]
+  ],
+  "files.insertFinalNewline": true,
+  "files.trimFinalNewlines": true,
+  "notebook.insertFinalNewline": true,
+  "files.trimTrailingWhitespace": true,
+  "cSpell.language": "en,en-GB",
 }
