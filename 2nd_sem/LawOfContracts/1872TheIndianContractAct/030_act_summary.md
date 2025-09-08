@@ -303,12 +303,12 @@ AIR 1949 Bom 215
     Calcutta
   A has employed coercion, although his act is not
     an offence by the law of England, and although
-    section 351 of the BNS was not in force at the
+    §351 of the BNS was not in force at the
     time when or place where the act was done
   ??Does this mean retrospective application of law?
 * Chikam Amiraju v Chikam Seshamma
   The threat to suicide amounts to coercion within
-  section 15
+  §15
 (1912) 16 IC 344
 
 16. Undue influence
@@ -333,7 +333,7 @@ AIR 1949 Bom 215
     unconscionable
     the burden of proof shall be upon the person in
     a position to dominate the will of the other
-     - not to have effect on section 114 of BSA
+     - not to have effect on §114 of BSA
 * Illustration
   (a) A having advanced money to his son B, during
     his minority, upon B's coming to age obtains,
@@ -611,16 +611,16 @@ AIR 1990 All 47
   shall not under no liability for any damages to
   the passengers, is valid and it legally excludes
   all liability for negligence and such clause
-  cannot be held bad under section 23 of Act.
+  cannot be held bad under §23 of Act.
 AIR 1965 Cal 252
 * Nutan Kumar v IInd Additional District Judge,Banda
-  The term 'law' in section 23 must be understood in
+  The term 'law' in §23 must be understood in
   the sense of the term explained in the Art. 13(3)
   of the Constitution.
 
   While the term 'object' unlike the term
   'consideration' has not been defined in the
-  section 2 of the Act, but has been held to mean as
+  §2 of the Act, but has been held to mean as
   'purpose' or 'design' of the contract.
 
   The appellation 'void' in relation to a juristic
@@ -680,7 +680,7 @@ AIR 1992 SC 248
         which the creditor might have enforced but
         for the law of the limitation of suits
 * Explanation
-  (1) nothing in this section shall affect the
+  (1) nothing in this §shall affect the
     validity, as between the donor and donee, of any
     gift actually made
   (2) an agreement to which the consent of the
@@ -785,7 +785,7 @@ AIR 1957 Ori 125
   It has been held that it is not open to the
   parties by agreement to confer jurisdiction on any
   court which it did not otherwise possess under
-  section 20 of Code of Civil Procedure
+  §20 of Code of Civil Procedure
 AIR 1992 SC 1514
 
 29. Agreement void, the meaning of which is neither
@@ -816,14 +816,14 @@ AIR 1992 SC 1514
     any game or other uncertain event on which any
     wager is made
 * Exception
-  Certain prizes for horse racing: section not to
+  Certain prizes for horse racing: §not to
     deem unlawful an subscription or contribution,
     or agreement to subscribe or contribute,
     made or entered into for or toward any plate,
       prize or sum of money
     of the value of amount of 500 or upwards
     as reward to the winner(s) of any horse reaches
-  Nothing in this section shall be deemed to
+  Nothing in this §shall be deemed to
     legalize any transaction connected with horse
     racing, to which provisions of s297 of BNS apply
 * Narayana Ayyangar v KV Ambalam
@@ -1098,7 +1098,7 @@ AIR 2000 HP 108
   promisors must bear the loss arising from such
   default in equal shares.
 * Explanation
-  Nothing in this section shall
+  Nothing in this §shall
   i  prevent a surety from recovering, from his
       principal, payments made by the the surety on
       behalf of the principal, or
@@ -1126,7 +1126,7 @@ AIR 2000 HP 108
   survivors, and after the death of the last
   survivor, with the representatives of all jointly
 * Exception
-  Government Securities: Section 45 of Public Debt
+  Government Securities: §45 of Public Debt
     Act, 1944
 * Illustration
   A, in consideration of money lent to him by B & C,
@@ -1389,7 +1389,7 @@ AIR 1967 SC 868
     could not prevent, unlawful,
   becomes void when the act becomes impossible or
     unlawful
-  Ref: Section 65
+  Ref: §65
 
   when one person has promised to do something which
   he knew, or, with reasonable diligence, might have
@@ -1431,7 +1431,7 @@ AIR 1967 SC 868
 (1863) 3 B & S. 826
 * Satyabrata Ghose v Mungneeram Bangur & Co.
   It is not permissible for the courts to travel
-  outside the provisions of the section and import
+  outside the provisions of the §and import
   the principles of English law de hors the
   statutory provisions.
 
@@ -1439,7 +1439,7 @@ AIR 1967 SC 868
   part of law of discharge of contract by reason of
   supervening impossibility or illegality of the act
   agreed to be done and hence comes within the
-  purview of section 56
+  purview of §56
 AIR 1954 SC 44
 
 57. where persons reciprocally promise, firstly to
@@ -1564,7 +1564,7 @@ AIR 2016 SC 3974
       C pays to B 1,000 rupees, and B accepts them,
         in satisfaction of his claim on A.
       This payment is a discharge of the whole claim
-        section 41
+        §41
   (d) A owes B, under a contract, a sum of money,
       the amount of which has not been ascertained.
       A, without ascertaining the amount, gives to B
@@ -1581,7 +1581,7 @@ AIR 2016 SC 3974
       Payment to B of 1,000 rupees is a discharge of
         B's demand.
 * Mohiribibee v Dharmodas Ghose
-  Section 65 starts from the basis of there being an
+  §65 starts from the basis of there being an
   arrangement or contract between competent parties
   and has no application to a case in which there
   never was, and never could have been any contract,
@@ -1708,7 +1708,7 @@ Chapter V: Quasi-contracts
 * Exception
     The property of a Government ward in Madhya
     Pradesh is not liable under this section
-      C.P Court of Wards Act, 1899, section 31(I)
+      C.P Court of Wards Act, 1899, §31(I)
 * Illustration
   (a) A supplies B, a lunatic,
     with necessaries suitable to his condition in
@@ -1738,7 +1738,7 @@ Chapter V: Quasi-contracts
 * Jagpatiraju v Sadnusannama
   Where a person is jointly liable with other to pay
   , a payment by him of the other's share would not
-  give him a right of recovery under section 69
+  give him a right of recovery under §69
 AIR 1916 Mad 980
 
 70. Where a person lawfully does anything for
@@ -1765,7 +1765,7 @@ AIR 1916 Mad 980
   claims compensation under an oral agreement
   which he is not able to prove,
   he would still be
-  entitled to compensation under section 70
+  entitled to compensation under §70
 (1961) 3 SCR 663
 * State of West Bengal v BK Mondal
   Where a claim for compensation is made under s70,
@@ -2297,4 +2297,4 @@ AIR 1993 SC 1934
     of the thing bailed,
     if he has taken
     the amount of care of it
-    described in section 151.
+    described in §151.

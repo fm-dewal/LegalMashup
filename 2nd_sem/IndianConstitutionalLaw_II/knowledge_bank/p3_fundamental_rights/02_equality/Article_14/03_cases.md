@@ -44,7 +44,7 @@ arbitrary and violative of CoI.14
 
 ## 1983, Mithu v State of Punjab
 The court stuck down the provision of mandatory
-death penalty under Section 303 of the IPC as
+death penalty under §303 of the IPC as
 unconstitutional on the grounds that the
 classification between
 persons who commit murders whilst under the
