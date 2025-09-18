@@ -16,12 +16,16 @@
     "poenitentiae",
     "Sanhita",
     "Sapinda",
+    "Savigny",
     "TICA",
-    "vires"
+    "vires",
+    "Volksgeist"
   ],
   "files.insertFinalNewline": true,
   "files.trimFinalNewlines": true,
   "notebook.insertFinalNewline": true,
   "files.trimTrailingWhitespace": true,
   "cSpell.language": "en,en-GB",
+  "files.autoSave": "afterDelay",
+
 }
