@@ -12,6 +12,14 @@ not done:~~22    assignment (Juris, LoC)~~ \
 not done:~~23    assignment (ETFR, MFL)~~ \
 not done:~~24    assignment (ETFR, MFL)~~ \
 assignments completion rescheduled to EOD 27th :( \
+Assignments due before this weekend:
+  1. Interpretation of Statutes and Principles of Legislation
+  2. Artificial Intelligence and Law
+  3. Muslim Family Law
+  4. Criminal Law
+  5. Special Contract - topic
+  8. Jurisprudence
+
 25    AI&Law: Unit I \
 26    AI&Law: Unit II \
 27    LoC_BNS: Unit I \
@@ -33,3 +41,8 @@ October \
 11    Jurisprudence: Unit I \
 12    Jurisprudence: Unit II \
 exam
+
+Do Assignments:
+5. Special Contract: case study: Oct 15
+6. Banking Law: Oct 15
+7. Equity Law: Oct 15

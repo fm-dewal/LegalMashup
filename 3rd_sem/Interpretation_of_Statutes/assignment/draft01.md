@@ -22,6 +22,8 @@ Lord Chief Justice Tindal observed that the duty of the court is “to expound t
 Lord Esher MR said, “If the words of an Act are clear, you must follow them even though they lead to a manifest absurdity.”
 #### Abhiram Singh v. C.D. Commachen, (2017) 2 SCC 629
 The Supreme Court of India reiterated the primacy of plain meaning where statutory words are unambiguous.
+#### Vishaka v State of Rajasthan
+The Supreme Court interpreted Sexual Harassment at the Workplace as a violation of the Fundamental Rights of Equality (art. 14 & 15), Right to Livelihood (art 19(1)(g)) and Right to Life with Dignity (Art 21). Due to legislative vacuum, the Supreme Court constructed a new law - The Vishaka Guidelines - under Article 141, binding all employers. The Court utilized the Convention on the Elimination of All Forms of Discrimination Against Women (CEDAW) to expand the meaning of domestic law. It served as the law until Parliament formally enacted the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013.
 
 ### 2. Construction
 #### Meaning
@@ -47,6 +49,8 @@ The Supreme Court of India held that in construing a statutory provision, courts
 The Court stated that construction is used where plain interpretation would defeat the purpose of law.
 #### Bengal Immunity Co. v. State of Bihar, AIR 1955 SC 661
 A landmark example of purposive construction where the Supreme Court preferred the interpretation that furthered constitutional objectives.
+#### Tukaram v State of Maharashtra
+The misunderstandings of the Court for the absence of resistance combined with vilification of victim's character and custodial situation led to a heavily criticised judgment. The subsequent outrage formulated the concept of submissive consent and The Criminal Law Amendment Act, 1983.
 
 ### 3. Distinction between Interpretation and Construction
 | Basis | Interpretation | Construction |
@@ -73,7 +77,7 @@ Together, these processes ensure that legal texts are applied in a way that refl
 |Construction|Heydon’s Case (1584); K.P. Varghese v. ITO (1981); State of Punjab v. Ajaib Singh (1953)|Purpose and mischief of statute guide meaning when ambiguity exists.|
 
 ## 2. The modification of literal rule is golden rule. Discuss with the help of decided cases.
-The Golden Rule is a modification of the Literal Rule of statutory interpretation. Literal Rule directs that words must be given their ordinary, natural meaning even if the result is harsh. Golden Rule allows the court to depart from the plain meaning of words to avoid an absurdity, repugnancy, or inconsistency. The Golden Rule is described as a “safety valve” to correct obvious drafting errors or to prevent outcomes that Parliament could not possibly have intended.
+The Golden Rule is a modification of the Literal Rule of statutory interpretation. Literal Rule directs that words must be given their ordinary, natural meaning even if the result is harsh. Literal Rule is the strict construction of Litra Logic. Golden Rule allows the court to depart from the plain meaning of words to avoid an absurdity, repugnancy, or inconsistency. The Golden Rule is described as a “safety valve” to correct obvious drafting errors or to prevent outcomes that Parliament could not possibly have intended. The validity of implementation of the Golden rule can be adjudged by a through study of the chain of judgment comprising of the Orbiter Dictum (something said in the passing) and the Ratio Decidendi (rationale for the decision).
 
 #### Ut res magis valeat quam pereat
 A construction that upholds the law is to be preferred to one that renders it void.
@@ -85,12 +89,12 @@ The Golden Rule operates at two levels:
 2. Broad Sense – Where the words have only one clear meaning but applying it would lead to a wholly unreasonable or unjust result, the court may modify or add words to prevent that result.
 #### Grey v. Pearson (1857) 6 HL Cas 61
 Lord Wensleydale formulated the principle: The grammatical and ordinary sense of the words is to be adhered to, unless that would lead to some absurdity or some repugnance or inconsistency with the rest of the instrument, in which case the grammatical sense may be modified.
-#### Adler v. George \[1964] 2 QB 7
+#### Adler v. George [1964] 2 QB 7
 1. The Official Secrets Act made it an offence to obstruct Her Majesty’s Forces “*in the vicinity of*” a prohibited place.
 2. The accused obstructed inside the prohibited place, not merely in its vicinity.
 3. Literal meaning (“near to but not inside”) would acquit him, which was absurd.
 4. The Court applied the Golden Rule and read “in the vicinity of” to include “inside or near,” convicting the accused.
-#### Re Sigsworth \[1935] Ch 89
+#### Re Sigsworth [1935] Ch 89
 1. A son murdered his mother to inherit her estate under the Administration of Estates Act.
 2. Literal application would allow him to inherit.
 3. Court invoked the Golden Rule to prevent a killer from benefiting from his crime.
@@ -102,6 +106,36 @@ Lord Wensleydale formulated the principle: The grammatical and ordinary sense of
 The Court departed from the literal meaning of the term “property” to prevent confiscation of property that clearly was not intended to be covered.
 #### Indira Nehru Gandhi v. Raj Narain, 1975 Supp SCC 1
 Though largely a constitutional case, the Court highlighted that interpretation must avoid outcomes destructive of basic democratic principles.
+#### Re: Vinay Chandra Mishra
+In the case of criminal contempt of Court, the Supreme Court judgement imbibed that the Rule of Law reigns supreme and not the Rule of Man. The Court held that, Power under CoI.129 is not subject to the Advocates Act, 1961 and the Constitutional power to do complete justice in a matter could no be limited by ordinary Acts. The Court interpreted that the apology letter not a "free and frank admission of the misdemeanor" but was "couched in a sophisticated and garbed language exhibiting more an attempt to justify his conduct"
+#### A. K. Gopalan v. State of Madras (1950)
+The Supreme Court gave a narrow, literal meaning to the phrase "procedure established by law" in Article 21. The Court rejected the contention that "procedure established by law" was synonymous with the American concept of "due process of law," which requires the procedure to be just, fair, and reasonable. The majority also held that Articles 14, 19, and 21 were to be treated as mutually exclusive and operated in 'watertight compartments.' This narrow interpretation was later overruled by the landmark Maneka Gandhi v. Union of India (1978) case.
+#### Maneka Gandhi v UoI (1978)
+The Supreme Court established the "Golden Triangle" rule, holding that fundamental rights under Articles 14 (Equality), 19 (Freedoms), and 21 (Life and Personal Liberty) are not mutually exclusive but are interconnected and must be read together. The court effectively injected the requirement of 'due process of law' into Article 21's 'procedure established by law.'
+#### Ram Avtar v Commissioner, Sales Tax, Akola
+Beetle leaf: taxed: grown in Banaras - tough to grow
+Farmers plead: same as palak, methi - leafy produce
+  pray for similar tax reliefs as vegetables
+Court held: beetle leaf is not a vegetable
+#### State of Maharashtra v Marwanjee Desai (AIR 2002 SC)
+I n this case, the hon'ble Supreme Court gave the observation, the true intent or spirit of the legislation shall be gathered from the language of the Statute.
+#### Gray v Pearson
+In this case, the Court laid down the principle of Golden Rule with observation that this rule will apply only when there is any conflict in the language of the Statute. Where the language is plain and clear, the application of this rule will create absurdity (arth ka anarth)
+#### R v Allen
+In this case, the Court applied the Golden Rule to defining the word marrying and gave the observation that any act as a ceremony is not sufficient to establish marriage. The Court instead of applying literal rule, deviated and applied Golden Rule and held that solemnization of marriage is mandatory to establish marriage.
+#### State of Punjab v Quashal Shah Begum, AIR 1963
+* related: whatsapp message not proper form of delivery of summons
+  court proceedings - summons under Civil Procedure Code - to person - delivered by-hand
+Case: Land issue - summon sent/ not sent - Quashal Shah Begum not knowing of proceeding
+- judgement passed - lekhpal informs of land transferred
+Quashal Shah Begum goes to Court
+- judge had written: issue summons
+- no merely writing enough - delivery and information of delivery by Court
+Supreme Court: quashed entire proceedings - summon not proper
+defence: case had passed limitation period
+  - SC: limitation period to start from the time of summon
+  - no limitation law applicable unless summon is proper
+
 #### Conclusion
 | Aspect      | Literal Rule                        | Golden Rule                       |
 | ----------- | ----------------------------------- | --------------------------------- |
@@ -113,11 +147,23 @@ The Golden Rule stands midway between the Literal Rule (strict adherence to text
 
 
 ## 3. What do you mean by aid to construction? Discuss internal aid and external aid with examples and decided cases
-#### Meaning
+### Meaning
 When courts interpret a statute, they aim to discover the true legislative intent. Sometimes, plain reading of the words is insufficient due to ambiguity, obscurity, or possible absurdity. To resolve these difficulties, courts rely on aids to construction—materials or tools that assist in understanding the statute’s meaning and scope. Aids are generally classified into:
 1. Internal Aids – found within the statute itself.
 2. External Aids – materials outside the statute.
-#### Internal Aids to Construction
+
+### Guidelines for Law Making
+#### The Bengal Immunity Co. Ltd. v. State of Bihar (1955)
+The Supreme Court of India adopted the Mischief Rule of interpretation, originally established in Heydon's Case (1584), which provides key guidelines for interpreting and thus effectively making or applying a law.
+The Court used the Mischief Rule and the Doctrine of Severability to ascertain the true intent and purpose of Article 286 of the Constitution (restrictions on State taxation). The guidelines, as established by the rule and applied in this case, focus on the "spirit" of the law over its literal wording:
+1. What was the Common Law before the Act? (The pre-existing legal position).
+2. What was the Mischief and Defect for which the Law did not provide? (Identifying the flaw or problem the new law intended to correct).
+3. What Remedy has the Lawmaker Resolved and Appointed to Cure the Disease? (Determining the intended solution provided by the new legislation).
+4. The True Reason of the Remedy. (The judge's role is to construe the statute so as to suppress the mischief and advance the remedy).
+#### Mulla Sahakari v State Bank of India, 2005 Maharashtra Law Journal
+In this case the hon'ble Supreme Court held that there is no bar to take the assistance from outer domain (external aid) or aid within the legislation to avoid any conflict arising in the language of the Legislation.
+
+### Internal Aids to Construction
 These are clues inside the Act itself which help to clarify legislative intent.
 
 |Internal Aid|Explanation|Key Cases|
@@ -132,7 +178,9 @@ These are clues inside the Act itself which help to clarify legislative intent.
 |Definition or Interpretation Clauses|Define key terms, often using “means,” “includes,” or “deemed.”|State of Bombay v. Hospital Mazdoor Sabha, AIR 1960 SC 610 – “Industry” interpreted with the help of definition section.|
 |Punctuation|May be looked at when ambiguity exists but is of limited value.|Aswini Kumar Ghose v. Arabinda Bose, AIR 1952 SC 369 – Punctuation may aid interpretation.|
 |Saving & Repeal Clauses|Clarify effect of repeal or saving of rights.|State of Punjab v. Mohar Singh, AIR 1955 SC 84 – Saving clause given effect to preserve rights.|
-#### External Aids to Construction
+|Keywords|Clarify applicability of Law|Chandrimadas v Chairman, Railway Board - Article 21 provides for duty of the State to protect dignity of person of any nationality, unlike Article 19 providing for the freedoms of citizens of India only.|
+
+### External Aids to Construction
 These are materials outside the statute used when internal aids are insufficient.
 
 |External Aid|Explanation|Key Cases|
@@ -146,12 +194,12 @@ These are materials outside the statute used when internal aids are insufficient
 |Foreign Statutes & International Conventions|In case of uniform laws or treaties, foreign decisions may be persuasive.|Gramophone Co. of India v. Birendra Bahadur Pandey, AIR 1984 SC 667 – International law principles used.|
 |Subsequent Legislation|Later amendments may clarify original intent.|CIT v. Sodra Devi, AIR 1957 SC 832 – Later amendment used as interpretative guide.|
 
-#### Key Principles
+### Key Principles
 1. Hierarchy: Courts first look at internal aids; only when ambiguity remains do they resort to external aids.
 2. Limits: Neither internal nor external aids can override clear and unambiguous language of the statute (Expressum facit cessare tacitum).
 3. Purpose: All aids are used to discover legislative intent and to ensure the law is applied ut res magis valeat quam pereat (so that the statute may have effect rather than fail).
 
-#### Conclusion
+### Conclusion
 Aids to construction are indispensable tools of statutory interpretation. Internal aids like titles, preamble, provisos, explanations, and schedules give direct clues from the statute itself. External aids like legislative history, parliamentary debates, committee reports, dictionaries, and judicial precedents provide contextual guidance. Together, they help courts fulfil their primary duty: to give effect to the intention of the legislature, while ensuring that statutes operate justly, coherently, and effectively.
 
 ## 4. The general principle of Law states that the legislation is effective from the date of assent but interpretation lays down exception of retrospective and prospective operation of statute. Discuss with the help of decided cases.
