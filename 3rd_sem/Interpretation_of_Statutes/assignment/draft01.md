@@ -1,11 +1,40 @@
 # Upload to relevant AI also
 1. ChatGPT
+2. Gemini
 
 ## 1. What do you mean by interpretation and construction? Discuss with the help of decided cases.
+### Synopsis
+1. Introduction
+2. Interpretation
+    1. Meaning
+    2. Focus
+    3. Object
+    4. Verba ita sunt intelligenda ut res magis valeat quam pereat
+    5. Expressum facit cessare tacitum
+    6. Case Laws
+        1. Sussex Peerage Case
+        2. R v. Judge of the City of London Court
+        3. Abhiram Singh v. C.D. Commachen
+        4. Vishaka v State of Rajasthan
+3. Construction
+    1. Meaning
+    2. Focus
+    3. Object
+    4. Ut res magis valeat quam pereat
+    5. Ex visceribus actus
+    6. Case Laws
+        1. Heydon’s Case
+        2. K.P. Varghese v. ITO
+        3. State of Punjab v. Ajaib Singh
+        4. Bengal Immunity Co. v. State of Bihar
+        5. Tukaram v State of Maharashtra
+4. Distinction between Interpretation and Construction
+5. Conclusion
 
+### Introduction
 In legal theory and judicial practice, interpretation and construction are two closely related but distinct processes that courts employ when dealing with statutes, contracts, or constitutional provisions. While often used interchangeably in casual usage, they differ in their focus, function, and scope.
 
-### 1. Interpretation
+### Interpretation
 #### Meaning
 Interpretation refers to the process of discovering the true meaning of the words used in a legal text. The court does not add or subtract words but gives them their natural, ordinary, or technical meaning as applicable.
 #### Focus
@@ -25,7 +54,7 @@ The Supreme Court of India reiterated the primacy of plain meaning where statuto
 #### Vishaka v State of Rajasthan
 The Supreme Court interpreted Sexual Harassment at the Workplace as a violation of the Fundamental Rights of Equality (art. 14 & 15), Right to Livelihood (art 19(1)(g)) and Right to Life with Dignity (Art 21). Due to legislative vacuum, the Supreme Court constructed a new law - The Vishaka Guidelines - under Article 141, binding all employers. The Court utilized the Convention on the Elimination of All Forms of Discrimination Against Women (CEDAW) to expand the meaning of domestic law. It served as the law until Parliament formally enacted the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013.
 
-### 2. Construction
+### Construction
 #### Meaning
 Construction goes beyond literal meaning; it is the process of drawing legal conclusions from the words, sometimes by supplementing, modifying, or restricting the language to give effect to legislative or contractual intent.
 #### Focus
@@ -52,7 +81,7 @@ A landmark example of purposive construction where the Supreme Court preferred t
 #### Tukaram v State of Maharashtra
 The misunderstandings of the Court for the absence of resistance combined with vilification of victim's character and custodial situation led to a heavily criticised judgment. The subsequent outrage formulated the concept of submissive consent and The Criminal Law Amendment Act, 1983.
 
-### 3. Distinction between Interpretation and Construction
+### Distinction between Interpretation and Construction
 | Basis | Interpretation | Construction |
 |--|--|--|
 |Nature|Discovering the meaning of words|Drawing conclusions as to legal effect|
@@ -203,12 +232,15 @@ These are materials outside the statute used when internal aids are insufficient
 Aids to construction are indispensable tools of statutory interpretation. Internal aids like titles, preamble, provisos, explanations, and schedules give direct clues from the statute itself. External aids like legislative history, parliamentary debates, committee reports, dictionaries, and judicial precedents provide contextual guidance. Together, they help courts fulfil their primary duty: to give effect to the intention of the legislature, while ensuring that statutes operate justly, coherently, and effectively.
 
 ## 4. The general principle of Law states that the legislation is effective from the date of assent but interpretation lays down exception of retrospective and prospective operation of statute. Discuss with the help of decided cases.
-General Principle: Commencement of Legislation
+### Introduction
+Every State has the right to control every individual on it's territory for which the State legislates the Law to maintain rule of Law. eg. license to own and operate, rules of usage of public places, restriction and licenses for professions such as advocates and doctors, conditions and liabilities of social interactions such as marriage and partnerships and, maternity and paternity leaves for taking care of a fetus or child.
+Law is operated in two kinds:
+1. Prospective    Probation of Offenders Act, 1958
+2. Retrospective  Payment of Gratuity Act, 1972
 
+### General Principle: Commencement of Legislation
 The general rule of statutory interpretation is that a statute comes into force on the date it receives the President’s or Governor’s assent (or on the date specified within the Act itself).
-
 Unless the statute expressly provides otherwise, it is presumed to operate prospectively, i.e., it applies only to future transactions and not to past events.
-
 This presumption flows from the rule of law and the principle of fairness:
 
 Nova constitutio futuris formam imponere debet non praeteritis
@@ -216,67 +248,54 @@ Nova constitutio futuris formam imponere debet non praeteritis
 
 This is because retrospective application may disturb vested rights or impose new liabilities for past conduct.
 
-Exception: Retrospective Operation
+### Exception: Retrospective Operation
 
 Despite the general rule, the legislature is competent to give a statute retrospective effect, but clear intention must be expressed or necessarily implied.
 
-Categories of Retrospective Operation
+### Categories of Retrospective Operation
 
-Express Retrospectivity – When the statute clearly states that it shall operate from a past date.
+1. Express Retrospectivity – When the statute clearly states that it shall operate from a past date.
 
 Example: Tax amendment specifying an earlier effective date.
 
-Implied Retrospectivity – Where the intention is not express but necessarily implied because:
+2. Implied Retrospectivity – Where the intention is not express but necessarily implied because the statute is clarificatory or declaratory, procedural or adjectival in nature. It removes a defect or ambiguity.
 
-The statute is clarificatory or declaratory.
+### Leading Principles from Decided Cases
+|Principle|Leading Case|Ratio Decidendi|
+|--|--|--|
+|Presumption against retrospective effect|Govind Das v. ITO, (1976) 1 SCC 906|Taxing statutes are normally prospective unless there is express language or necessary implication.|
+|Declaratory or clarificatory statutes are retrospective|Zile Singh v. State of Haryana, (2004) 8 SCC 1|An amendment clarifying the legislative intent relates back to the date of the original provision.|
+|Procedural laws are generally retrospective|Hitendra Vishnu Thakur v. State of Maharashtra, (1994) 4 SCC 602|Laws affecting procedure apply to pending actions unless a contrary intention appears.|
+|Penal statutes cannot be retrospective|R v. Prince (1875) LR 2 CCR 154; Art. 20(1) of the Indian Constitution|No person can be punished under a penal law for an act which was not an offence when committed.|
+|Ex post facto tax laws permissible|Jawaharmal v. State of Rajasthan, AIR 1966 SC 764|Taxation statutes can be retrospective if clearly intended by the legislature.|
+|Substantive rights not to be impaired|Keshavan Madhava Menon v. State of Bombay, AIR 1951 SC 128|A new law cannot affect vested substantive rights unless expressly provided.|
 
-It is procedural or adjectival in nature.
-
-It removes a defect or ambiguity.
-
-Leading Principles from Decided Cases
-Principle	Leading Case	Ratio Decidendi
-Presumption against retrospective effect	Govind Das v. ITO, (1976) 1 SCC 906	Taxing statutes are normally prospective unless there is express language or necessary implication.
-Declaratory or clarificatory statutes are retrospective	Zile Singh v. State of Haryana, (2004) 8 SCC 1	An amendment clarifying the legislative intent relates back to the date of the original provision.
-Procedural laws are generally retrospective	Hitendra Vishnu Thakur v. State of Maharashtra, (1994) 4 SCC 602	Laws affecting procedure apply to pending actions unless a contrary intention appears.
-Penal statutes cannot be retrospective	R v. Prince (1875) LR 2 CCR 154; Art. 20(1) of the Indian Constitution	No person can be punished under a penal law for an act which was not an offence when committed.
-Ex post facto tax laws permissible	Jawaharmal v. State of Rajasthan, AIR 1966 SC 764	Taxation statutes can be retrospective if clearly intended by the legislature.
-Substantive rights not to be impaired	Keshavan Madhava Menon v. State of Bombay, AIR 1951 SC 128	A new law cannot affect vested substantive rights unless expressly provided.
-Prospective Overruling (Judicial Doctrine)
-
+### Prospective Overruling (Judicial Doctrine)
 Apart from legislative retrospectivity, Indian courts—especially the Supreme Court—have evolved the doctrine of prospective overruling:
 
-Introduced in Golak Nath v. State of Punjab, AIR 1967 SC 1643.
+#### Golak Nath v. State of Punjab, AIR 1967 SC 1643.
 
 A constitutional decision may declare the law but apply it only to future cases to avoid unsettling past transactions.
 
 Applied in Kesavananda Bharati v. State of Kerala (1973) 4 SCC 225 and Orissa Cement v. State of Orissa, (1991) Supp 1 SCC 430.
 
-Prospective Operation
+### Prospective Operation
 
-A statute is prospective when:
+A statute is prospective when It is silent about retrospective effect, and It affects substantive rights, e.g., property, contract, criminal liability.
 
-It is silent about retrospective effect, and
-
-It affects substantive rights, e.g., property, contract, criminal liability.
-
-Case Illustration
-
-State of Punjab v. Bhajan Kaur, (2008) 12 SCC 112:
+#### State of Punjab v. Bhajan Kaur, (2008) 12 SCC 112:
 Motor Vehicles Act amendment enhancing compensation was held prospective as it affected substantive rights.
 
-Key Distinctions
-Aspect	Prospective	Retrospective
-Application	Future rights & obligations	Past rights & obligations
-Presumption	Favoured unless contrary intention	Requires express or implied intention
-Penal Law	Allowed	Prohibited (Art. 20(1) Constitution)
-Procedural Law	Normal	Often retrospective unless prejudicial
-Conclusion
+### Key Distinctions
+|Aspect|Prospective|Retrospective|
+|--|--|--|
+|Application|Future rights & obligations|Past rights & obligations|
+|Presumption|Favoured unless contrary intention|Requires express or implied intention|
+|Penal Law|Allowed|Prohibited (Art. 20(1) Constitution)
+Procedural Law|Normal|Often retrospective unless prejudicial|
 
-While the general principle is that legislation takes effect from the date of assent and operates prospectively, the legislature may:
+### Conclusion
 
-Expressly provide retrospective operation, or
-
-Courts may interpret a statute as retrospective if it is procedural or clarificatory.
+While the general principle is that legislation takes effect from the date of assent and operates prospectively, the legislature may expressly provide retrospective operation, or Courts may interpret a statute as retrospective if it is procedural or clarificatory.
 
 However, penal statutes and laws affecting vested substantive rights are protected from retrospective application, ensuring the fundamental rule of fairness in legal interpretation.
