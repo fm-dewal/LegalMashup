@@ -66,50 +66,48 @@ In Muslim Law,
 ## Essential Elements of a Valid Nikāh
 The validity of a Muslim marriage depends on certain fundamental elements. Absence of any renders the marriage void (bātil), irregular (fāsid), or invalid.
 1. Proposal (Ijab) and Acceptance (Qubool)
-Definition: A clear proposal (ijab) by one party and an unequivocal acceptance (qubool) by the other, in the same meeting (majlis).
-Mode: May be oral or written, in person or by agent (vakil).
-Timing: Offer and acceptance must be made at the same sitting.
-Abdul Kadir v. Salima: The Allahabad High Court held that Muslim marriage is a contract; thus, free proposal and acceptance are mandatory.
-Mahmood J.’s Opinion: Offer and acceptance must be expressed in clear terms and heard by the witnesses.
+    1. Definition: A clear proposal (ijab) by one party and an unequivocal acceptance (qubool) by the other, in the same meeting (majlis).
+    2. Mode: May be oral or written, in person or by agent (vakil).
+    3. Timing: Offer and acceptance must be made at the same sitting.
+    4. Abdul Kadir v. Salima: The Allahabad High Court held that Muslim marriage is a contract; thus, free proposal and acceptance are mandatory.
+    5. Mahmood J.’s Opinion: Offer and acceptance must be expressed in clear terms and heard by the witnesses.
 2. Capacity of Parties
-The contracting parties must be Muslim. A Muslim male may marry a Muslim woman.
-A Sunni male may marry a Kitabia (Christian/Jewish) but not a polytheist or idolater.
-Sound Mind: Parties must have understanding of the contract.
-Age: Puberty is the legal requirement (presumed at 15 years).
-However, under the Prohibition of Child Marriage Act, 2006, marriage of minors is voidable though not automatically void.
-Qufa doctrine: Inequality of societal level amongst Sunni may become grounds for divorce
+    1. The contracting parties must be Muslim. A Muslim male may marry a Muslim woman.
+    2. A Sunni male may marry a Kitabia (Christian/Jewish) but not a polytheist or idolater.
+    3. Sound Mind: Parties must have understanding of the contract.
+    4. Age: Puberty is the legal requirement (presumed at 15 years).
+    5. Under the Prohibition of Child Marriage Act, 2006, marriage of minors is voidable though not automatically void.
+    6. Qufa doctrine: Inequality of societal level amongst Sunni may become grounds for divorce
 3. Free Consent
-Consent must be free and voluntary, without Ikrah (coercion), Fraud (tadlis), or Undue influence.
-Guardians may contract non-consenting minor to marriage, though legally voidable.
-Guardians in Sunni School are, in order of authority, father, grandfather, brother and other male relations on father's side, mother, relatives on mother's side and Qazi. Guardians in Shia School are father, grandfather and qazi.
-4. Consideration (Mahr or Dower)
-It is analogous to 'Danatio propter Nuptias' in Roman Law. However, dower is not voluntary on part of husband but a mandatory obligation.
+    1. Consent must be free and voluntary, without Ikrah (coercion), Fraud (tadlis), or Undue influence.
+    2. Guardians may contract non-consenting minor to marriage, though legally voidable.
+    3. Guardians in Sunni School are, in order of authority, father, grandfather, brother and other male relations on father's side, mother, relatives on mother's side and Qazi. Guardians in Shia School are father, grandfather and qazi.
+4. Consideration (Mahr or Dower) - It is analogous to 'Danatio propter Nuptias' in Roman Law. However, dower is not voluntary on part of husband but a mandatory obligation.
 5. Presence of Witnesses
-Sunni Law: At least two adult Muslim male witnesses or one male and two females must witness the offer and acceptance.
-Shia Law: Witnesses are not essential, but marriage must be public.
+    1. Sunni Law: At least two adult Muslim male witnesses or one male and two females must witness the offer and acceptance.
+    2. Shia Law: Witnesses are not essential, but marriage must be public.
 6. Absence of Legal Prohibitions: Marriage must not contravene prohibitions relating to
-  (a) Absolute Incapacity: disability of a permanent nature which can't be cured or removed. Marriage in contravention is void
-    (i)   Qurabat - Consanguinity (mahram relations)
-            Muslim cannot marry mother, grand mother, great grand mother, sister - full/ half/ uterine, aunt - father's/ mother's side and niece/ grand-niece
-    (ii)  Musharat - Affinity (wife’s relatives)
-    (iii) Fosterage (raza‘at) -  prohibited relation with women who has breast fed a child
-  (b) Relative Incapacity: disability is not permanent and may be cured. But so as it continues marriage is irregular. There is no such marriage in Shias. Irregular marriage in Sunnis are void in Shias.
-    (i)   Unlawful conjunction: marriage with 2 women related by absolute incapacity (qurabat, musharat, riza)
-    (ii)  Marriage with 5th women
-    (iii) Marriage with women undergoing Iddat
-    (iv)  Marriage without proper witness :valid in Shia
-    (v)   Difference of Religion
-  (c) Prohibitory incapacity
-    (i)   Polyandry
-    (ii)  Muslim woman marrying a non-Muslim
-  (d) Directory Incapacity
-    (i)   marriage with women enceinte - void
-    (ii)  marriage where legal bar exists - halala if triple divorced
-    (iii) marriage during pilgrimage
-            Shia: void
-            Hanafi: valid
-            Safai, Maliki, Hanbali: irregular, regularized upon consummation
-    (iv)  marriage with a sick man (marz-ul-maut) (death bed sickness) - prohibited but regularized if miraculous recovery and consummation
+    1. Absolute Incapacity: disability of a permanent nature which can't be cured or removed. Marriage in contravention is void
+        1. Qurabat - Consanguinity (mahram relations) - Muslim cannot marry mother, grand mother, great grand mother, sister - full/ half/ uterine, aunt - father's/ mother's side and niece/ grand-niece
+        2. Musharat - Affinity (wife’s relatives)
+        3. Fosterage (raza‘at) -  prohibited relation with women who has breast fed a child
+    2. Relative Incapacity: disability is not permanent and may be cured. But so as it continues marriage is irregular. There is no such marriage in Shias. Irregular marriage in Sunnis are void in Shias.
+        1. Unlawful conjunction: marriage with 2 women related by absolute incapacity (qurabat, musharat, riza)
+        2. Marriage with 5th women
+        3. Marriage with women undergoing Iddat
+        4. Marriage without proper witness :valid in Shia
+        5. Difference of Religion
+    3. Prohibitory incapacity
+        1. Polyandry
+        2. Muslim woman marrying a non-Muslim
+    4. Directory Incapacity
+        1. marriage with women enceinte - void
+        2. marriage where legal bar exists - halala if triple divorced
+        3. marriage during pilgrimage
+            1. Shia: void
+            2. Hanafi: valid
+            3. Safai, Maliki, Hanbali: irregular, regularized upon consummation
+        4. marriage with a sick man (marz-ul-maut) (death bed sickness) - prohibited but regularized if miraculous recovery and consummation
 ## Classification of Marriages
 | Type of Marriage      | Meaning                                  | Legal Effect        |
 | --------------------- | ---------------------------------------- | ------------------- |
@@ -196,17 +194,17 @@ Mahr is the sum of money or property promised by the husband to the wife as a ma
 5. Abdul Qadir v Salima (Justice Mahmood): Dower under Muslim Law is a sum of money or any other property, promised by the husband to be paid or delivered to wife in consideration of marriage. And where no dower is expressly fixed or mentioned at time of marriage, the law confers the right of dower upon the wife.
 6. Hamira Bibi v. Zubaida Bibi (1916) 43 IA 294: Dower is a debt payable by the husband.
 ## Core legal propositions
-1. right to refuse cohabitation (before/ after consummation)
-2. right to sue husband for recovery of her dower (dower ranks as a debt)
-3. right to retain (lien) possession of husband's property in lieu of her dower - claim of property only till the dower payment is complete
-  (a) The right arises on dissolution, not before it
-  (b) Wife must be in actual possession, it must be taken lawfully - if wife was supposedly living apart, she cannot claim entry to property upon husband's death
-  (c) Right of retention is not analogous to mortgage
-  (d) It is not a charge - wife is an unsecured creditor
-  (e) The right is a possessory lien and doesn't give title to wife
-  (f) The wife doesn't get the right to alienate the property
-  (g) The wife is liable for accounts
-  (h) She may simultaneously sue husband and heirs to speed up payment of Dower
+1. Right to refuse cohabitation (before/ after consummation)
+2. Right to sue husband for recovery of her dower (dower ranks as a debt)
+3. Right to retain (lien) possession of husband's property in lieu of her dower - claim of property only till the dower payment is complete
+      1. The right arises on dissolution, not before it
+      2. Wife must be in actual possession, it must be taken lawfully - if wife was supposedly living apart, she cannot claim entry to property upon husband's death
+      3. Right of retention is not analogous to mortgage
+      4. It is not a charge - wife is an unsecured creditor
+      5. The right is a possessory lien and doesn't give title to wife
+      6. The wife doesn't get the right to alienate the property
+      7. The wife is liable for accounts
+      8. She may simultaneously sue husband and heirs to speed up payment of Dower
 
 Usufructuary mortgage
 1. Wife may be secured creditor if there is a separate agreement to such...
