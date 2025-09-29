@@ -33,14 +33,13 @@
 
 ### Introduction
 In legal theory and judicial practice, interpretation and construction are two closely related but distinct processes that courts employ when dealing with statutes, contracts, or constitutional provisions. While often used interchangeably in casual usage, they differ in their focus, function, and scope.
-
 ### Interpretation
 #### Meaning
 Interpretation refers to the process of discovering the true meaning of the words used in a legal text. The court does not add or subtract words but gives them their natural, ordinary, or technical meaning as applicable.
 #### Focus
 It is concerned with the language of the statute or document itself. The aim is to ascertain the intention of the legislature (in statutes) or of the parties (in contracts) as expressed in clear terms.
 #### Object
-To ascertain the intention of the legislature (in statutes) or parties (in contracts) as expressed in clear terms. To give effect to the literal meaning of the language, unless such meaning leads to absurdity, repugnancy, or inconsistency.
+To give effect to the literal meaning of the language, unless such meaning leads to absurdity, repugnancy, or inconsistency.
 #### Verba ita sunt intelligenda ut res magis valeat quam pereat
 Words are to be understood in such a way that the subject matter may have effect rather than fail.
 #### Expressum facit cessare tacitum
@@ -53,7 +52,6 @@ Lord Esher MR said, “If the words of an Act are clear, you must follow them ev
 The Supreme Court interpreted Sexual Harassment at the Workplace as a violation of the Fundamental Rights of Equality (art. 14 & 15), Right to Livelihood (art 19(1)(g)) and Right to Life with Dignity (Art 21). Due to legislative vacuum, the Supreme Court constructed a new law - The Vishaka Guidelines - under Article 141, binding all employers. The Court utilized the Convention on the Elimination of All Forms of Discrimination Against Women (CEDAW) to expand the meaning of domestic law. It served as the law until Parliament formally enacted the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013.
 #### Abhiram Singh v. C.D. Commachen, (2017) 2 SCC 629
 Page 635: Literal v Purposive interpretation
-
 ### Construction
 #### Meaning
 Construction goes beyond literal meaning; it is the process of drawing legal conclusions from the words, sometimes by supplementing, modifying, or restricting the language to give effect to legislative or contractual intent.
@@ -90,7 +88,7 @@ The Supreme Court of India held that in construing a statutory provision, courts
 |Scope|Narrow (literal), limited to grammatical and ordinary meaning.|Wider (purposive, contextual), or harmonious approaches|
 |Example|Determining that “shall” ordinarily denotes a mandatory requirement.|Whether “shall” can be read as “may” depending on context and to prevent injustice|
 
-### 4. Conclusion
+### Conclusion
 Interpretation is about what the words mean. Construction is about what the law or document means in effect. Courts in India and common law jurisdictions apply both: starting with interpretation, and resorting to construction when literal meaning is insufficient or unjust. Courts generally begin with interpretation (literal rule). If the words are clear, no construction is allowed (Expressum facit cessare tacitum).
 However, when literal meaning creates ambiguity, absurdity, or defeats legislative intent, the court resorts to construction using tools such as:
 1. Mischief rule (Heydon’s Case)
@@ -111,8 +109,8 @@ Together, these processes ensure that legal texts are applied in a way that refl
 2. Ut res magis valeat quam pereat
 3. Absurdum est ut eadem res sit et possit esse
 4. Scope and Operation
-5. R v Allen
-6. Grey v Pearson, (1857) 6 HL Cas 61
+5. Grey v Pearson, (1857) 6 HL Cas 61
+6. R v Allen, (1872) LR 1 CCR 367
 7. Re Sigsworth, [1935] Ch 89
 8. A.K. Gopalan v State of Madras, 1950 SCC 228
 9. Tirath Singh v Bachittar Singh, (1955) 2 SCC 23
@@ -126,20 +124,20 @@ Together, these processes ensure that legal texts are applied in a way that refl
 17. State of Maharashtra v Marwanjee Desai, (2002) 2 SCC 318
 18. Conclusion
 ### Introduction
-The Golden Rule is a modification of the Literal Rule of statutory interpretation. Literal Rule directs that words must be given their ordinary, natural meaning even if the result is harsh. Literal Rule is the strict construction of Litra Logic. Golden Rule allows the court to depart from the plain meaning of words to avoid an absurdity, repugnancy, or inconsistency. The Golden Rule is described as a “safety valve” to correct obvious drafting errors or to prevent outcomes that Parliament could not possibly have intended. The validity of implementation of the Golden rule can be adjudged by a through study of the chain of judgment comprising of the Orbiter Dictum (something said in the passing) and the Ratio Decidendi (rationale for the decision).
+The Golden Rule is a modification of the Literal Rule of statutory interpretation. Literal Rule directs that words must be given their ordinary, natural meaning even if the result is harsh. Literal Rule is the strict construction of Litra Logic. Golden Rule allows the Court to depart from the plain meaning of words to avoid an absurdity, repugnancy, or inconsistency. The Golden Rule is described as a “safety valve” to correct obvious drafting errors or to prevent outcomes that Parliament could not possibly have intended. The validity of implementation of the Golden rule can be adjudged by a through study of the chain of judgment comprising of the Orbiter Dictum (something said in the passing) and the Ratio Decidendi (rationale for the decision).
 ### Ut res magis valeat quam pereat
 A construction that upholds the law is to be preferred to one that renders it void.
 ### Absurdum est ut eadem res sit et possit esse
 It is absurd that the same thing should be and not be.
 ### Scope and Operation
 The Golden Rule operates at two levels:
-1. Narrow Sense – Where a word or phrase is ambiguous and can bear more than one meaning, the court chooses the meaning that avoids absurdity.
-2. Broad Sense – Where the words have only one clear meaning but applying it would lead to a wholly unreasonable or unjust result, the court may modify or add words to prevent that result.
-### R v Allen
-In this case, the Court applied the Golden Rule to defining the word marrying and gave the observation that any act as a ceremony is not sufficient to establish marriage. The Court instead of applying literal rule, deviated and applied Golden Rule and held that solemnization of marriage is mandatory to establish marriage.
+1. Narrow Sense – Where a word or phrase is ambiguous and can bear more than one meaning, the Court chooses the meaning that avoids absurdity.
+2. Broad Sense – Where the words have only one clear meaning but applying it would lead to a wholly unreasonable or unjust result, the Court may modify or add words to prevent that result.
 ### Grey v. Pearson (1857) 6 HL Cas 61
 Lord Wensleydale formulated the principle: The grammatical and ordinary sense of the words is to be adhered to, unless that would lead to some absurdity or some repugnance or inconsistency with the rest of the instrument, in which case the grammatical sense may be modified.
 In this case, the Court laid down the principle of Golden Rule with observation that this rule will apply only when there is any conflict in the language of the Statute. Where the language is plain and clear, the application of this rule will create absurdity (arth ka anarth)
+### R v Allen, (1872) LR 1 CCR 367
+In this case, the Court applied the Golden Rule to defining the word marrying and gave the observation that any act as a ceremony is not sufficient to establish marriage. The Court instead of applying literal rule, deviated and applied Golden Rule and held that solemnization of marriage is mandatory to establish marriage.
 ### Re Sigsworth [1935] Ch 89
 1. A son murdered his mother to inherit her estate under the Administration of Estates Act.
 2. Literal application would allow him to inherit.
@@ -153,7 +151,7 @@ The Supreme Court gave a narrow, literal meaning to the phrase "procedure establ
 ### Re: Vinay Chandra Mishra, (1955) 2 SCC 584
 In the case of criminal contempt of Court, the Supreme Court judgement imbibed that the Rule of Law reigns supreme and not the Rule of Man. The Court held that, Power under CoI.129 is not subject to the Advocates Act, 1961 and the Constitutional power to do complete justice in a matter could no be limited by ordinary Acts. The Court interpreted that the apology letter not a "free and frank admission of the misdemeanor" but was "couched in a sophisticated and garbed language exhibiting more an attempt to justify his conduct"
 ### Adler v. George [1964] 2 QB 7
-1. The Official Secrets Act made it an offence to obstruct Her Majesty’s Forces “*in the vicinity of*” a prohibited place.
+1. The Official Secrets Act made it an offence to obstruct Her Majesty’s Forces “in the vicinity of” a prohibited place.
 2. The accused obstructed inside the prohibited place, not merely in its vicinity.
 3. Literal meaning (“near to but not inside”) would acquit him, which was absurd.
 4. The Court applied the Golden Rule and read “in the vicinity of” to include “inside or near,” convicting the accused.
@@ -170,13 +168,13 @@ defence: case had passed limitation period
   - SC: limitation period to start from the time of summon
   - no limitation law applicable unless summon is proper
 ### State of Madhya Pradesh v. Azad Bharat Financial Co., AIR 1967 SC 276
-The Court departed from the literal meaning of the term “property” to prevent confiscation of property that clearly was not intended to be covered.
+In State of Madhya Pradesh v. Azad Bharat Financial Company (1967), the Supreme Court of India used the golden rule of interpretation to prevent a penal statute from punishing an innocent party. The court held that the word "shall" in a confiscation provision of the Opium Act was not mandatory and allowed for discretion, thus avoiding an absurd and unjust outcome.
 ### Indira Nehru Gandhi v. Raj Narain, 1975 Supp SCC 1
 Though largely a constitutional case, the Court highlighted that interpretation must avoid outcomes destructive of basic democratic principles.
 ### Maneka Gandhi v UoI, 1978 1 SCC 248
 The Supreme Court established the "Golden Triangle" rule, holding that fundamental rights under Articles 14 (Equality), 19 (Freedoms), and 21 (Life and Personal Liberty) are not mutually exclusive but are interconnected and must be read together. The court effectively injected the requirement of 'due process of law' into Article 21's 'procedure established by law.'
 ### State of Maharashtra v Marwanjee Desai, (2002) 2 SCC 318
-In this case, the hon'ble Supreme Court gave the observation, the true intent or spirit of the legislation shall be gathered from the language of the Statute.
+In this case, the hon'ble Supreme Court gave the observation, the true intent or spirit of the legislation shall be gathered from the language of the statute.
 ### Conclusion
 | Aspect      | Literal Rule                        | Golden Rule                       |
 | ----------- | ----------------------------------- | --------------------------------- |
@@ -184,7 +182,7 @@ In this case, the hon'ble Supreme Court gave the observation, the true intent or
 | Flexibility | None, even if result is harsh       | Allows limited departure          |
 | Purpose     | Certainty and legislative supremacy | Justice, prevention of absurdity  |
 
-The Golden Rule stands midway between the Literal Rule (strict adherence to text), and the Mischief/Purposive Rule (focus on legislative intent). It preserves parliamentary supremacy while allowing courts to ensure that statutes operate sensibly and fairly, reflecting the presumed intention of the legislature. In short, when literal interpretation produces an absurdity, the Golden Rule permits the court to bend the words—but not break them—to uphold justice and common sense.
+The Golden Rule stands midway between the Literal Rule (strict adherence to text), and the Mischief/Purposive Rule (focus on legislative intent). It preserves parliamentary supremacy while allowing Courts to ensure that statutes operate sensibly and fairly, reflecting the presumed intention of the legislature. In short, when literal interpretation produces an absurdity, the Golden Rule permits the Court to bend the words—but not break them—to uphold justice and common sense.
 
 ## 3. What do you mean by aid to construction? Discuss internal aid and external aid with examples and decided cases
 ### Synopsis
@@ -216,17 +214,13 @@ The Golden Rule stands midway between the Literal Rule (strict adherence to text
 5. Key Principles
 6. Conclusion
 ### Meaning
-When courts interpret a statute, they aim to discover the true legislative intent. Sometimes, plain reading of the words is insufficient due to ambiguity, obscurity, or possible absurdity. To resolve these difficulties, courts rely on aids to construction—materials or tools that assist in understanding the statute’s meaning and scope. Aids are generally classified into:
+When courts interpret a statute, they aim to discover the true legislative intent. Sometimes, plain reading of the words is insufficient due to ambiguity, obscurity, or possible absurdity. To resolve these difficulties, Courts rely on aids to construction—materials or tools that assist in understanding the statute’s meaning and scope. Aids are generally classified into:
 1. Internal Aids – found within the statute itself.
 2. External Aids – materials outside the statute.
 ### Guidelines for Law Making
 #### The Bengal Immunity Co. Ltd. v. State of Bihar, (1955) 1 SCC 763
 The Supreme Court of India adopted the Mischief Rule of interpretation, originally established in Heydon's Case (1584), which provides key guidelines for interpreting and thus effectively making or applying a law.
-The Court used the Mischief Rule and the Doctrine of Severability to ascertain the true intent and purpose of Article 286 of the Constitution (restrictions on State taxation). The guidelines, as established by the rule and applied in this case, focus on the "spirit" of the law over its literal wording:
-1. What was the Common Law before the Act? (The pre-existing legal position).
-2. What was the Mischief and Defect for which the Law did not provide? (Identifying the flaw or problem the new law intended to correct).
-3. What Remedy has the Lawmaker Resolved and Appointed to Cure the Disease? (Determining the intended solution provided by the new legislation).
-4. The True Reason of the Remedy. (The judge's role is to construe the statute so as to suppress the mischief and advance the remedy).
+The Court used the Mischief Rule and the Doctrine of Severability to ascertain the true intent and purpose of Article 286 of the Constitution (restrictions on State taxation). The guidelines, as established by the rule and applied in this case, focus on the "spirit" of the law over its literal wording, the pre-existing legal position, flaw or problem the new law intended to correct, intended solution provided by the new legislation and, suppress the mischief and advance the remedy.
 #### Mula Sahakari Sakhar Karkhana Ltd. v. State Bank of India and another, (2005) 6 Bom CR 55
 In this case the hon'ble Supreme Court held that there is no bar to take the assistance from outer domain (external aid) or aid within the legislation to avoid any conflict arising in the language of the Legislation.
 ### Internal Aids to Construction
@@ -270,30 +264,14 @@ These are clues inside the Act itself which help to clarify legislative intent.
 These are materials outside the statute used when internal aids are insufficient.
 |External Aid|Explanation|Key Cases|
 |--|--|--|
-|Statement of Objects and Reasons (SOR)
-|Explains background, purpose and intent at the time of introduction. Cannot override clear language but may aid in understanding mischief to be remedied.
-|K.P. Varghese v. ITO, (1981) 4 SCC 173 – SOR used to adopt purposive interpretation.|
-|Parliamentary Debates & Committee Reports
-|Speeches of ministers, select committee reports, and legislative debates may show legislative history.
-|R.S. Nayak v. A.R. Antulay, (1984) 2 SCC 183 – Select Committee Report consulted to understand Prevention of Corruption Act.|
-|Historical Background & Previous Law
-|Earlier statutes, common law, or historical context reveal mischief aimed to be remedied (Heydon’s Case).
-|Bengal Immunity Co. v. State of Bihar, (1955) 1 SCC 763 – Historical setting considered.|
-|Contemporanea Expositio
-|Administrative interpretation by authorities or long-standing practice soon after enactment is relevant.
-|Desh Bandhu Gupta v. Delhi Stock Exchange, (1979) 4 SCC 565 – Contemporaneous exposition accepted as aid.|
-|Dictionaries
-|Standard dictionaries used to understand ordinary meaning of words not defined in the Act.|
-State of Madhya Pradesh v. G.S. Dall & Flour Mills, 1992 Supp (1) SCC 150 – Dictionary meaning used for “manufacture.”|
-|Judicial Precedents
-|Earlier court decisions on similar statutes or same words guide interpretation.
-|Union of India v. Sankalchand Sheth, AIR 1977 SC 2328 – Past decisions examined for constitutional terms.|
-|Foreign Statutes & International Conventions
-|In case of uniform laws or treaties, foreign decisions may be persuasive.
-|Gramophone Co. of India v. Birendra Bahadur Pandey, AIR 1984 SC 667 – International law principles used.|
-|Subsequent Legislation
-|Later amendments may clarify original intent.
-|CIT v. Sodra Devi, AIR 1957 SC 832 – Later amendment used as interpretative guide.|
+|Statement of Objects and Reasons (SOR)|Explains background, purpose and intent at the time of introduction. Cannot override clear language but may aid in understanding mischief to be remedied.|K.P. Varghese v. ITO, (1981) 4 SCC 173 – SOR used to adopt purposive interpretation.|
+|Parliamentary Debates & Committee Reports|Speeches of ministers, select committee reports, and legislative debates may show legislative history.|R.S. Nayak v. A.R. Antulay, (1984) 2 SCC 183 – Select Committee Report consulted to understand Prevention of Corruption Act.|
+|Historical Background & Previous Law|Earlier statutes, common law, or historical context reveal mischief aimed to be remedied (Heydon’s Case).|Bengal Immunity Co. v. State of Bihar, (1955) 1 SCC 763 – Historical setting considered.|
+|Contemporanea Expositio|Administrative interpretation by authorities or long-standing practice soon after enactment is relevant.|Desh Bandhu Gupta v. Delhi Stock Exchange, (1979) 4 SCC 565 – Contemporaneous exposition accepted as aid.|
+|Dictionaries|Standard dictionaries used to understand ordinary meaning of words not defined in the Act.|State of Madhya Pradesh v. G.S. Dall & Flour Mills, 1992 Supp (1) SCC 150 – Dictionary meaning used for “manufacture.”|
+|Judicial Precedents|Earlier court decisions on similar statutes or same words guide interpretation.|Union of India v. Sankalchand Sheth, AIR 1977 SC 2328 – Past decisions examined for constitutional terms.|
+|Foreign Statutes & International Conventions|In case of uniform laws or treaties, foreign decisions may be persuasive.|Gramophone Co. of India v. Birendra Bahadur Pandey, AIR 1984 SC 667 – International law principles used.|
+|Subsequent Legislation|Later amendments may clarify original intent.|CIT v. Sodra Devi, AIR 1957 SC 832 – Later amendment used as interpretative guide.|
 ### Key Principles
 1. Hierarchy: Courts first look at internal aids; only when ambiguity remains do they resort to external aids.
 2. Limits: Neither internal nor external aids can override clear and unambiguous language of the statute (Expressum facit cessare tacitum).
@@ -321,47 +299,34 @@ Aids to construction are indispensable tools of statutory interpretation. Intern
 7. Key Distinctions - Application, Presumption, Penal Law, Procedural Law
 8. Conclusion
 ### Introduction
-Every State has the right to control every individual on it's territory for which the State legislates the Law to maintain rule of Law. eg. license to own and operate, rules of usage of public places, restriction and licenses for professions such as advocates and doctors, conditions and liabilities of social interactions such as marriage and partnerships and, maternity and paternity leaves for taking care of a fetus or child.
+Every State has the right to control every individual on it's territory for which the State legislates the Law to maintain rule of Law. eg. license to own and operate, rules of usage of public roads, restriction and licenses for professionals such as advocates and doctors, conditions and liabilities of social interactions such as marriage and partnerships and, maternity and paternity leaves for taking care of a fetus or child.
 Law is operated in two kinds:
 1. Prospective    Probation of Offenders Act, 1958
 2. Retrospective  Payment of Gratuity Act, 1972
 ### General Principle: Commencement of Legislation
-The general rule of statutory interpretation is that a statute comes into force on the date it receives the President’s or Governor’s assent (or on the date specified within the Act itself). Unless the statute expressly provides otherwise, it is presumed to operate prospectively, i.e., it applies only to future transactions and not to past events. This presumption flows from the rule of law and the principle of fairness: Nova constitutio futuris formam imponere debet non praeteritis - A new law ought to regulate the future, not the past.
+The general rule of statutory interpretation is that a statute comes into force on the date it receives the President’s (art 111) or Governor’s (art 200) assent or on the date specified in the Act itself. Unless the statute expressly provides otherwise, it is presumed to operate prospectively, i.e., it applies only to future transactions and not to past events. This presumption flows from the rule of law and the principle of fairness: Nova constitutio futuris formam imponere debet non praeteritis - A new law ought to regulate the future, not the past.
 This is because retrospective application may disturb vested rights or impose new liabilities for past conduct.
 ### Exception: Retrospective Operation
 Despite the general rule, the legislature is competent to give a statute retrospective effect, but clear intention must be expressed or necessarily implied.
 #### Categories of Retrospective Operation
-1. Express Retrospectivity – When the statute clearly states that it shall operate from a past date.
-Example: Tax amendment specifying an earlier effective date.
+1. Express Retrospectivity – When the statute clearly states that it shall operate from a past date. Example: Tax amendment specifying an earlier effective date.
 2. Implied Retrospectivity – Where the intention is not express but necessarily implied because the statute is clarificatory or declaratory, procedural or adjectival in nature. It removes a defect or ambiguity.
 ### Leading Principles from Decided Cases
 |Principle|Leading Case|Ratio Decidendi|
 |--|--|--|
-|Presumption against retrospective effect
-|Govind Das v. ITO, (1976) 1 SCC 906
-|Taxing statutes are normally prospective unless there is express language or necessary implication.|
-|Declaratory or clarificatory statutes are retrospective
-|Zile Singh v. State of Haryana, (2004) 8 SCC 1
-|An amendment clarifying the legislative intent relates back to the date of the original provision.|
-|Procedural laws are generally retrospective
-|Hitendra Vishnu Thakur v. State of Maharashtra, (1994) 4 SCC 602
-|Laws affecting procedure apply to pending actions unless a contrary intention appears.|
-|Penal statutes cannot be retrospective
-|R v. Prince (1875) LR 2 CCR 154; Art. 20(1) of the Indian Constitution
-|No person can be punished under a penal law for an act which was not an offence when committed.|
-|Ex post facto tax laws permissible
-|Jawaharmal v. State of Rajasthan, AIR 1966 SC 764
-|Taxation statutes can be retrospective if clearly intended by the legislature.|
-|Substantive rights not to be impaired
-|Keshavan Madhava Menon v. State of Bombay, AIR 1951 SC 128
-|A new law cannot affect vested substantive rights unless expressly provided.|
+|Presumption against retrospective effect|Govind Das v. ITO, (1976) 1 SCC 906|Taxing statutes are normally prospective unless there is express language or necessary implication.|
+|Declaratory or clarificatory statutes are retrospective|Zile Singh v. State of Haryana, (2004) 8 SCC 1|An amendment clarifying the legislative intent relates back to the date of the original provision.|
+|Procedural laws are generally retrospective|Hitendra Vishnu Thakur v. State of Maharashtra, (1994) 4 SCC 602|Laws affecting procedure apply to pending actions unless a contrary intention appears.|
+|Penal statutes cannot be retrospective|R v. Prince (1875) LR 2 CCR 154; Art. 20(1) of the Indian Constitution|No person can be punished under a penal law for an act which was not an offence when committed.|
+|Ex post facto tax laws permissible|Jawaharmal v. State of Rajasthan, AIR 1966 SC 764|Taxation statutes can be retrospective if clearly intended by the legislature.|
+|Substantive rights not to be impaired|Keshavan Madhava Menon v. State of Bombay, AIR 1951 SC 128|A new law cannot affect vested substantive rights unless expressly provided.|
 ### Prospective Overruling (Judicial Doctrine)
-Apart from legislative retrospectivity, Indian courts—especially the Supreme Court—have evolved the doctrine of prospective overruling:
+Apart from legislative retrospectivity, Indian Courts—especially the Supreme Court—have evolved the doctrine of prospective overruling:
 #### Golak Nath v. State of Punjab, AIR 1967 SC 1643.
 A constitutional decision may declare the law but apply it only to future cases to avoid unsettling past transactions.
 Applied in Kesavananda Bharati v. State of Kerala (1973) 4 SCC 225 and Orissa Cement v. State of Orissa, 1991 Supp (1) SCC 430.
 ### Prospective Operation
-A statute is prospective when It is silent about retrospective effect, and It affects substantive rights, e.g., property, contract, criminal liability.
+A statute is prospective when it is silent about retrospective effect, and it affects substantive rights, e.g., property, contract, criminal liability.
 #### State of Punjab v. Bhajan Kaur, (2008) 12 SCC 112:
 Motor Vehicles Act amendment enhancing compensation was held prospective as it affected substantive rights.
 ### Key Distinctions
