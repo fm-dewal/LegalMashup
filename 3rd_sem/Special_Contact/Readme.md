@@ -58,10 +58,10 @@ Dr. Avtar Singh
 
 ### Leading Cases:
 1. Lloyd v. Grace, Smith & Co., 1912 AC 716
-2. Edjuljee v Café John Bros., AIR 1943 Nag. 249
-3. BhogilalLaherchand v Commissioner of Income Tax Bombay, AIR 1956 Bom 411
-4. State of Maharashtra v Britannia Biscuit Co. Ltd., 1995 Supp. (2) SCC 72
-5. Kalyani Breweries Ltd. v State of West Bengal & others, 1997 (7) SCC 738
+2. Edjuljee v. Café John Bros., AIR 1943 Nag. 249
+3. BhogilalLaherchand v. Commissioner of Income Tax Bombay, AIR 1956 Bom 411
+4. State of Maharashtra v. Britannia Biscuit Co. Ltd., 1995 Supp. (2) SCC 72
+5. Kalyani Breweries Ltd. v. State of West Bengal & others, 1997 (7) SCC 738
 6. Cox v. Hickman (1860) 8 H.L.C.268
 7. Laxmi Narayan Ram Gopal & Sons vs. Hyderabad Govt. AIR 1954 SC 364
 

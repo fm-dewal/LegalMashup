@@ -16,7 +16,7 @@
     1. Consensus ad idem
     2. Ex turpi causa non oritur actio
     3. Pacta sunt servanda
-5. Conclusion
+4. Conclusion
 ## Introduction
 In Muslim law, Nikāh is the solemn and sacred contract of marriage that legalizes the relationship between a man and a woman. Unlike Hindu marriage, which is traditionally viewed as a sacrament (sanskara), Muslim marriage is fundamentally a civil contract (‘aqd) with spiritual significance. The Prophet Muhammad (peace be upon him) described marriage as half of faith (nisf al-īmān), thereby blending contractual principles with religious sanctity.
 ### Popular opinions
@@ -25,9 +25,9 @@ In Muslim law, Nikāh is the solemn and sacred contract of marriage that legaliz
 3. Hedaya: Marriage is a contract for the purpose of legalising sexual relationship and for procreation and legitimation of children, regulating social life in interest of society, by creating rights and duties between parties themselves and between them and their children.
 ### Statutory Basis
 Personal Law Application: In India, Muslim marriage is governed by uncodified Muslim Personal Law, applied through the Muslim Personal Law (Shariat) Application Act, 1937.
-Judicial Recognition: Indian courts have consistently recognized Nikāh as a civil contract with religious obligations (Abdul Kadir v. Salima).
+Judicial Recognition: Indian Courts have consistently recognized Nikāh as a civil contract with religious obligations (Abdul Kadir v. Salima).
 ## Essential Elements of a Valid Nikāh
-The validity of a Muslim marriage depends on certain fundamental elements. Absence of any renders the marriage void (bātil), irregular (fāsid), or invalid.
+The validity of a Muslim marriage depends on certain fundamental elements. Absence of any renders the marriage void (bātil) or irregular (fāsid)
 1. Proposal (Ijab) and Acceptance (Qubool)
     1. Definition: A clear proposal (ijab) by one party and an unequivocal acceptance (qubool) by the other, in the same meeting (majlis).
     2. Mode: May be oral or written, in person or by agent (vakil).
@@ -42,7 +42,7 @@ The validity of a Muslim marriage depends on certain fundamental elements. Absen
     5. Under the Prohibition of Child Marriage Act, 2006, marriage of minors is voidable though not automatically void.
     6. Qufa doctrine: Inequality of societal level amongst Sunni may become grounds for divorce
 3. Free Consent
-    1. Consent must be free and voluntary, without Ikrah (coercion), Fraud (tadlis), or Undue influence.
+    1. Consent must be free and voluntary, without ikrah (coercion), fraud (tadlis), or undue influence.
     2. Guardians may contract non-consenting minor to marriage, though legally voidable.
     3. Guardians in Sunni School are, in order of authority, father, grandfather, brother and other male relations on father's side, mother, relatives on mother's side and Qazi. Guardians in Shia School are father, grandfather and qazi.
 4. Consideration (Mahr or Dower) - It is analogous to 'Danatio propter Nuptias' in Roman Law. However, dower is not voluntary on part of husband but a mandatory obligation.
@@ -53,7 +53,7 @@ The validity of a Muslim marriage depends on certain fundamental elements. Absen
     1. Absolute Incapacity: disability of a permanent nature which can't be cured or removed. Marriage in contravention is void
         1. Qurabat - Consanguinity (mahram relations) - Muslim cannot marry mother, grand mother, great grand mother, sister - full/ half/ uterine, aunt - father's/ mother's side and niece/ grand-niece
         2. Musharat - Affinity (wife’s relatives)
-        3. Fosterage (raza‘at) -  prohibited relation with women who has breast fed a child
+        3. Fosterage (raza‘at) -  prohibited relation with women who has breast fed as a child
     2. Relative Incapacity: disability is not permanent and may be cured. But so as it continues marriage is irregular. There is no such marriage in Shias. Irregular marriage in Sunnis are void in Shias.
         1. Unlawful conjunction: marriage with 2 women related by absolute incapacity (qurabat, musharat, riza)
         2. Marriage with 5th women
@@ -94,6 +94,11 @@ The essentials of proposal and acceptance, capacity, free consent, mahr, presenc
 1. Executive summary
 2. Nature and Classification of Dower (Mahr)
 3. Remedies and rights in detail
+    1. Suing for recovery — dower as a civil debt
+    2. Right to refuse cohabitation until prompt dower is paid
+    3. Right of retention (widow / wife in possession)
+    4. Dower on dissolution / ranking in estate
+    5. Interaction with maintenance and divorce remedies
 4. Practical examples (scenarios and likely judicial approaches)
 5. Leading decided cases (short summaries)
 6. Conclusions
@@ -106,7 +111,7 @@ Dower (mahr) under Muslim law is a legally enforceable obligation of the husband
 (e) claim against the husband’s estate and heirs.
 These principles are well settled in judicial decisions.
 ## Nature and classification of dower (mahr)
-Mahr (dower) is the sum of money or property promised by the husband to the wife — it is the wife’s property and constitutes a debt (dayn) owed by the husband. The wife (or her legal representatives) may sue in a civil court for recovery. It is not a “bride-price”; once fixed, the wife has a proprietary / personal right to it. Mahr is the sum of money or property promised by the husband to the wife as a mark of respect.
+Mahr (dower) is the sum of money or property promised by the husband to the wife — it is the wife’s property and constitutes a debt (dayn) owed by the husband. The wife (or her legal representatives) may sue in a Civil Court for recovery. It is not a “bride-price”; once fixed, the wife has a proprietary / personal right to it. Mahr is the sum of money or property promised by the husband to the wife as a mark of respect.
 
 Types based on time of payment:
 1. Prompt (Mu’ajjal) dower — payable immediately on demand (or at the time of marriage).
@@ -116,30 +121,30 @@ Types based on amount:
 1. Specified (Mehr-i-Musamma)
 Fixed at the time of marriage either in Nikah Nama or by separate agreement. Minor party/ parties to marriage will be bound to dower set by guardians whether marriage is consummated or not.
 2. Customary/ proper Dower (Mehr-i-Misl)
-Where no sum is fixed, courts may award a reasonable (proper) dower according to custom and status.
+Where no sum is fixed, Courts may award a reasonable (proper) dower according to custom and status.
 
-There is no maximum limit for specified dower however the minimum dower varies amongst the schools of Muslim Law:
+There is no maximum limit for specified dower however, the minimum dower varies amongst the schools of Muslim Law:
 1. Hanafi: 10 dirhams
 2. Maliki: 3 dirhams
 3. other schools: no minimum prescribed
 ## Objective:
 1. Checks and balances on arbitrary divorce invocation
 2. Shows respect to wife - enhances social status of woman
-3. Deferred dower - not collected at the time of marriage liable at the time of dissolution of marriage or death of husband different from inheritance and maintenance rights of the wife
+3. Deferred dower - not collected at the time of marriage; husband liable at the time of dissolution of marriage or death of husband; different from inheritance and maintenance rights of the wife
 4. Additional income for woman to sustain herself enhance economic status of the woman
 ## Remedies and rights in detail (with case-law)
-### Suing for recovery — dower as a civil debt
+### 1. Suing for recovery — dower as a civil debt
 Legal position: Courts treat unpaid dower as a claim for a money decree. The wife can file a suit seeking recovery of the stipulated mahr; if the husband dies, the widow’s or wife’s claim for deferred mahr becomes a claim against the estate. Limitation periods run from demand/refusal or from dissolution as applicable.
 #### Usufructuary mortgage
-1. Wife may be secured creditor if there is a separate agreement to such.
+1. Wife is a secured creditor if there is a separate agreement to such.
 2. Agreement to dower on nikah nama keeps the wife position as an unsecured creditor.
 3. If dower is made in terms of property, the wife is the legal owner of such a property. Ownership of the wife is undisputed.
-### Right to refuse cohabitation until prompt dower is paid
+### 2. Right to refuse cohabitation until prompt dower is paid
 1. Abdul Kadir v. Salima (1886)
-  The Full Bench held that in appropriate circumstances a wife can refuse to cohabit until prompt dower is paid and courts may make restitution conditional upon payment. The decision is widely cited as authority for the wife’s protective leverage.
-2. Rabia Khatoon v. Mohd. Mukhtar Ahmad; Nasra Begum v Rizman Ali
+  The Full Bench held that in appropriate circumstances a wife can refuse to cohabit until prompt dower is paid and Courts may make restitution conditional upon payment. The decision is widely cited as authority for the wife’s protective leverage.
+2. Rabia Khatoon v. Mohd. Mukhtar Ahmad; Nasra Begum v. Rizman Ali
   If the marriage has already been consummated with the wife’s consent, she may not later refuse cohabitation merely because prompt dower remains unpaid. This shows the law is not mechanically applied; courts look at the full facts and the timing of demands. The tension between Abdul Kadir and later readings is a recurring theme.
-### Right of retention (widow / wife in possession)
+### 3. Right of retention (widow / wife in possession) (lien)
 Right of Possession: arises after dissolution of marriage
 1. Actual possession of property is required
 2. This right is not analogous to mortgage
@@ -149,13 +154,12 @@ Right of Possession: arises after dissolution of marriage
 6. Right is heritable in nature
 7. The wife is liable for accounts
 8. She may simultaneously sue husband and heirs to speed up payment of Dower
-
 #### Principle
 If a wife is lawfully in possession of the husband’s immovable or movable property (e.g., house, agricultural land, utensils in joint household) and her dower is unpaid, Muslim law traditionally allows her to retain that possession and appropriate the usufruct until her mahr is satisfied — a protection against insolvency of the husband or dilution of assets. Courts support the proposition that a widow’s right to retain possession in respect of unpaid dower may be upheld, and that this right can survive to an extent against heirs (with statutory and equitable limits).
-### Dower on dissolution / ranking in estate
+### 4. Dower on dissolution / ranking in estate
 Deferred dower becomes payable on dissolution (death of husband / divorce). On the husband’s death, the deferred dower is a debt of his estate — the wife’s claim is ordinarily treated as a money claim and ranks pari passu with other unsecured creditors (subject to any statutory priorities). The widow’s right of retention over property in her possession is a separate equitable protection, not necessarily equivalent to a proprietary title.
-Rabiya Khatoon v Mukhta Ahmed: Wife is at same footing as any unsecured creditor of the husband
-### Interaction with maintenance and divorce remedies
+Rabiya Khatoon v.Mukhta Ahmed: Wife is at same footing as any unsecured creditor of the husband
+### 5. Interaction with maintenance and divorce remedies
 Maintenance separate from dower: Dower and maintenance are separate legal entitlements — but failure to pay prompt dower may strengthen the wife’s equitable and legal case for maintenance or for judicial relief under acts like the Dissolution of Muslim Marriages Act, 1939 (grounds such as neglect or failure to provide maintenance, cruelty and other recognized grounds). Section 2 of the 1939 Act lists grounds on which a woman may seek dissolution; persistent failure to fulfil marital obligations (including non-payment and neglect) can be pleaded.
 ## Practical examples (scenarios and likely judicial approaches)
 ### Example 1 — Prompt dower fixed, demand made immediately, husband refuses
