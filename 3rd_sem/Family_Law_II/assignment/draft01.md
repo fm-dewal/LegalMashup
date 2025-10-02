@@ -158,12 +158,12 @@ Right of Possession: arises after dissolution of marriage
 If a wife is lawfully in possession of the husband’s immovable or movable property (e.g., house, agricultural land, utensils in joint household) and her dower is unpaid, Muslim law traditionally allows her to retain that possession and appropriate the usufruct until her mahr is satisfied — a protection against insolvency of the husband or dilution of assets. Courts support the proposition that a widow’s right to retain possession in respect of unpaid dower may be upheld, and that this right can survive to an extent against heirs (with statutory and equitable limits).
 ### 4. Dower on dissolution / ranking in estate
 Deferred dower becomes payable on dissolution (death of husband / divorce). On the husband’s death, the deferred dower is a debt of his estate — the wife’s claim is ordinarily treated as a money claim and ranks pari passu with other unsecured creditors (subject to any statutory priorities). The widow’s right of retention over property in her possession is a separate equitable protection, not necessarily equivalent to a proprietary title.
-Rabiya Khatoon v.Mukhta Ahmed: Wife is at same footing as any unsecured creditor of the husband
+Rabiya Khatoon v. Mukhta Ahmed: Wife is at same footing as any unsecured creditor of the husband
 ### 5. Interaction with maintenance and divorce remedies
 Maintenance separate from dower: Dower and maintenance are separate legal entitlements — but failure to pay prompt dower may strengthen the wife’s equitable and legal case for maintenance or for judicial relief under acts like the Dissolution of Muslim Marriages Act, 1939 (grounds such as neglect or failure to provide maintenance, cruelty and other recognized grounds). Section 2 of the 1939 Act lists grounds on which a woman may seek dissolution; persistent failure to fulfil marital obligations (including non-payment and neglect) can be pleaded.
 ## Practical examples (scenarios and likely judicial approaches)
 ### Example 1 — Prompt dower fixed, demand made immediately, husband refuses
-Facts: Wife’s mahr Rs. 200,000 (prompt) — demand made within days of marriage — husband refuses to pay and sues for restitution of conjugal rights.
+Facts: Wife’s mahr ₹200,000 (prompt) — demand made within days of marriage — husband refuses to pay and sues for restitution of conjugal rights.
 Likely legal path: Wife may defend the restitution suit by relying on Abdul Kadir principle — arguing that until prompt dower is paid she may lawfully withhold cohabitation; courts often grant conditional decrees (e.g., restitution subject to immediate payment of specified prompt dower) or stay enforcement pending payment. If the husband does not pay, wife may file a civil suit for the mahr.
 ### Example 2 — Deferred dower, husband dies insolvent
 Facts: Deferred dower of Rs. 500,000 payable on husband’s death. Husband leaves insufficient estate. Wife claims against estate.
