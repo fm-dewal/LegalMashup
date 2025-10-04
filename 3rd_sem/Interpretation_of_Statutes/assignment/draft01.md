@@ -227,39 +227,17 @@ In this case the hon'ble Supreme Court held that there is no bar to take the ass
 These are clues inside the Act itself which help to clarify legislative intent.
 |Internal Aid|Explanation|Key Cases|
 |--|--|--|
-|Title (Long & Short)
-|The Long Title gives the scope & purpose of the Act; the Short Title is only for reference.
-|Manohar Lal v. State of Punjab, AIR 1961 SC 418 – Long Title used to understand object of the Punjab Security of Land Tenures Act.|
-|Preamble
-|States the object, scope and purpose. Used when words are ambiguous, but not to override clear provisions.
-|Burrakur Coal Co. v. Union of India, AIR 1961 SC 954 – Preamble used to ascertain legislative intent.|
-|Headings & Marginal Notes
-|Headings of Parts/Chapters or section-side notes can guide meaning but cannot control clear text.
-|Frick India Ltd. v. Union of India, (1990) 1 SCC 400 – Headings help but do not override plain words.|
-|Proviso
-|Carves out exceptions or qualifications to the main section.
-|Shah Bhojraj Kuverji Oil Mills v. Subhash Chandra, AIR 1961 SC 1596 – Proviso can explain scope of main section.|
-|Explanation
-|Clarifies ambiguities or extends meaning of a section.
-|Bihta Co-operative Development & Cane Marketing Union v. Bank of Bihar, AIR 1967 SC 389 – Explanation interpreted to clarify substantive part.|
-|Illustrations
-|Examples appended to sections (e.g., in IPC or BNS) are not part of the enactment but explain application.
-|Dr Mahesh Chandra Sharma v. Raj Kumari Sharma, (1996) 8 SCC 128 – Illustrations useful to clarify intention.|
-|Schedules
-|Appendices containing forms, rates, or procedural details are part of the Act.
-|Bengal Immunity Co. v. State of Bihar, (1955) 1 SCC 763 – Schedules treated as part of the statute.|
-|Definition or Interpretation Clauses
-|Define key terms, often using “means,” “includes,” or “deemed.”
-|State of Bombay v. Hospital Mazdoor Sabha, AIR 1960 SC 610 – “Industry” interpreted with the help of definition section.|
-|Punctuation
-|May be looked at when ambiguity exists but is of limited value.
-|Aswini Kumar Ghose v. Arabinda Bose, AIR 1952 SC 369 – Punctuation may aid interpretation.|
-|Saving & Repeal Clauses
-|Clarify effect of repeal or saving of rights.
-|State of Punjab v. Mohar Singh, AIR 1955 SC 84 – Saving clause given effect to preserve rights.|
-|Keywords
-|Clarify applicability of Law
-|Chairman, Railway Board v. Chandrima Das, (2000) 2 SCC 465 - Article 21 provides for duty of the State to protect dignity of person of any nationality, unlike Article 19 providing for the freedoms of citizens of India only.|
+|Title (Long & Short)|The Long Title gives the scope & purpose of the Act; the Short Title is only for reference.|Manohar Lal v. State of Punjab, AIR 1961 SC 418 – Long Title used to understand object of the Punjab Security of Land Tenures Act.|
+|Preamble|States the object, scope and purpose. Used when words are ambiguous, but not to override clear provisions.|Burrakur Coal Co. v. Union of India, AIR 1961 SC 954 – Preamble used to ascertain legislative intent.|
+|Headings & Marginal Notes|Headings of Parts/Chapters or section-side notes can guide meaning but cannot control clear text.|Frick India Ltd. v. Union of India, (1990) 1 SCC 400 – Headings help but do not override plain words.|
+|Proviso|Carves out exceptions or qualifications to the main section.|Shah Bhojraj Kuverji Oil Mills v. Subhash Chandra, AIR 1961 SC 1596 – Proviso can explain scope of main section.|
+|Explanation|Clarifies ambiguities or extends meaning of a section.|Bihta Co-operative Development & Cane Marketing Union v. Bank of Bihar, AIR 1967 SC 389 – Explanation interpreted to clarify substantive part.|
+|Illustrations|Examples appended to sections (e.g., in IPC or BNS) are not part of the enactment but explain application.|Dr Mahesh Chandra Sharma v. Raj Kumari Sharma, (1996) 8 SCC 128 – Illustrations useful to clarify intention.|
+|Schedules|Appendices containing forms, rates, or procedural details are part of the Act.|Bengal Immunity Co. v. State of Bihar, (1955) 1 SCC 763 – Schedules treated as part of the statute.|
+|Definition or Interpretation Clauses|Define key terms, often using “means,” “includes,” or “deemed.”|State of Bombay v. Hospital Mazdoor Sabha, AIR 1960 SC 610 – “Industry” interpreted with the help of definition section.|
+|Punctuation|May be looked at when ambiguity exists but is of limited value.|Aswini Kumar Ghose v. Arabinda Bose, AIR 1952 SC 369 – Punctuation may aid interpretation.|
+|Saving & Repeal Clauses|Clarify effect of repeal or saving of rights.|State of Punjab v. Mohar Singh, AIR 1955 SC 84 – Saving clause given effect to preserve rights.|
+|Keywords|Clarify applicability of Law|Chairman, Railway Board v. Chandrima Das, (2000) 2 SCC 465 - Article 21 provides for duty of the State to protect dignity of person of any nationality, unlike Article 19 providing for the freedoms of citizens of India only.|
 ### External Aids to Construction
 These are materials outside the statute used when internal aids are insufficient.
 |External Aid|Explanation|Key Cases|
