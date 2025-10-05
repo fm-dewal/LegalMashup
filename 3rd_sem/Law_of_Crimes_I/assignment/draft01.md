@@ -1,7 +1,7 @@
 # Characteristics of the Bharatiya Nyaya Sanhita, 2023
 
 ## Preface.
-The Bharatiya Nyaya Sanhita, 2023 (BNS) is India’s statutory revision and replacement of the Indian Penal Code. It was enacted 25 December 2023 and brought into force in stages (most provisions effective 1 July 2024). The BNS aims to modernize offences, sharpen definitions, consolidate criminal law on secular lines, and introduce new categories of offences and punishments (e.g., organised crime, community service, enhanced penalties, digital-era provisions).
+The Bharatiya Nyaya Sanhita, 2023 (BNS) is India’s statutory revision and replacement of the Indian Penal Code. It was enacted 25 December 2023 and brought into force in stages (most provisions effective 1 July 2024). The BNS aims to modernize offences, sharpen definitions, consolidate criminal law on secular lines, and introduce new categories of offences and punishments (e.g., organised crime, community service, enhanced penalties, digital-era provisions). It is one component of a trio of reforms in substantive criminal law (with the other two being the Bharatiya Nagarik Suraksha Sanhita and Bharatiya Sakshya Adhiniyam) to modernize the criminal justice system. The BNS has 20 chapters and 358 sections, compared to the IPC’s 23 chapters and 511 sections.
 
 The characteristic of BNS are:
 1. Maintenance of Law and Order
@@ -12,6 +12,8 @@ The characteristic of BNS are:
 6. Enhanced Penalties
 7. Recognition of Transgender Rights
 8. Emphasis on victim protection (speedy justice)
+
+This reorganisation fulfils the maxim lex certa et determinata — the law must be certain and determinable.
 
 ## 1. Maintenance of law and order — clarity of police powers and accountability
 One of the stated purposes of BNS is to provide clearer, updated penal provisions that assist law-enforcement in maintaining public order while simultaneously preserving fundamental rights. The BNS restates offences affecting public tranquillity and adds clearer definitions (for instance, “organised crime”) and graded punishments to empower targeted policing responses (e.g., greater maximum sentences for syndicate crimes).
@@ -32,6 +34,8 @@ Example. A hostile foreign hack that places ransomware on servers of an Indian h
 
 Pre-BNS jurisprudence shaped the digital landscape: Shreya Singhal v. Union of India (2015) held that vague penal language regulating online speech (S.66A IT Act) was unconstitutional. The lesson for BNS drafters and courts is clear: modernization must be paired with precise drafting so as not to chill fundamental rights. The BNS’s more granular tech definitions respond to that jurisprudential caution. K.S. Puttaswamy v. Union of India (privacy jurisprudence) also influences how digital searches, seizures, and evidence must be constrained by privacy principles.
 
+Similarly, references to “lunatic” or “unsound mind” have been replaced with “person with mental illness,” aligning with the Mental Healthcare Act, 2017 and the human dignity principle under Article 21.
+
 ## 3. Consolidation of criminal law on secular lines
 The BNS explicitly aims to consolidate and replace the IPC, producing a unified criminal statute expressed in contemporary language and secular framing. The consolidation project also sought to harmonize overlapping special laws and penal provisions to reduce fragmentation that hinders consistent enforcement and adjudication. Official comparative tables map IPC sections to BNS clauses to assist stakeholders in transition.
 
@@ -49,6 +53,8 @@ BNS introduces new offence categories to directly address modern criminal patter
   Recognises lower-scale syndicate-like criminality (repeat petty offences) permitting graded response.
 §113 — Terrorist act
   Creates a statutory definition for terrorism-type acts and associated punishments within the BNS architecture, folding certain earlier UAPA concepts into the new code while preserving constitutional safeguards and the separate special-law framework where necessary.
+
+§124A of the IPC, which criminalised sedition, had long been criticised as a colonial relic used to silence political dissent. The Supreme Court in Kedar Nath Singh v. State of Bihar (1962 AIR 955) upheld its constitutionality but confined its scope to acts involving “incitement to violence or public disorder.” The BNS removes sedition altogether and replaces it with an offence titled “Acts endangering sovereignty, unity, and integrity of India”, thereby narrowing the ambit and preventing misuse.
 
 Example — contract killing. Contract killing is expressly mentioned in the organised-crime formulation; where murder is committed by or at the behest of a syndicate for pecuniary gain, the BNS provides for enhanced punishment and assets forfeiture, making prosecution of criminal entrepreneurs easier.
 
@@ -87,6 +93,67 @@ Challenges. The success of BNS depends on implementation: prosecutorial capacity
 
 Final judicial note (ubi jus ibi remedium). The maxim ubi jus ibi remedium — where there is a right, there is a remedy — underlines the constitutional project: statutory modernization must produce effective remedies (speedy trial, compensation, protections) while preserving due process. The BNS supplies a contemporary statutory structure; courts and implementing agencies must make the promise operative through faithful, rights-sensitive application.
 
+## Comparative Analysis: IPC, 1860 vs. BNS, 2023
+
+### 1. Structural Difference
+The Indian Penal Code, 1860 consisted of 23 chapters and 511 sections, covering a broad range of offences from general explanations to specific crimes.
+In contrast, the Bharatiya Nyaya Sanhita, 2023 streamlines this framework into 20 chapters and 358 sections, thereby reducing redundancies and merging overlapping provisions. The simplification aims to improve clarity, accessibility, and ease of reference for courts, law enforcement, and the public.
+
+### 2. Definitions and Interpretation
+Under the IPC, definitions and general explanations were scattered across Sections 6 to 52A, often requiring cross-reference. The BNS consolidates these definitions into Section 2, arranged alphabetically for convenience.
+The definitions have been modernised — for example, the term “document” now explicitly includes electronic and digital records, such as emails, server logs, and SMS messages. Archaic terms like “lunatic” have been replaced by “person with mental illness,” reflecting constitutional sensitivity and inclusivity.
+
+### 3. Punishments and Sentencing
+Section 53 of the IPC recognised five kinds of punishment — death, imprisonment for life, rigorous or simple imprisonment, forfeiture of property, and fine.
+The BNS retains these categories under Section 4, but importantly adds a new form of punishment: community service. This marks a significant shift toward restorative justice, allowing minor offenders to contribute to society instead of facing incarceration, thus reducing overcrowding in prisons.
+
+### 4. Addition and Removal of Offences
+The BNS introduces approximately 20 new offences and removes or merges 19 provisions from the IPC.
+Notably, it repeals the offence of sedition (Section 124A IPC), which had been criticised as a colonial tool of suppression. In its place, the BNS includes a new, narrowly-defined offence for “acts endangering the sovereignty, unity, and integrity of India.”
+Other outdated offences, such as adultery (Section 497 IPC), are omitted, in line with constitutional jurisprudence under Joseph Shine v. Union of India (2018).
+
+### 5. Modernisation and Technology Integration
+The IPC, drafted in the 19th century, could not foresee digital or cyber-related crimes. The BNS corrects this by explicitly recognising offences that occur through electronic means, such as cyber-fraud, online impersonation, and digital threats in extortion.
+Similarly, it mandates videography during search and seizure operations, and integrates the use of electronic evidence within procedural contexts (harmonised with the Bharatiya Sakshya Adhiniyam, 2023).
+
+### 6. Offences Against the State and Public Order
+Under the IPC, “offences against the State” were broad and vague, particularly under the sedition provision. The BNS replaces this with a more precise categorisation — crimes that “endanger sovereignty, unity, and integrity of India”, thereby narrowing prosecutorial discretion and aligning with democratic values.
+Additionally, organised crime and terrorism are defined and penalised for the first time within the main penal code, rather than through separate legislations, ensuring a unified criminal framework.
+
+### 7. Offences Against Women and Children
+While the IPC contained scattered provisions under various chapters, the BNS consolidates these under Chapter V, dealing specifically with offences against women and children.
+The BNS strengthens punishments for rape, sexual assault, and trafficking, and introduces new categories of crime, such as sexual intercourse by deceitful means or false promise of marriage.
+Further, in gang-rape provisions, the age of the victim recognised as a “major” has been standardised at 18 years, ensuring uniform protection.
+
+### 8. Severity of Punishment and Minimum Sentences
+The IPC allowed flexible sentencing, often with wide judicial discretion.
+The BNS enhances punishments for 33 offences, increases fines in 83 offences, and prescribes mandatory minimum sentences for 23 offences. This change reflects a policy shift toward deterrence, particularly for heinous crimes like rape, mob lynching, and terrorism.
+
+### 9. Language, Clarity, and Sensitivity
+The BNS departs from colonial language. Terms like “lunatic,” “man,” and “wife” have been replaced with gender-neutral alternatives such as “person,” “individual,” or “spouse.”
+Similarly, references to the British Crown or Government have been updated to refer to the Government of India.
+This linguistic reform not only modernises the statute but also aligns with Article 14 (Equality) and Article 21 (Dignity) of the Constitution.
+
+### 10. Inclusion of Contemporary Offences
+A striking feature of the BNS is the inclusion of mob lynching, organised crime, terrorism, and offences by crime syndicates.
+This inclusion reflects a recognition of India’s changing social and technological landscape.
+For instance, Section 111 of the BNS defines and penalises organised crime, covering offences such as kidnapping, cybercrime, and extortion conducted by groups or syndicates — a provision entirely absent in the IPC.
+
+### 11. Philosophy and Legislative Intent
+The Bharatiya Nyaya Sanhita aims to move from a colonial, punitive model to a citizen-centric, justice-oriented system.
+Its guiding philosophy is to ensure speedy, fair, and technology-enabled justice, giving equal importance to victims, society, and the accused.
+Whereas the IPC focused on offences “against the Crown,” the BNS reframes crime as an offence against society and the State of India, embodying the constitutional ethos of sovereignty and human dignity.
+
+### 12. Continuity and Change
+Despite major updates, the BNS retains the basic structure of the IPC, ensuring doctrinal continuity. The general exceptions (such as mistake of fact, accident, necessity, and private defence) remain substantively similar, though with modernised terminology.
+This blend of continuity and reform ensures that Indian criminal jurisprudence remains familiar yet forward-looking.
+
+## Conclusion
+In essence, the Bharatiya Nyaya Sanhita, 2023 represents a complete re-envisioning of India’s substantive criminal law.
+While preserving the conceptual backbone of the IPC, it integrates technological realities, social sensitivities, and constitutional morality.
+Its principal characteristics — simplification, modernisation, deterrence, and inclusivity — position it as a law suited for a 21st-century democracy.
+
+
 References:
 01. https://www.mha.gov.in
 02. https://bprd.nic.in
@@ -106,3 +173,8 @@ References:
 16. Shreya Singhal v. Union of India (2015)
 17. D.K. Basu v. State of West Bengal (1997)
 18. Hussainara Khatoon v. State of Bihar (1979)
+19. https://en.wikipedia.org/
+20. https://makemydraft.in/
+21. https://ijalr.in/
+22. https://www.legalserviceindia.com
+23. https://legalaffairswalla.com
