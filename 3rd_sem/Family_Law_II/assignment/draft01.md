@@ -35,8 +35,8 @@
     2. Ex turpi causa non oritur actio
     3. Pacta sunt servanda
 8. Landmark Judicial Observations
-    1. Abdul Kadir v Salima (1886)
-    2. Hamira Bibi v Zubaida Bibi (1916)
+    1. Abdul Kadir v. Salima (1886)
+    2. Hamira Bibi v. Zubaida Bibi (1916)
 9. Conclusion
 ## Introduction
 In Muslim law, Nikāh is the solemn and sacred contract of marriage that legalizes the relationship between a man and a woman. Unlike Hindu marriage, which is traditionally viewed as a sacrament (sanskara), Muslim marriage is fundamentally a civil contract (‘aqd) with spiritual significance. The Prophet Muhammad (peace be upon him) described marriage as half of faith (nisf al-īmān), thereby blending contractual principles with religious sanctity.
@@ -195,8 +195,8 @@ There is no maximum limit for specified dower however, the minimum dower varies 
 1. Tayabji: Dower is a sum payable by the husband to the wife upon marriage either by an agreement between the parties or by operation of law. It may be prompt (mu'ajjal) or deferred (mu'wajjal)
 2. Wilson: Dower or mehr is the consideration for the surrender of person by wife
 3. Mulla: Dower is a sum of money or any other property, which the wife is entitled to receive from the husband in consideration of marriage. The word consideration is not used in the sense it's used in the Indian Contract Act. It is an obligation imposed upon husband as a mark of respect to his wife.
-4. Saburannussa v Sabdu Sheikh, Cal HC: Muslim marriage is like a contract of sale, where wife is the property and dower is price.
-5. Abdul Qadir v Salima (Justice Mahmood): Dower under Muslim Law is a sum of money or any other property, promised by the husband to be paid or delivered to wife in consideration of marriage. And where no dower is expressly fixed or mentioned at time of marriage, the law confers the right of dower upon the wife.
+4. Saburannussa v. Sabdu Sheikh, Cal HC: Muslim marriage is like a contract of sale, where wife is the property and dower is price.
+5. Abdul Qadir v. Salima (Justice Mahmood): Dower under Muslim Law is a sum of money or any other property, promised by the husband to be paid or delivered to wife in consideration of marriage. And where no dower is expressly fixed or mentioned at time of marriage, the law confers the right of dower upon the wife.
 6. Hamira Bibi v. Zubaida Bibi (1916) 43 IA 294: Dower is a debt payable by the husband.
 ## Core legal propositions
 1. Right to refuse cohabitation (before/ after consummation)
