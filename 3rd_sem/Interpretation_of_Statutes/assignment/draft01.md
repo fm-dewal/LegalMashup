@@ -268,7 +268,7 @@ Aids to construction are indispensable tools of statutory interpretation. Intern
     2. Declaratory or clarificatory statutes are retrospective: Zile Singh v. State of Haryana, 2004
     3. Procedural laws are generally retrospective: Hitendra Vishnu Thakur v. State of Maharashtra, 1994
     4. Penal statutes cannot be retrospective: R v. Prince 1875; Art. 20(1) of the Indian Constitution
-    5. Ex post facto tax laws permissibleL Jawaharmal v. State of Rajasthan, 1966
+    5. Ex post facto tax laws permissible: Jawaharmal v. State of Rajasthan, 1966
     6. Substantive rights not to be impaired: Keshavan Madhava Menon v. State of Bombay, 1951
 5. Prospective Overruling (Judicial Doctrine)
     1. Golak Nath v. State of Punjab, 1967

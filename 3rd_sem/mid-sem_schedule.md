@@ -5,7 +5,5 @@
 | 15           | Special Contract  |  Banking Law |
 | 16           | BNS Criminal Law  |  AI and Law |
 
-October 09
-October 10
 October 11
 October 12
