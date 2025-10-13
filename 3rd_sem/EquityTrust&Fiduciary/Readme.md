@@ -46,7 +46,7 @@ GP Singh
 ## UNIT II Formation of Trust (Total Topics - 04 and Hrs.- 10):
 1. Historical background of Law of Trust, Creation of Trust;
 1. Concept of fiduciary relationship;
-1. Classification of Trust – Simple Trust, Special Trust, Private Trust, Public Trust, Express Trust, Implied Trust, Constructive Trust, Resulting Trust, Precatory Trust, Secret Trust, Voluntary Trust, Illusory Trust, Discretionary Trust, Charitable Trust;
+1. Classification of Trust – Simple Trust, Special Trust, Private Trust, Public Trust, Express Trust, Implied Trust, Constructive Trust, Resulting Trust, Precatory Trust, Secret Trust, Voluntary Trust, Illusory Trust, Discretionary Trust, Charitable Trust, Trust for Value, Protective Trusts, Statutory Trust, Unit Trust;
 1. Distinction between Express and Constructive Trust, Implied Trust
 
 ## UNIT III Powers & Functions of Trustee (Total Topics - 05 and Hrs.- 10):
