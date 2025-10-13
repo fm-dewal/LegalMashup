@@ -267,7 +267,7 @@ Aids to construction are indispensable tools of statutory interpretation. Intern
     1. Presumption against retrospective effect: Govind Das v. ITO, 1976
     2. Declaratory or clarificatory statutes are retrospective: Zile Singh v. State of Haryana, 2004
     3. Procedural laws are generally retrospective: Hitendra Vishnu Thakur v. State of Maharashtra, 1994
-    4. Penal statutes cannot be retrospective: R v. Prince 1875; Art. 20(1) of the Indian Constitution
+    4. Penal statutes cannot be retrospective: R v. Prince 1875; Art. 20(1) of the Indian Constitution; Ratan Lal v. State of Punjab, 1964
     5. Ex post facto tax laws permissible: Jawaharmal v. State of Rajasthan, 1966
     6. Substantive rights not to be impaired: Keshavan Madhava Menon v. State of Bombay, 1951
 5. Prospective Overruling (Judicial Doctrine)
@@ -279,8 +279,8 @@ Aids to construction are indispensable tools of statutory interpretation. Intern
 ### Introduction
 Every State has the right to control every individual on it's territory for which the State legislates the Law to maintain rule of Law. eg. license to own and operate, rules of usage of public roads, restriction and licenses for professionals such as advocates and doctors, conditions and liabilities of social interactions such as marriage and partnerships and, maternity and paternity leaves for taking care of a fetus or child.
 Law is operated in two kinds:
-1. Prospective    Probation of Offenders Act, 1958
-2. Retrospective  Payment of Gratuity Act, 1972
+1. Prospective: Probation of Offenders Act, 1958
+2. Retrospective: Payment of Gratuity Act, 1972
 ### General Principle: Commencement of Legislation
 The general rule of statutory interpretation is that a statute comes into force on the date it receives the President’s (art 111) or Governor’s (art 200) assent or on the date specified in the Act itself. Unless the statute expressly provides otherwise, it is presumed to operate prospectively, i.e., it applies only to future transactions and not to past events. This presumption flows from the rule of law and the principle of fairness: Nova constitutio futuris formam imponere debet non praeteritis - A new law ought to regulate the future, not the past.
 This is because retrospective application may disturb vested rights or impose new liabilities for past conduct.
@@ -295,7 +295,7 @@ Despite the general rule, the legislature is competent to give a statute retrosp
 |Presumption against retrospective effect|Govind Das v. ITO, (1976) 1 SCC 906|Taxing statutes are normally prospective unless there is express language or necessary implication.|
 |Declaratory or clarificatory statutes are retrospective|Zile Singh v. State of Haryana, (2004) 8 SCC 1|An amendment clarifying the legislative intent relates back to the date of the original provision.|
 |Procedural laws are generally retrospective|Hitendra Vishnu Thakur v. State of Maharashtra, (1994) 4 SCC 602|Laws affecting procedure apply to pending actions unless a contrary intention appears.|
-|Penal statutes cannot be retrospective|R v. Prince (1875) LR 2 CCR 154; Art. 20(1) of the Indian Constitution|No person can be punished under a penal law for an act which was not an offence when committed.|
+|Penal statutes cannot be retrospective|R v. Prince (1875) LR 2 CCR 154; Art. 20(1) of the Indian Constitution; Ratan Lal v State of Punjab, 1964|No person can be punished under a penal law for an act which was not an offence when committed. Probation of Offenders Act, 1958 retrospectively nullified RI of 16 year old boy accused of outraging the modesty of a woman.|
 |Ex post facto tax laws permissible|Jawaharmal v. State of Rajasthan, AIR 1966 SC 764|Taxation statutes can be retrospective if clearly intended by the legislature.|
 |Substantive rights not to be impaired|Keshavan Madhava Menon v. State of Bombay, AIR 1951 SC 128|A new law cannot affect vested substantive rights unless expressly provided.|
 ### Prospective Overruling (Judicial Doctrine)
