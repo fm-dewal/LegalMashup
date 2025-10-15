@@ -33,7 +33,6 @@ rights and duties towards each other.
 ## UNIT I Introduction (Total Topics -7 and Hrs.-12):
 1. Evolution of banking and its history in India;
 1. Role of Banking institutions in the socioeconomic development;
-1. Role of banking institutions in the socio-economic development of the country;
 1. Structure and functions of different banking institutions viz. Central Bank, Commercial Banks, Co-operative Bank;
 1. Corporate Social responsibilities and Nationalization of Banks;
 1. Impacts of Liberalization and Globalization on banking sector and disinvestment;
@@ -45,7 +44,9 @@ rights and duties towards each other.
 1. Organizational Structure of the Reserve Bank Of India;
 1. Central Banking function of Reserve Bank Of India;
 1. Collection and furnishing of Credit Information;
-1. Credit Control by RBI; General Provisions and penalties; Provisions of RBI applicable to Banks
+1. Credit Control by RBI;
+1. General Provisions and penalties;
+1. Provisions of RBI applicable to Banks
 
 ## UNIT III Law of Banking Regulations: Banking Regulation Act, 1949 (Total Topics -10 and Hrs. 10):
 1. Aims and objectives of the Act;
