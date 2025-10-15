@@ -38,7 +38,7 @@ The concept of artificial intelligence predates modern science. Ancient myths, l
 4. Renaissance Automata: Leonardo da Vinci designed mechanical knights capable of rudimentary motion.
 5. Ramayan and Mahabharat: The divine craftsman, Vishwakarma is attributed to creating automatons and self-moving machines. The ancient Indian texts refer to the existence of Mantra as algorithm and Yantra as hardware with their combination Tantra as devices for achievement of human goals.
 
-Philosophers from Aristotle to Descartes debated the nature of thought, consciousness, and reasoning. Aristotle’s work on syllogistic logic laid the groundwork for formal reasoning systems, while Descartes’ mechanistic view of the universe inspired later scientists to imagine mechanical reasoning.
+Philosophers from Aristotle to Descartes debated the nature of thought, consciousness, and reasoning. Aristotle’s (384 - 322 BC: father of logic) work on syllogistic logic laid the groundwork for formal reasoning systems, while Rene Descartes’ (17th century: I think, therefore I am) mechanistic view of the universe inspired later scientists to imagine mechanical reasoning.
 
 ## Historical Development of Artificial Intelligence
 The history of AI can be divided into distinct eras of theoretical advancement and practical breakthroughs.
@@ -50,22 +50,21 @@ The history of AI can be divided into distinct eras of theoretical advancement a
 4. Charles Babbage and Ada Lovelace (1830s): Conceptualized the Analytical Engine; Lovelace foresaw machines capable of more than mere calculation.
 
 ### 2. Birth of Computing and Formal Logic (1930s–1940s)
-
-1. Alan Turing (1912–1954): Proposed the concept of a universal machine (Turing Machine) capable of performing any computation. His 1950 paper Computing Machinery and Intelligence posed the famous Turing Test, asking: Can machines think?
-2. Rossum's Universal Robot (1921): A play by Czech author Karl Capek themed, can AI and Humans co-exist if AI becomes sentient? The play is attributed for coining the word 'Robot'.
-3. Gakutensoku (1928): A pneumatic automaton built by biologist Makoto Nishimura. Named "learning from the laws of nature," it could write messages with a pen, change facial expressions, and move its head, arms, and torso.
-4. Norbert Wiener (Cybernetics): Explored feedback systems and control mechanisms, crucial for AI.
+1. Rossum's Universal Robot (1921): A play by Czech author Karl Capek themed, can AI and Humans co-exist if AI becomes sentient? The play is attributed for coining the word 'Robot'.
+2. Gakutensoku (1928): A pneumatic automaton built by biologist Makoto Nishimura. Named "learning from the laws of nature," it could write messages with a pen, change facial expressions, and move its head, arms, and torso.
+3. Norbert Wiener (Cybernetics): Explored feedback systems and control mechanisms, crucial for AI.
 
 ### 3. The Dawn of AI (1950s)
 1950: Turing Test formalized as a measure of machine intelligence.
+  Turing Machine, a universal machine capable of performing any computation.
+  Computing Machinery and Intelligence, 1950 paper:
+    The Turing Test: Can machines think?
 1951: Christopher Strachey developed the first checkers-playing program.
 1955: John McCarthy coined the term “Artificial Intelligence.”
 1956 Dartmouth Conference: Often considered the birth of AI as a field, where pioneers like McCarthy, Marvin Minsky, Claude Shannon, and Herbert Simon laid research goals for intelligent machines.
 
 ### 4. Early Optimism (1956–1974)
 Programs like the Logic Theorist (Newell & Simon) and General Problem Solver demonstrated reasoning capabilities. Early AI showed promise in algebraic problem-solving, game playing (chess, checkers), and language translation. Governments, especially in the U.S. and U.K., funded AI research heavily.
-1957-1979: Maturity of AI
-1958: John McCarthy: Lisp programming language: list processing language to facilitate symbolic computation.
 1961: General Motors, New Jersey: Robots used in industry, the first of it's kind
 1966: First chatbot: later termed AIBot
 1973: British scientists started working on AI
@@ -94,7 +93,7 @@ Explosion of big data and GPU computing enabled deep neural networks.Breakthroug
 2011: IBM Watson won Jeopardy.
 2015: Elon Musk, Stephen Hawking and Steve Wozniak submitted application for restriction of use of AI in making weapons
 2016: Google DeepMind’s AlphaGo defeated world Go champion Lee Sedol.
-2016: Sofia: 1st humanoid to receive citizenship
+2016: Sofia: 1st humanoid to receive citizenship - by UAE
 2018: Ali Baba launched Chinese language processing and translator for 21 languages
 2021: Google's AI - Alpha Star: amongst 0.2% players to complete the game Star Craft
 2018–2024: OpenAI’s GPT series  demonstrated human-like natural language generation
