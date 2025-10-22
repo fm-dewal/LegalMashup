@@ -4,9 +4,7 @@
     "*": "plain text",
   },
   "editor.tabSize": 2,
-  "editor.rulers": [
-    52
-  ],
+  "editor.rulers": [52],
   "editor.wordWrap": "on",
   "cSpell.words": [
     "Adhiniyam",
