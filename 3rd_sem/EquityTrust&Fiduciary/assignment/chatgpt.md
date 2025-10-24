@@ -4,7 +4,7 @@
 
 The maxim “He who comes into equity must come with clean hands” or “one who seeks equity must come with clean hands” is one of the most fundamental principles governing the administration of equitable jurisdiction. It embodies the moral conscience of the court, ensuring that a person seeking an equitable remedy must act honestly and fairly. Originating from English Chancery Courts, this maxim forms a cornerstone of equitable jurisprudence and is widely recognized in Indian law as well.
 
-Equity, in its essence, supplements the rigidity of common law by infusing justice, fairness, and conscience into legal proceedings. However, it does not extend its relief to a person who himself has engaged in fraudulent, deceitful, or unconscionable conduct. Thus, the maxim acts as both a shield and a sword—shielding courts from being misused and cutting off the claims of dishonest litigants.
+Equity, in its essence, supplements the rigidity of common law by infusing justice, fairness, and conscience into legal proceedings. However, it does not extend its relief to a person who himself has engaged in fraudulent, deceitful, or unconscionable conduct. Thus, the maxim acts as both a shield and a sword — ~~shielding courts from being misused and cutting off the claims of dishonest litigants.~~
 
 ### Meaning and Origin of the Maxim
 
@@ -20,7 +20,7 @@ Equity being a court of conscience, the applicant’s conduct must be free from 
 
 ### Relation to Legal and Equitable Remedies
 
-While the rule of clean hands applies primarily to equitable remedies—such as injunctions, specific performance, and rescission—it does not ordinarily affect legal rights enforceable under statutory provisions. For instance, a person may still recover damages for breach of contract even if his conduct was morally questionable, provided it was not legally fraudulent.
+While the rule of clean hands applies primarily to equitable remedies, such as injunctions, specific performance, and rescission, it does not ordinarily affect legal rights enforceable under statutory provisions. For instance, a person may still recover damages for breach of contract even if his conduct was morally questionable, provided it was not legally fraudulent.
 
 However, in the context of equitable relief, the courts exercise discretion. The relief of specific performance, injunction, rectification, or recession under the Specific Relief Act, 1963 (India) is subject to the applicant’s conduct. Section 16(c) of the Act expressly provides that a plaintiff seeking specific performance must have “performed or has always been ready and willing to perform the essential terms of the contract,” signifying good faith and clean hands.
 
@@ -67,8 +67,7 @@ While the maxim is strictly applied, there are limited exceptions:
 
 Under the Bharatiya Nyaya Sanhita (BNS), 2023, the principle indirectly operates through provisions relating to fraudulent intention and misuse of process. For example:
 
-§336 (Cheating and Dishonest Inducement) punishes deceitful conduct, reinforcing that dishonesty bars legal relief.
-§353 (Forgery and Fraudulent Acts) ensures that false documents or misrepresentations cannot found a legal claim.
+~~ §336 (Cheating and Dishonest Inducement) punishes deceitful conduct, reinforcing that dishonesty bars legal relief. §353 (Forgery and Fraudulent Acts) ensures that false documents or misrepresentations cannot found a legal claim. ~~
 
 Similarly, the Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023, upholds judicial integrity by empowering courts to dismiss frivolous or mala fide proceedings. Thus, Indian procedural and substantive laws align with the clean-hands doctrine to safeguard justice.
 
