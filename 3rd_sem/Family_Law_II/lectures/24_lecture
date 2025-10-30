@@ -65,7 +65,7 @@ Nature:
   | |A B | C  |
   | ==========|
 
-if A wants to sell,
+if A->X: wants to sell/ exchange
 1st priority to preempt: B
 2nd: C
 3rd: D

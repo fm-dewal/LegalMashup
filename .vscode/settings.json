@@ -31,5 +31,7 @@
   "files.trimTrailingWhitespace": true,
   "cSpell.language": "en,en-GB",
   "files.autoSave": "afterDelay",
+  "editor.emptySelectionClipboard": false,
+  "editor.suggest.selectionMode": "never",
 
 }
