@@ -1,0 +1,85 @@
+Data Privacy and AI (Unit II - last topic)
+
+evolving field of law
+conflicts
+1. Data sharing is needed for societal welfare
+2. Right to life - need of privacy - must not be shared
+
+Why do we need data?
+Why is there a conflict between data and private rights?
+Need of data for training AI/ML, LLMs, AGI
+
+Data consists of
+social media, blogs, mails, personal info: geographical location, mood, purchase capacity
+metadata: videos, images
+
+need of laws to secure privacy
+
+----------------------------------------------------
+Types of Data
+1. Input data - prompts
+Advocates and clients - using AI tools
+initially prompts are confidential - sensitive therapist use cases also
+data is always available with service providers
+privilege issues - attorney and client - confidentiality clauses - vicarious liability
+
+2. Output data and hallucinations
+Incorrect output is akin to hallucination
+In certain cases, AI is observed to generate incorrect information
+including misrepresentation of data, inventing data - leading to defamation and violation of data accuracy principles
+
+----------------------------------------------------
+Indian and Global perspective of data privacy
+
+GDPR: Global Data Protection Regulation
+EU is paving the way for the world
+
+Global implies world, natre
+
+DPDP, 2018 a replicate of GDPR
+DPDP, 2023 a diluted/ watered-down version
+
+EU's GDPR is the Gold Standard and directly impacts AI development globally
+
+----------------------------------------------------
+GDPR principles
+
+1. There must be lawful basis for processing data
+  destruction of any copy or storage of personal data, document
+  permission for every usage
+  destruction upon demand or after usage
+  maintain transactions and records of such obtains, retrievals and usages
+
+  booking of hotels, trains, etc: storing of Aadhar, PAN, etc - data must be destroyed after use
+  applicable to cyber space also
+
+2. Purpose and Limitation: data collected for one purpose cannot be repurposed for another use
+  Singapore Trial of Google
+    not to use emails for AI training
+    browser shall not repurpose data provided. eg. filling of Google Forms
+  Update on facebook/ whatsapp not to repurpose messages, profiles, posts
+  Majority following a certain perspective does not imply correct - criticism of democracy
+
+  * Movie: one battle after another (Leonardo-di-Capri)
+
+3. Data minimization: basis, principle of AI
+  "more data is better" Principle - anti-thesis of data minimization????~~
+  Privacy of tribes living in the nude in nature?
+  Famous observation: clean windows:privacy established
+  closed doors: privacy exposed - Paradox
+  actual privacy breach - looking into tribal lifestyle of remote and hidden tribes
+
+4. Rights of data subject
+  right to erasure - right to be forgotten
+  Google Spain case: It is technically very challenging to remove an individual's data from a fully trained AI model
+  This is akin to perception - extremely hard to change
+  Theory: mistakes, act - part of history - erasure dangerous to society - loss of accountability and traceability
+  eg. Minister without passing 9th standard and 7 murder cases
+  CMKar book: what is history? (** history is poised to be one of the most important domains in future)
+  Future actions affect past as well... how? we are a totality - Einstein
+
+5. Automated decision making and profiling
+  AI Minister of Albania and her 83 children
+  Presumption: cannot be corrupted - accountability?
+  Book: Mind Hunter - Psychological profiling of Narendra Modi post-Godhra riots
+  Politicians - treat society as a laboratory
