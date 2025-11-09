@@ -32,15 +32,16 @@ GP Singh
 1. The nature of equity and emergence of law of trust from equity;
 1. History of courts of equity;
 1. Maxims under law of equity –
-    1. Equity will not suffer a wrong to be without a remedy,
-    1. He who seeks equity must do equity,
-    1. He who comes into equity, must come with clean hands,
-    1. Delay defeats equity,
-    1. Equality is Equity,
-    1. Equity looks to the intent rather than form,
-    1. Equity looks on that as done which ought to have been done,
-    1. Equity imputes an intention to fulfill an obligation, Where there is equal equity, the law shall
-    1. prevail, Where the equities are equal, the first in time shall prevail,
+    1. Equity will not suffer a wrong to be without a remedy
+    1. He who seeks equity must do equity
+    1. He who comes into equity, must come with clean hands
+    1. Delay defeats equity
+    1. Equality is Equity
+    1. Equity looks to the intent rather than form
+    1. Equity looks on that as done which ought to have been done
+    1. Equity imputes an intention to fulfill an obligation
+    1. Where there is equal equity, the law shall prevail
+    1. Where the equities are equal, the first in time shall prevail
     1. Equity acts in personam
 
 ## UNIT II Formation of Trust (Total Topics - 04 and Hrs.- 10):
