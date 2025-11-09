@@ -27,7 +27,7 @@ may disturb vested rights, courts
 generally presume legislation to
 be prospective unless clearly stated.
 
-### General Rule
+### General Rule (bhavishya-lakshi)
 The Supreme Court has held that
 a statute is presumed to operate
 prospectively unless the language
@@ -41,7 +41,7 @@ matters already concluded.
 Lex prospicit non respicit
 the law looks forward, not backward.
 
-### Retrospective Operation
+### Retrospective Operation (bhoot-lakshi)
 However, retrospective effect
 may be permitted in certain cases,
 especially in procedural or

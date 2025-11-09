@@ -33,7 +33,7 @@ subject always to judicial
 review under the Basic Structure
 Doctrine of the Constitution.
 
-Thus, interpretation operates
+Interpretation operates
 as a bridge between legislative
 intent and judicial application.
 
@@ -58,7 +58,6 @@ intent and judicial application.
       to avoid inconsistency.
    i. The House of Lords applied this
       rule to prevent contradictions
-      within a statute
       between statutory provisions.
       Grey v. Pearson (1857) 6 HL Cas 61.
    ii. Ut res magis valeat quam pereat
