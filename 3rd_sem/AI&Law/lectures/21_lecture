@@ -63,11 +63,23 @@ GDPR principles
   * Movie: one battle after another (Leonardo-di-Capri)
 
 3. Data minimization: basis, principle of AI
-  "more data is better" Principle - anti-thesis of data minimization????~~
+  "more data is better" - anti-thesis of data minimization????
   Privacy of tribes living in the nude in nature?
   Famous observation: clean windows:privacy established
   closed doors: privacy exposed - Paradox
   actual privacy breach - looking into tribal lifestyle of remote and hidden tribes
+  ----------------------------------
+  High-quality, relevant, and diverse data is more important than sheer volume.
+
+  Data minimization:
+  i. Optimization Algorithm
+    reduce data points without loosing relevant information by operation of legal provisions
+  ii. Anonymize Algorithm
+    obfuscate data using k-anonymity, differential privacy, or any other algorithm to protect privacy
+  iii. Deletion Algorithm
+    delete data by operation of legal provisions
+  x. in the current version of AI/ML, forgetting by an AI model is not designed
+  * Google Spain case
 
 4. Rights of data subject
   right to erasure - right to be forgotten

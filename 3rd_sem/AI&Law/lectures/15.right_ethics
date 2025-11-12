@@ -1,0 +1,59 @@
+Human Rights and Ethics in AI
+1. Data bias
+2. Algorithmic bias
+3. Real world consequences
+4. Avoid oversights means prevent unintentional failures
+5. Need for human oversight means human supervision necessary
+
+----------------------------------------------------
+Data bias: AI systems learn from the data they are trained on, and if that data contains
+  historical or societal biases, the AI will
+  learn and replicate them.
+Algorithmic bias: Bias can be
+  built into the algorithms themselves, leading to
+  skewed outcomes even when the
+  training data seems neutral.
+Real-world consequences: These biases can have
+  serious consequences, affecting an individual's
+  ability to get a job, receive fair healthcare, or get a fair judgment
+  in the justice system.
+Oversights: The cases highlight the
+  critical need for
+  robust testing, auditing, and
+  ethical considerations in the
+  development and deployment of AI systems.
+* usage, training, periodic testing, versioning
+
+----------------------------------------------------
+Case Study 1: AI recruitment bias
+Facts:
+  Global Legal Insights, UK, investigation,
+  fictitious CVs and names to test AI recruitment tools.
+Observations:
+  i. CVs with names typically associated with white or Asian ethnicities were
+    favored for some roles over those linked to Black or Hispanic backgrounds.
+  ii. Female names were disproportionately suggested for HR roles.
+  iii. Black female candidates were
+    less likely to be shortlisted for technical roles like software engineering.
+Conclusion:
+  The AI was replicating and amplifying historical and societal
+  gender and racial biases found in the data it was trained on.
+
+----------------------------------------------------
+Case Study 2: AI in healthcare
+Facts:
+  Study by University College London (UCL) investigated
+  gender bias in AI tools used to screen for
+  liver disease based on blood tests.
+Observations:
+1. The AI models, trained on a dataset primarily from
+  India, missed 44% of liver disease cases in women compared to 23% in men.
+2. largest gender gap, performing the worst for women
+  by two algorithms deemed the best overall
+Conclusion:
+1. bias was present in the best-performing algorithms.
+  The AI's performance was significantly worse for women, and this
+2. health inequalities
+  medical AI could worsen
+
+----------------------------------------------------

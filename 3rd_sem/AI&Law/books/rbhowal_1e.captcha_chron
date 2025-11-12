@@ -1,0 +1,27 @@
+https://www.adaptworldwide.com/insights/2018/the-evolution-of-captcha
+Written by: Georgiana Hunter-Cozens
+Date: 18.09.18
+
+CAPTCHA stands for
+Completely Automated Public Turing Test
+to Tell Computers and Humans Apart
+
+developed in the early 2000s
+warped text
+- data utilized by Google to preserve books
+- supervised OCR-ML/AI
+Turing Test: knowledge
+
+reCaptcha - 2014
+automated bots able to mimic human users
+solution - simple box - tracks approach (mouse & keyboard) towards self
+Turing Test: behavior
+
+reCaptcha.v2
+Turing Test: evaluations - Machine to Machine
+Object Identification: frustrate impersonating bot
+pictures, games, puzzles
+
+Honey Pot
+Fill forms for users
+Prevent spambots from mixing users information
