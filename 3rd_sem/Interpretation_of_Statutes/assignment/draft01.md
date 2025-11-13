@@ -158,9 +158,9 @@ In the case of criminal contempt of Court, the Supreme Court judgement imbibed t
 ### State of Punjab v. Qaisar Jehan Begum, AIR 1963 SC 1604
 related: whatsapp message not proper form of delivery of summons
   court proceedings - summons under Civil Procedure Code - to person - delivered by-hand
-Case: Land issue - summon sent/ not sent - Quashal Shah Begum not knowing of proceeding
+Case: Land issue - summon sent/ not sent - Qaisar Jehan Begum not knowing of proceeding
 - judgement passed - lekhpal informs of land transferred
-Quashal Shah Begum goes to Court
+Qaisar Jehan Begum goes to Court
 - judge had written: issue summons
 - no merely writing enough - delivery and information of delivery by Court
 Supreme Court: quashed entire proceedings - summon not proper
