@@ -21,7 +21,7 @@ relaxed rigidities of Locus Standi
 1. Epistolary Jurisdiction
 > AIR 1984 SC 802: Bandhua Mukti Morcha v. UoI
 2. not usurp legislative role, caution on over activism
-> AIR 1987 SC 1109: Sacchitanand v. State of West Bengal
+> AIR 1987 SC 1109: Sachidanand v. State of West Bengal
 
 ### No suo-moto cognizance of news
 without consulting with Chief Justice - on the suo-moto cognizance of Dengu Fever in Delhi (1999) and deputing lawyers to report hospital conditions to devise future directions
@@ -74,29 +74,31 @@ Devised a three-tier syllabus for various ranks of the police personnel ranging 
 | Why | When | Who |
 | -- | -- | -- |
 |Doctrine of Basic Structure, Kerala Land Reforms, Fundamental Right to Property | AIR 1973 SC 1461 | Kesavananda Bharti v. State of Kerala|
-|Fees ! Education ! ~ | AIR 1973 SC 2178 | Unni Krishnan v. State of A.P.|
+|Private Capitation Fees bound by State Government| AIR 1973 SC 2178 | Unni Krishnan v. State of A.P.|
 |Due process of Law - golden triangle | AIR 1978 SC 0759 | Maneka Gandhi v. Union of India|
-|Right to livlihood | (1985) 3 SC 0545 | Olga Tellis v. Bombay Municipal Corporation|
 |Bearer Bond case - ethical grounds rejected | AIR 1981 SC 2138 | RK Garg v. Union of India|
-|resourceful litigant benefitting from rigid technicalities of court procedure | (1988) 2 SCC 0602 | AR Antuley v. Union of India|
+|resourceful litigant benefitting from rigid technicalities of court procedure | (1988) 2 SCC 0764 | AR Antulay v. Union of India|
 |Judges Transfer's case: justice for all under Art 32 and Art 226| AIR 1982 SC 0149 | SP Gupta v. Union of India |
-|PIL: PAVEMENT DWELLERS|AIR 1986 SC 180 | Olga Tellis v. Bombay Municipal Corporation|
+|PIL: PAVEMENT DWELLERS| AIR 1986 SC 180 | Olga Tellis v. Bombay Municipal Corporation|
+|>> Right to livlihood | (1985) 3 SC 0545 | Olga Tellis v. Bombay Municipal Corporation|
+
 |LIFE WITH DIGNITY ~ | xxx-xxxx-xx-xxxx | DK Basu v. State of West Bengal|
-|>> DMV Act recognized live-in |2018 (2) KLT 783 (SC)|Nandkumar v. State of Kerala|
+|>> DMV Act recognized live-in |2018 (2) KLT 783 (SC)|Nandakumar v. State of Kerala|
+
 |PIL: PRISON REFORMS|2018 (3) SCALE 52 | In re inhuman conditions 1382 prisons
 |>> life not a mere animal existence|AIR 1997 SC 3021|Gaurav Jain v. Union of Delhi|
-|>> adequate nutrition, clothing and shelter|AIR 1987 SC 746|Francis Coralie v. Union Territory of Delhi|
+|>> adequate nutrition, clothing and shelter|AIR 1981 SC 746|Francis Coralie v. Union Territory of Delhi|
 |>> right to wholesome environment|AIR 1987 SC 1086|MC Mehta v. Union of India|
 |>> right to speedy trial|1998 SC|Rajdeo Saharma v. State of Bihar|
 ||(1980) 1 SCC 91|Husainara Khatoon v. State of Bihar|
 |PIL: CONVICTED PRISONERS AND UNDERTRIALS | 1978 | Hussainara Khatoon v. State of Bihar
 || 1980 | Sunil Batra v. Delhi Administration|
-|>> right to compensation| 1983 | Rudal Shah v. State of Bihar |
-|| 1984 | Sebestian Hongry v. Union of India |
-|| 1986 | Bhim Singh v. State of Jammu and Kashmir |
-|| 1980 | Kadra Pahadia v. State of Bihar |
+|>> right to compensation| AIR 1983 SC 1086 | Rudul Sah v. State of Bihar |
+|| 1984 | Sebastian Hongray v. Union of India |
+|| 1986 | Bhim Singh v. State of J & K |
+|| 1980 | Kadra Pahadiya v. State of Bihar |
 || 1981 | Bihar Blinding case, <br> Khatri v. State of Bihar   |
-|| 1987 | Surya Narayan Singh v. State of Bihar |
+|| 1987 | Surya Narain Singh v. State of Bihar |
 |PIL: BONDED LABOURS | 1984 | Bandhua Mukti Morcha v. Union of India |
 |>> right to release and rehabilitation| (1991) 4 SCC 0177 | settled supra |
 || 1984 | Neerja Choudhari v. State of Madhya Pradesh |
