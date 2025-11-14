@@ -10,3 +10,6 @@ Symbols used and their unicodes
   Ctrl + Shift > provide code > press Enter
 ₹ 20b9
 § 00a7
+
+Sayings:
+1. Latin ke bhoot baaton se nahi maante - Audi Alteram Partum
