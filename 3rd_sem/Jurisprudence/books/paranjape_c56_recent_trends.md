@@ -160,24 +160,21 @@ Devised a three-tier syllabus for various ranks of the police personnel ranging 
 || 1981 | Gopalanchari v. State of Kerala |
 || <b>PLEA BARGAINING UNCONSTITUTIONAL |
 | >> 1999_8_scc_638_644 | 2000 | State of UP v. Chandrika |
-
-
-
-|| 1980 | Abdulrehmanbhai Sheikh v. State of Gujarat |
-|| 1983 | Thippaswamy v. State of Karnataka |
-|| 2013 | State of Haryana v. Janak Singh and others |
-|| <b>ARBITRARY ARREST |
-|| 1978 | Charles Shobraj v. Supt. Central Jail |
-|| 1983 | TV Vetheswaran v. State of Tamil Nadu |
-|| 1993 | Neelabati Behera v. State of Orissa |
-|| 1997 | DK Basu v. State of West Bengal |
+|~| 1980 | Abdulrehmanbhai Sheikh v. State of Gujarat |
+|~| 1983 | Thippaswamy v. State of Karnataka |
+|~| 2013 | State of Haryana v. Janak Singh and others |
+|~| <b>ARBITRARY ARREST |
+|~| 1978 | Charles Shobraj v. Supt. Central Jail |
+|~| 1983 | TV Vetheswaran v. State of Tamil Nadu |
+|~| 1993 | Neelabati Behera v. State of Orissa |
+|~| 1997 | DK Basu v. State of West Bengal |
 ||
 
 ### Exemplary Damages for Misfeasance by Public Servants - A new trend
-1. AIR 1997 SC 83, AIR 1997 SC 1886
+1.~ AIR 1997 SC 83, AIR 1997 SC 1886
   Common Cause, A Regd. Society v. Union of India
-2. AIR 1996 SC 3538: Common Case, A Regd. Society v. Union of India
-3. AIR 1997 SC 1483: Shiv Sagar v. Union of India
+2.~ AIR 1996 SC 3538: Common Case, A Regd. Society v. Union of India
+3.~ AIR 1997 SC 1483: Shiv Sagar v. Union of India
 
 
 ----------------------------------------------------
