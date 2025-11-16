@@ -4,10 +4,10 @@
 |why|when|what|page_no|
 |--|--|--|--|
 | <b>Introduction                        ||| 002 - 019 |
-||| Rylands v. Fletcher | 16, 63 |
-||| Selvi v. State of Karnataka | 16, 57 |
+| strict liability - hazardous substance escape premises, mens rea not necessary, principal liable if independent person as agent | 1868 | Rylands v. Fletcher | 16, 63 |
+| art. 20(3), 21; lie-detection, narco-analysis, brain mapping; murder charges; rights, duties and liabilities | 2010 | Selvi v. State of Karnataka | 16, 57 |
 | <b>Purpose, function                   ||| 020 - 055 |
-||| Brown v. BCA Trading Ltd. | 41 |
+| predictive coding recognized for discovery | 2017 | Brown v. BCA Trading Ltd. | 41 |
 ||| Da Silva Moore v. Publicis Groupe | 41 |
 ||| Moore v. Publicis Groupe | 41 |
 | <b>responsibility, liability, rights  ||| 056 - 104 |
