@@ -1,0 +1,164 @@
+Offences affecting Human Body
+
+Organised Crime: §111
+  Ingredients §111(1)
+  Punishment  §111(2-7)
+
+Petty Organized Crime: §112
+  Ingredients §112(1)
+  Punishment  §112(2)
+
+Terrorist Act: §113
+  Ingredients §113(1)
+  Punishment  §113(2-7)
+
+----------------------------------------------------
+Introduction
+
+Not in IPC1860 - added in BNS2023 [§111 - §113]
+These are new offences added by legislature
+Central Legislature
+
+Existing statutes (State Legislatures):
+1. Maharashtra Organized Crime Act
+2. Gujarat Organized Crime Act
+
+Why punish? deterrence, maintain law & order, reformation
+
+§113: State police enabled
+UAPA: NIA - more than one State involved
+BNS:113 or UAPA -> chosen by Superintendent of Police
+
+----------------------------------------------------
+§111: Organized Crime
+
+(1) definition: continuing unlawful activity
+
+i kidnapping
+ii robbery
+iii vehicle theft
+iv extortion
+v land grabbing
+vi contract killing/ supari
+vii economic offence
+viii cyber crimes
+ix trafficking of persons
+x drugs
+xi weapons or illicit goods or services
+xii human trafficking for prostitution or ransom
+
+    CDEE-KL-PRR-ST-VW
+    cyber drugs economic extortion
+    kidnapping land
+    prostitution ransom robbery
+    supari trafficking
+    vehicle weapons
+
+by any/ group of person(s)
+
+acting: in concert; singly or jointly; member of an organised crime syndicate
+
+by use of: violence; threat of violence; intimidation; coercion; unlawful means
+
+to obtain: direct/ indirect material benefits, financial benefit
+
+Explanation:
+1. Organized Crime Syndicate: 2 or more - singly or jointly - syndicate or gang
+
+2. continuing unlawful activity: prohibited by law - cognizable - 3 years or more
+ - done by OCS (or on behalf) - more than 1 charge sheets within a period of 10 years
+ - cognizance by Court - includes economic offence
+
+3. economic offence:
+  - criminal breach of trust - forgery
+  - currency counterfeiting - government notes
+  - hawala transactions
+  - mass marketing fraud - defraud several persons
+
+----------------------------------------------------
+§112: Petty Organised Crime
+(1) member of group or gang - singly or jointly
+act:
+  i. theft
+  ii. snatching
+  iii. cheating
+  iv. unauthorised selling of tickets
+  v. unauthorised betting or gambling
+  vi. selling of public examination papers
+  any other similar criminal act
+
+Explanation:
+theft: i. trick theft (misguide, digital arrest)
+       ii. theft from vehicle, dwelling house or business premise
+       iii. cargo theft
+       iv. pick pocketing
+       v. card skimming
+       vi. shoplifting
+       vii. theft of ATM
+
+----------------------------------------------------
+§113: Terrorist Act
+act - intent - threaten or likely to threaten
+unity, integrity, sovereignty, security or economic security
+of India
+OR
+intent - to/ likely to - strike terror in the people
+in India or any foreign country
+
+(a) bombs, explosives, firearms
+  , chemical warfare/ agents (bio, nuclear, radioactive, otherwise)
+  cause
+  i. death/ injury - person
+  ii. loss/ damage/ destruction - property
+  iii. disruption - essential supplies
+  iv. damage monetary stability - counterfeit currency
+  in India or in foreign - defence of India
+
+(b) overawe by criminal force - cause/ attempt death, injury
+  public functionary
+
+(c) detain, kidnap, abduct - to pressurize Government of India
+  do an act/ abstain someone from doing
+
+----------------------------------------------------
+Punishments:
+
+§112(2) Petty Organized Crime: 1 to 7 years
+                              and fine
+
+§303: theft: up to 3 years
+  2nd: Rigorous Imprisonment: 1 to 5 years
+
+§111(2): (a) death: death or imprisonment for life
+                    and fine greater than ₹20 lakhs
+          (b) other: 5 years to imprisonment for life
+                    and fine greater than ₹5 lakhs
+§113(2) fine not mentioned
+
+---------------
+§111(3): abets, attempts, conspires, knowingly facilitates, preparatory act
+  greater than 5 years, imprisonment for life
+  and fine greater than ₹5 lakhs
+§113(3): advocates, incites, facilitates commission
+  greater than 5 years, imprisonment for life
+  and find
+
+-----------------
+§111(4): member of Organized Crime Syndicate
+      greater than 5 years, imprisonment for life
+      and fine greater than ₹5 lakhs
+§113(4): organise (cause) camps, facilitate commission
+  greater than 5 years, imprisonment for life
+  and fine
+
+---------------------
+§111(5): intentionally - harbour/ conceal
+  not if spouse
+  greater than 5 years, imprisonment for life
+  and fine greater than 5 lakhs
+§113(5): member of terror organization
+  imprisonment for life and fine
+
+-------------------------
+(6)
+(7)

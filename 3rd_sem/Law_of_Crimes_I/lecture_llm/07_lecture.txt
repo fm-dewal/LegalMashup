@@ -1,0 +1,76 @@
+Fundamentals of Crime and Punishment
+
+Jurisdiction under BNS, 2023
+
+1. Meaning of Jurisdiction
+2. Types of Jurisdiction
+3. Jurisdiction under BNS, 2023
+
+Leading Cases:
+Mobarik Ali          v. State of Bombay
+State of Maharashtra v. MH George
+
+----------------------------------------------------
+Jurisdiction: power of Court to decide a case
+  authority of Court
+
+Types
+1. Territorial Jurisdiction
+  based on geographical boundaries
+2. Subject matter
+  i   civil
+  ii  criminal
+  violation of Fundamental Rights
+    original jurisdiction of HC
+3. Pecuniary jurisdiction
+  based on monetary value involved in the case
+4. Personal jurisdiction
+  military Court
+5. Appellate Jurisdiction
+  Original Jurisdiction
+
+----------------------------------------------------
+Suit for partition of agricultural land:
+  tehsildar::tehsil -> SDM -> DM ->
+    original
+    juridiction
+
+Revenue Courts
+
+Court:
+  classification: civil, criminal, constitutional,
+    revenue
+
+  tehsildar: judicial capacity
+
+  assistant collector in charge
+  commissioner
+  board
+  HC/ SC
+
+----------------------------------------------------
+Jurisdiction under BNS, 2023
+Application of BNS
+
+§1(3)
+  Every person
+  within India
+
+§1(4)
+  beyond India, overriding effect
+
+§1(5)
+  (a) citizen of India
+    eg. without India => High Seas
+  (b) any person
+    ship/ aircraft registered in India
+  (c) cyber crime
+    computer resource located in India
+
+Territorial Jurisdictions
+
+Mobarak Ali v. State of Bombay
+  money scam by Pakistani citizen
+  contract for rice worth 15L, 5L advance paid
+  contractor, agent absconded
+  Held guilty, breach of contract

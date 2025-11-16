@@ -1,0 +1,95 @@
+General Exceptions
+consent
+
+§27: Act done in good faith for benefit of child or person of unsound mind, by, or by consent of guardian
+
+§28: Consent known to be given under fear or misconception
+
+* R v. Flattery
+
+§29: Exclusion of acts which are offences independently of harm caused
+
+§30: Act done in good faith for the benefit of a person without consent
+
+----------------------------------------------------
+Consent is a General Exception under BNS
+and is subject to other exceptions
+
+§25: with consent - 18+ years of age - not to cause death or grievous hurt
+
+§26: no age bar - after taking consent
+
+----------------------------------------------------
+§27: §26 is controlled by §27
+  child or person of unsound mind
+  age less than 12 years
+done in good faith
+benefit of person (less than 12 years of age or of unsound mind)
+consent: express or implied: or guardian or other person having lawful charge of that person
+
+Exception does not extend to
+(a) intentional causing of death or attempt to cause death
+(b, c) act likely to cause b.death||c.grievous_hurt
+  for any other purpose other than (exception within exception)
+  (i) preventing death or grievous hurt
+  (ii) curing of any grievous disease or infirmity
+(d) abetment to any of above (a, b, c)
+
+§26: does not extend to property??
+
+Conditions for the application of §27 / Ingredients of §27
+1. act must be done for th benefit of the person who is either a minot under 12 years of age or a person of unsound mind
+2. act must be done in good faith
+3. act must be done by the consent of the guardian or by consent of other person having lawful charge of that person
+4. the consent may be either express or implied
+
+----------------------------------------------------
+§30: Act done in good faith for benefit of a person without consent
+
+Explanation: mere pecuniary benefit is not benefit within the meaning of §26, §27 and §30
+
+Illustrations (4)
+(c) surgeon: sees a child suffer an accident
+  likely fatal unless an operation is performed immediately
+
+(d) house on fire - people on ground with blankets
+  child dropped from window
+
+For the application of §30, following conditions must be met (Ingredients)
+1. Act must be done for the benefit of a person
+2. Act must be done in good faith
+3. Act must be reasonable in the circumstances of the case
+4. Act may be done without that person's consent
+  or without consent of some other person on his behalf
+  (a) if the circumstances are such that it is impossible for that person to signify consent; or
+  (b) if that person is incapable of giving consent and has no guardian or other person in lawful charge of him from whom it is possible to obtain consent in time
+
+----------------------------------------------------
+§29: Exclusion of acts which are offences independently of harm caused
+
+Exceptions in §25, §26 and §27 do not extend to acts which are offences independently of any harm caused - to person giving/ on-behalf-of-whom-received consent
+
+Illustration: miscarriage caused by consent - liable as offences
+  causing miscarriage is an independent offences
+
+----------------------------------------------------
+§28: consent given under fear or misconception
+Section deals with nature of consent
+
+  * Ponnai Fateh Shah v. Emperor
+
+In the following cases consent is not free under §28 of BNS
+1. consent given by a person under fear of injury
+2. consent given under misconception of fact
+3. consent given by a child under 12 years of age
+4. consent given by a person of unsound mind
+5. consent given by an intoxicated person
+
+----------------------------------------------------
+In R v. Flattery case, the accused was a medical practitioner
+victim was a 19 years old girl suffering from Epilepsy
+The accused advised for surgical operation and the victim consented.
+Accused under the pretense of surgery performed sexual intercourse with the victim/ patient.
+She submitted under the belief that the accused was treating her medically and performing a surgical operation.
+The case was filed for rape.
+The Court held that the accused was guilty of rape because consent was given under misconception of fact.

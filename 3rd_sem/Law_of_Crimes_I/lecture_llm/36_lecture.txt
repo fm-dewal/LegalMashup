@@ -1,0 +1,85 @@
+General Exceptions §14 to §44
+
+§14, §17: mistake
+§15, §16: judicial act
+§18     : accident
+§19     : necessity
+§20, §21: infancy
+§22     : act of person of unsound mind
+§34, §35: right of private defence, subject matter of
+
+§2(1): act
+§2(3): child
+§2(5): Court
+§2(6): death
+§2(8): document
+§2(9): fraudulently
+§2(11): good faith
+§2(14): injury
+§2(15): illegal, legally bound to do
+§2(16): Judge
+§2(21): movable property
+§2(24): offence
+
+Sir Henry Maine: classification of wrongs
+1. civil wrongs
+2. criminal wrongs
+
+----------------------------------------------------
+§34 - §44: of right of private defence
+
+Arun v. State of Maharashtra
+KM Nanavati v. State of Maharashtra
+
+justification: when State's assistance is not possible
+- allowance to exercise self-help
+
+§34 of BNS | §96 of IPC
+Things done in private defence
+Nothing is an offence which is done in the exercise of the right of private defence
+
+----------------------------------------------------
+Subject matter of Right of Defence
+
+§35(a): his own body, & the body of any other person
+, against any offence affecting the human body
+
+other person: could be known or unknown
+
+§35(b): the property, whether movable or immovable,
+of himself or of any other person,
+against any act or attempt thereof,
+which is an offence falling under the definition of,
+- theft,
+- robbery,
+- mischief, or
+- criminal trespass
+eg. setting of house on fire
+  , attempting to steal/ harm crops
+
+§35(b) covers specific offences against property
+
+----------------------------------------------------
+§36 of BNS | §98 of IPC
+Clarification
+Right of Private Defence against act of a person of unsound mind, etc
+Illustration (a), (b)
+When an act, which would otherwise be a certain offence
+- is not due to reason of
+  - youth
+  - maturity of understanding
+  - unsoundness of mind
+  - intoxication of person
+  - misconception on part of person
+still, the aggrieved has the Right of Private Defence
+
+Illustration (a)
+Z - unsound mind - attempts to kill A
+Z - not guilty
+A - has right to private defence
+
+Illustration (b)
+A - enters house legally at night
+Z - in good faith assumes A to be a burglar
+Z - attacks A, A defends
+neither A not Z liable, both have right to private defence

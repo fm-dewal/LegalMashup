@@ -1,0 +1,86 @@
+Chapter III: General Exceptions
+ §14 to §44
+
+1. Mistake (§14, §17 of BNS 2023)
+2. Meaning of Mistake
+3. Types of Mistake
+  Mistake of Fact
+  Mistake of Law
+4. Ingredients of §14
+  Illegal Act
+  Mistake of Fact
+  Good Faith
+  Bound by Law
+5. Ingredients of §17
+  Illegal Act
+  Mistake of Fact
+  Good Faith
+  Justified by Law
+6. Difference between 'bound by Law' and 'justified by Law'
+7. Leading cases
+  (a) Waryam Singh v. Emperor
+  (b) State of Maharashtra v. MH George
+    FERA, 1947 §23, §1(a)
+    RBI Rules
+
+----------------------------------------------------
+Principle of Criminal Law and Criminal Liability:
+if crime is committed, then punishment will be imposed
+
+Exception means: exemption, immunity from criminal liability
+Court may provide relief is crime committed by mistake depending on type of mistake
+  (tathya or vidhi)
+
+Mistake: is a mental condition (mansik awastha)
+  of a person at the time of committing an offence
+  done voluntarily (free will) - not compelled to do
+  act is illegal
+mistake is an erroneous mental condition (not unsound)
+type of act: intentional/ knowledge/ erroneous
+
+mistake (dictionary): an error in action, calculation, opinion
+  caused by poor reasoning, insufficient information
+not defined in Statute
+
+For the purposes of BNS: §14 and §17
+Types of mistake:
+1. of fact: is an excuse
+2. of Law: Ignorantia juris non excusat
+
+----------------------------------------------------
+State of Maharashtra v. MH George
+  Rule: declaration of gold if bringing to India
+  published by RBI and notified in official Gazette ~3 days before the arrest
+Mistake of Law not a consideration by Court
+Cannot bring undeclared Gold, even if in a transit flight
+
+----------------------------------------------------
+§14: Nothing (illegal act including) is an offence
+- reason - mistake of fact not mistake of Law
+- done in good faith
+- bound by law to do
+Illustration: (b) Police office - has court orders
+  - after due diligence - arrests wrong person
+  office is not liable
+
+§17: justified by Law
+eg. act done in private defence of body and property
+
+Waryam Singh v. Emperor (Lahore HC - 1926)
+Waryam Singh and his wife - residents of a village in Punjab
+unfortunate - 3 kids - all died in infancy
+seek help from tantrik - advises them to worship atop their child's grave at midnight
+in extreme dark of the night (year 1926)
+  husband-wife start rituals
+- a figure appears from the nearby graves and approaches the couple
+- husband-wife shout for acknowledgement - not given by the figure
+- Waryam Singh assumes ghost in the graveyard
+- Waryam Singh beats the figure with a stick till the same is on ground unconscious
+- husband-wife run to village - reach at 4AM - villagers question and are told of the events of the night
+- villagers return to graveyard and find another resident of the village (Faggar Singh) dead on the scene
+Family of Faggar Singh press charges
+Plea of Waryam Singh: understand homicide is a punishable offence
+  Did not attack a human, however, admits to attacking a Ghost in the dark of night
+Court: accepts plea of Waryam Singh
+  - acquittal of Waryam Singh - mistake of Fact leading to homicide
+    - right to private defence of body and property

@@ -1,0 +1,108 @@
+BNS - IPC
+def: child, property
+
+§4: ++ community service: six offences
+  1. defamation
+  2. misconduct - drunken person
+  3. theft
+  4. public agent trading
+  5. non compliance
+  6. attempt to commit suicide to compel public
+    servant
+
+default of community service
+§8: fine 5000   - 2 months
+    fine 10000  - 4 months
+    fine gt 10k - 1 year
+
+Joint Criminal Liability
+  common intention
+  common object
+  abetment: meaning or nature
+
+----------------------------------------------------
+Forms/ types of abetment: §45 of BNS, 2023
+  instigate/ prove/ encourage/ incite/ assist/
+    conspire
+  - another person
+  - for committing offense
+
+abetment: preliminary offence, inchoate offence, incomplete crime
+  essential       :  human being; mens rea
+  might be missing:  actus reas ; injury
+
+----------------------------------------------------
+§45: abetment of a thing
+  A person abets the doing of a thing, who
+(a) instigates any person to do that thing
+(b) engages with one or more person or persons in
+  any conspiracy for the doing of that thing, if an
+  act or illegal omission takes place in pursuance
+  of that conspiracy and in order to the doing of
+  that thing; or
+(c) intentionally aids, by any act or illegal
+  omission, the doing of that thing
+
+1. Abetment by instigation: Queen v. Mohit 1874 CalHC
+2. Abetment by conspiracy
+3. Abetment by intentionally aids
+  i   by any act or illegal omission
+  ii  by doing of that thing
+
+Queen v. Mohit (1874)
+  Husband dies - wife declares to self-immolate
+  - ceremonies were being followed -
+  husband-bathed, clothed, garland
+  wife: sindoor & bangles not taken off
+    - not wanting to continue living - got dressed
+at the time: Sati process was revered by society
+  procession: chanting & slogans while walking
+pyre set ablaze with wife on top: women gets scared
+  Mohit - advises: say Ram Ram to ease to pain
+  women dies
+Case filed: abetment of suicide: BNS.108 | IPC.306
+IPC: enacted 1860
+  Took 2 years to spread the law and be enacted
+not duty to prevent self-immolation
+however: provocation and supporting in illegal Act
+Mohit: held liable for abetment by instigation
+  abetment by suicide
+
+Instigation: express/ implied - direct/ indirect
+
+Tehsildar: application filed for Dakhil Khariz
+  offering bribe
+refuses still liable for abetment by instigation
+
+Explanation 1: a person who, by wilful
+misrepresentation, or by wilful concealment of a
+material fact which he is bound to disclose,
+voluntarily causes or procures, or attempts to cause
+or procure, a thing to be done, is said to instigate
+the doing of that thing.
+
+Illustration: A, a public officer, is authorized by
+a warrant from a Court to apprehend Z.
+B, knowing that fact and also that C is not Z
+  wilfully respects to A that C is Z, and thereby
+  intentionally causes A to apprehend C.
+Here B abets by investigation with aggression of C -
+unlawful confinement of C
+- willfully misrepresentation
+
+Court - means -> Judge - means -> person authorized
+                by State to exercise judicial powers
+
+§2(5): definition of Court
+§2(16): definition of Judge
+
+Is A liable? §16, §15
+
+Chapter III: General Exception
+§16: Act done pursuant to judgement or order of
+  Court
+
+----------------------------------------------------
+Maryam v. Emperor: mistake of fact - infant dying
+  goes to tantrik: recommended special worship
+  sit atop the grave of a child and worship

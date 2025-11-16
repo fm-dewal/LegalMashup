@@ -1,0 +1,94 @@
+Chapter III: General Exceptions
+
+2. Judicial Act (§15 and §16 of BNS 2023)
+  Meaning of Judicial Act
+  Ingredients (conditions for application) of §15 and §16
+
+3. Accident (§18)
+  Ingredients of §18
+
+Leading Cases
+(a) Tunda v. State (1950)
+(b) Jageshwar v. Emperor (1924)
+
+----------------------------------------------------
+(1) Mistake §14, §17
+mistake of Law: State of Maharashtra v. MH George
+  ignorantia juris non excusat
+mistake of fact is an excuse (Wariyam Singh v. Emperor)
+  man goes to steal on a farm: covered with blanket - walking hunched
+  accused believing it to be a bear - hit by arrow - not liable
+
+----------------------------------------------------
+Judicial Act: definition of Court, Judge
+
+§20 IPC - §2(5): Court: means a judge (body of judges) who is (are) empowered by law to act judicially
+
+§19 IPC - §2(16): Judge - officially designated person
+  officially designated: appointed, qualified
+
+§2(16)(1): empowered by Law - any legal proceeding - civil or criminal
+  - give judgement (definitive in time)
+
+Executive head: President - assisted by - PM + council of ministers
+Legislative power: PM + legislative body
+
+Judicial power: independent judiciary in India (CoI.50)
+  no interference by Executive or Legislature
+  supported by statues and codes - eg. BNSS, CPC, BNS, Contract Law
+India: well-defined and independent judiciary system
+
+forms of governments:
+India:
+  now: republic (president is head)
+  earlier: absolute monarchies
+  independence of India: Indian Independence Act
+  now: head of State - elected: democratic process
+UK: earlier absolute monarchy (vachan hi sashan hai) - now constitutional monarchy
+
+Judges in India: authorized by The Constitution of India
+  supported by statutes
+  * can pronounce capital punishment
+
+----------------------------------------------------
+§15: doctrine of sovereign immunity
+* act of judge when acting judicially
+- act (nothing is an offence)
+- done by Judge
+- acting judicially
+- in exercise of judicial power
+- given by Law (belief in good faith)
+eg. A punished B with imprisonment - 2 years later - acquittal
+  - A (judge) not liable if proceedings fair and in good faith
+
+§15: protects judge (concept of mal-prosecution outside the ambit of statute)
+
+----------------------------------------------------
+§16: judgment or order - Court
+  done by a person - authorized by a Court
+  not liable
+  even if outside jurisdiction - provided act in good faith
+Order   : to do or not do something
+Decision: yes, no, dismiss
+Judgment: consists of orbiter dicta, ratio decidendi, argument of parties, issues
+* modern time: concept of zero FIR
+  FIR registered at the place of residence of person, instead of place of occurrence of actus reas
+
+§16: protects executioner (jallad)
+
+----------------------------------------------------
+~~~~~~~~~~ASSIGNMENTS (before Dusshera)
+1. conditions creating criminal liability
+2. joint criminal liability, common object, common intention
+3. abetment
+4. criminal conspiracy
+5. attempt
+6. mistake
+7. accident
+8. consent
+9. right of private defence
+10. characteristics of BNS 2023
+11. new offences under BNS 2023
+
+cover page + index + 8 pages + 5 cases
+upload copy signed by professor
