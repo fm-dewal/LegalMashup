@@ -1,0 +1,2071 @@
+00_lecture starts
+Aim of course is to develop understanding of AI with
+respect to Law and other novel technologies
+and their reliability
+
+AI: drones, surgery, grok, chatbots, lawyer
+
+Right to be Forgotten
+  Case law in India???
+
+IBM Watson  
+Harvey
+Lexis Nexis: Portal: AI Enhanced
+
+History of AI: automation (toy with spun key)
+  Vedic Period
+  Roman Period
+
+Practical approach to using AI
+
+Unit I
+  Concept of AI
+  Limitation of AI
+  Novel technologies
+  Human rights and AI
+  [how AI is affecting water?]
+  [screen time: reels/ shorts -> frustration]
+
+Unit II
+  Development, application of AI
+  15 tools
+  AI tools in legal profession: IBM Watson, Henry AI
+
+Legal jurisprudence: salomon v. salomon
+  AI is currently akin to company
+  autonomous driving
+
+Sofia: first robot citizen on Earth (UAE)
+  professes danger to robots from humans
+
+Japan: Tokyo: house owned by AI bot
+
+AI and Data Privacy
+00_lecture ends
+
+====================================================
+00.legal_tools starts
+Gemini (Nov 12, 2025, IST:0722)
+
+AI tools for legal professionals
+increase efficiency by automating or assisting with a wide range of
+legal workflows, from contract analysis to case law research.
+
+Legal research and analysis
+i. find relevant case law quickly                           - Casetext
+ii. synthesize information from statutes and case law       - Perplexity AI
+iii. answers grounded in authoritative legal content        - Lexis+ AI
+iv. professional research, document analysis, and drafting  - CoCounsel
+
+Document drafting and review
+1. automate contract review       - Kira
+2. identify errors                - LawGeex
+3. generate legal text            - Spellbook
+4. draft notice, agreement        - Claude
+5. summarize judgment             - ChatGPT
+6. automate contract negotiation  - Robin AI
+
+Specialized and niche tools
+1. intellectual property, patent application  - PatentPal
+2. personal injury                            - Supio
+3. tax laws                                   - Blue J
+4.  parking tickets and small claims court    - DoNotPay
+5. eDiscovery                                 - Everlaw
+
+----------------------------------------------------
+00.legal_tools ends
+
+====================================================
+01_concept starts
+IKS: Indian Knowledge System
+  ratification of Indian legal history
+NEP, 2020: National Education Policy
+
+Bharat Muni: vedic times: automations
+
+IKS: AI in vedic period: research
+
+no fixed definition of AI
+same for definition of culture, law, society, State
+reason: evolving nature
+
+AI: is adjective (that Bot is AI)
+
+AM: Artificial Mind: collection of thoughts
+  not the tech
+
+between Bhuddi and conscience: ahm
+ahm, ahankar, jeev aatma
+
+Mental toughness
+
+Retina Surgery: Kangra University,
+  Nalanda University
+  Shushrut Rishi
+
+talking toys: IKS, Galileo
+
+Russos' universal robots
+  what AI does to human?
+
+Philosophies: Absurdism, Adhvaith
+
+Bhagat Singh: Revolution is essential to change
+
+Lund University: Course on AI
+
+Vishwakarma Day: mentioned at creation of automation
+  divine architect
+  Rig vedic
+
+Yantra Sarvasa: Granth by Bharat Muni: 2BC
+sarvasa: everything
+yantra: mentions of intelligent yantras
+
+8th century: Bhramagupt
+
+Mantra: man ka taarn
+
+Dharm v. Dharma
+
+Yantra: not instrument: mentally perceived tool
+
+Tantra: when manifested: brought down to Mandalas
+
+Bharat Muni: AI robot for house chores
+
+----------------------------------------------------
+CourseEra LundUni
+
+AI and Law: legal significance of artificially
+intelligent software and hardware
+
+An Act for AI has been passed by the EU
+
+Introduction
+  Benefits of AI
+    optimize legal processes
+  Risks
+    social and ethical implications
+    legal responsibility and accountability
+
+----------------------------------------------------
+1. Field of AI and Law in principle
+  What is the hardware dimension of AI?
+  Legal issues that AI hardware raise
+  AI and legal responsibility
+  use of AI in criminal law
+  use of AI to model law
+  use of AI by public and administrative authorities
+
+2. AI in public sector
+  intelligent autonomous machine makes mistake that
+    leads to damage
+  benefits and shortcomings of using CCTV in
+    combination with facial recognition to capture
+    suspects
+  modelling law with the help of AI
+  optimize services, data protection
+
+3. AI in private sector
+  AI and IP Law with five examples
+  value of Human invention
+  competition by AI innovation
+  outcome prediction
+  detect financial fraud
+
+4. AI in selected sectors
+  digital health tools
+  employment practices: robot replacing humans
+  AI and Competition Law
+    Amazon Poster Care
+    Third Party Messenger
+    Advances and Independent AI
+
+----------------------------------------------------
+What is artificially intelligent program?
+
+Intelligence: Latin: Inter (between)
+                      Legere (to choose/ to read)
+able to draw distinctions between different things
+to understand, to comprehend oneself and the world
+  around us
+
+Artificial: replicate human ability to understand
+  and to sort information
+eg. play chess, simulate complex medical treatments
+
+Program:
+1. facial recognition of criminals
+2. process and analyze written and spoken language
+3. optimize pricing of products and determine best
+  time and manner to make a purchase or sale
+
+----------------------------------------------------
+How does law relate to AI?
+
+3 concerns from the legal point-of-view
+1. preferences, interest and biases of programmers/ data
+  AI systematically biases ethnicity
+    high rate of failure of facial recognition on
+      non-white individuals
+2. AI supervision
+  accountability of issues and problems
+  difficult to explain how and why AI came to its
+    conclusion
+3. What and for what aim is AI being used?
+
+----------------------------------------------------
+Law and AI Hardware
+
+Hardware: The physical computer infrastructure on
+  which AI software runs
+1. Hardware dimension of AI
+2. Legal issues of AI hardware
+
+complexity of AI requires higher computational power
+  (CPU)
+Types of computer
+1. classical (binary computer) (bits: 0, 1)
+2. quantum computer (qbits: 0, 1, both)
+
+Legal aspects
+1. hardware is created with bias by people
+2. quantum computers can break conventional
+  encryption mechanisms: a strong belief
+
+Hardware is not easy to procure
+  quantum computers need vacuum and -272C
+legality: technological neutrality
+promote inequalities between rich and poor countries
+
+Law should bridge discrepancies
+
+----------------------------------------------------
+Need to determine law from both software & hardware
+perspectives on AI
+01_concept ends
+
+====================================================
+02_evolution starts
+West World: TV Series
+Bharat Muni
+Bharamgupt Rishi
+Imitation Game: Dr. Turing: Enigma: Nazi code
+Charkavala: algorithm:
+  algebraic math calculation device
+
+Automation: greek work: automaton
+  "acting within his own will"
+
+limit experiment: decision and will
+  results and actions
+  results 0.5 seconds after actions
+  basic 4 chemicals in brain
+
+Rule of Principal Data: permission sought every time
+data is used
+
+400BC: many automation were created
+
+India records exist from 200BC
+
+Leonardo-da-Vinci: 1495
+  cryptic devices, automation devices
+Bottle of acid to dissolve message if wrong code
+  entered
+
+Rossum's Universal Robots (RUR)
+  a Czech play
+if robots gain feelings, gain conscience
+  will they end humans or co-operate
+Sofia: first robot citizen: considers humans a
+  danger to robots, taught to survive
+reformative theory: from play: guilt can kill you
+
+1921: Karl Capek: author of RUR
+  theme: can AI and Human co-exist if AI becomes
+  sentient
+coined the work Robot (czech language)
+
+Plato: idea comes first
+
+1929: Japan: First Robot: name: Goku Ten Soku
+
+----------------------------------------------------
+1950-1956: Birth of AI
+started by Allan Turing
+  Computer Machinery and Intelligence
+  Turing Test
+
+"Can creation be greater than the creator?"
+
+1955: Father John McCarthy: Father of AI
+  coined the work AI
+
+1950: device by Allan Turing: Enigma
+
+----------------------------------------------------
+1957-1979: Maturity of AI
+1958: John McCarthy: Lisp: listing processing
+  eg. rearrangement, sorting
+1956: machine learning
+1961: general motors: New Jersey
+  Robots used in industry: first of it's kind
+1966: first chatbot: later termed AIBot
+1973: British scientists started working on AI
+1979: AAAI: association for advancement of
+  artificial Intelligence
+
+----------------------------------------------------
+1980 - 1987: AI Boom
+
+1980: AAAI: 1st conference: Stanford University
+1981: 2 billion invested by Japanese Govt in AI
+  sector
+
+----------------------------------------------------
+1987 - 1993: AI Winter
+lack of investment
+
+----------------------------------------------------
+1993 - 2011: AI agents cropped upon
+1997: deepsea (later deepblue) by IBM
+  defeated Gary Kasparov in chess
+  later deepblue got defeated multiple times
+  eg: Rubik's cube: algorithm
+    humans recognized patterns
+1997: Microsoft: speech recognition
+2000: Kismet: robot: showed emotions
+  eyebrows, eyes, ears, mouth
+  with data
+2003: NASA: work on Mars using AI
+2006: Algorithm: data: used by twitter/ FB and other
+  AI agents
+2011: IBM Watson (Dr. Watson from Sherlock Holmes)
+2011: Siri
+2015: three people: submitted application:
+  signed by many others
+  Restriction of use of AI in making weapons
+    Elon Musk, Stephen Hawking, Steve Wozniak
+2016: Sofia: 1st humanoid to receive citizenship
+2018: Ali Baba: Chinese
+  language processing
+  translator for 21 languages
+2020: ChatGPT3: poetry
+2021: Star Craft 2
+  not completed by humans
+  Google's AI: Alpha Star - amongst 0.2% players to
+    complete the game
+2024: ChatGPT4: image generation
+2025: Integrations with ChatGPT 5
+
+next lecture: capacity of AI
+
+----------------------------------------------------
+demands of AI: Water, Compute
+02_evolution ends
+
+====================================================
+03_capacities starts
+Rossum's Universal Robot
+
+Capacity and Limitations of AI (12 marks)
+
+AI: physical capacity
+    intellectual capacity
+
+Henry Cavil: video on computer assembly
+
+AI features:
+1. capacity of collection and indexing
+  use of data to replicate dishes (food)
+2. analyzing
+  in SCC Online (python/ Java based)
+  eg. Search of 'strict liability'
+      ** Gretchen v........
+3. restoring of relevant data
+  basic nature of AI
+
+----------------------------------------------------
+Research Publications
+Six Capacities of AI:
+
+1. Personalization and profiling
+  input -> some relevant output
+  eg. presentation on certain topics and information
+  psychological counselling using AI
+  interference with privacy
+  AI bias for grading degrees and qualifications
+  Wikipedia: using AI: false information gets
+    propagated
+case of Analytica Labs
+  London firm
+  stole US' Facebook user's data
+  profiling of individuals and vote engineering
+  funded by Russia
+Ad-targeting for Loan, e-commerce, music, travel,...
+
+2. Predictions
+  weather reports: rainy day holiday announcements
+  data v. big data: statistical v. probabilistic
+  mass hacking: money laundering/ hawala
+  share market
+  astroTalk: match making
+  retirement planing
+  medical : second opinion
+TCS: HR: management: 8000 employees replaced by AI
+
+3. Dealing with natural language
+  poets: mirza galib, roomey, abdul rahim bedi
+  meaning of child noises
+  mood analysis: depression, anxiety, happiness, etc
+  physical state: sleepy, angry, frustrated, etc
+  pacification of letter
+  lover letter editing
+AliBaba: NLP (translation of speech)
+Google: translator
+
+4. Pattern recognition and anomaly detection
+  medical report analysis and detect possible bad
+    medications
+  body injury: pattern and story revelation
+    with/ towards favorable decision
+  cyber space monitoring
+  detect faults in systems and services
+    medical, metros
+    face recognition to detect traffic problems
+      red light monitoring
+
+5. Object identification
+  all media, audio, video or combination of them
+  pattern of artists, singers - auto tune
+  beat drop: music elevated person to euphoria and
+    leaves the audience for a while at that high
+AP Dhillon: accused of using AI for music production
+movies: minority report, person of interest
+03_capacities ends
+
+====================================================
+04_limitations starts
+Yuval Harari
+AI is used in more than 70% industries across USA
+
+Books: Rituraj Bhowal, Raider
+
+Waymo Project
+
+Capacity of AI (continued)
+
+5. Objectification: capacity of AI to objectify
+Waymo project by Google - analysis of passengers in
+a car - anxiety, eye movement, intoxications, count
+of passengers + analysis of road conditions - range
+of 20kms - akin to tie estimate of gmaps
+
+Hyderabad Traffic Police - traffic challan using
+face recognition - improved case handlings - only
+high amount challans being pleaded before magistrate
+
+China - facial expression detection in classrooms
+- attendance based on state of mind, presence in
+class - not successful, largely misclassified
+
+London, England - discrimination on location, race,
+sex and color on selection of intellectuals by AI
+
+Language accents and evolving language
+eg. different pronunciations of the word schedule
+eg. delulu
+
+----------------------------------------------------
+6. Goal achievement
+Reinforcement Learning - aspect of machine learning
+- learning has been completed in many domains
+eg. agriculture
+
+Regulation of humans using AI systems: attendance,
+warfare
+
+Robots - regulating human conduct - enforcements
+
+Improvements of AI may need sale of date and paid
+processing fees. eg. per transaction UPI tax
+
+Training of AI on dark web - privacy concerns
+
+Fraud detection and analysis using AI
+  will printed by regenerating handwriting of
+  someone deceased
+
+----------------------------------------------------
+Limitations of AI
+
+1. AI is lacking creativity
+pursuance of arts - singing, dancing
+AI robots termed ugly, by children, in their
+  movements
+Creativity is fueled by discomfort
+eg. cramp before a match
+
+incapable to generate out-of-the-box
+eg. 'Angry monkey' generates a sensory illusion in
+humans when the phrase is heard/ received
+ - this effect is arises from consciousness - ahm
+AI is incapable of experiencing such an effect
+ - AI does not possess a pure eye
+1A. Recency
+
+2. High Cost: high usage os water, land, electricity
+  and other resources
+Limited trial & free versions - going toward paid
+  modes
+Future: mandate to have an AI authority service for
+  every individual
+
+3. Containing Biases: CoI: aims to eradicate bias
+AI: bias on every aspect of human conduct
+bias: caste, sex, religion, place, etc
+Targeted ad - location based
+- telemetry data analysis on Mental
+- unremovable battery
+04_limitations ends
+
+====================================================
+05_conscience starts
+** What is the difference between AI and human
+consciousness? Discuss it with comparative evolution
+of AI and humans.
+
+Professor's Remarks:
+1. Add Data
+2. A grade (A++: for timeline of AI evolution)
+
+----------------------------------------------------
+Human consciousness is the essence of human
+intelligence developed over a long period of time.
+Ancient texts by Bharata Muni and Bhramgupt Rishi
+discuss the creation of automatons and machines that
+could perform household chores. The realization of a
+need and fulfillment of such demonstrates the
+intelligence capability of humans. From the stone
+age to the industrial age, the evolution of human
+intelligence in the manipulation of their
+environment is evident. From sophisticated tools and
+machines to medicine and decoding nature's secrets
+is a rapidly increasing intelligence, some of which
+becomes a part of our consciousness.
+Eg. A bike being driven by a seasoned rider without
+a second thought to the mechanics of throttle,
+balancing, clutch and breaking while navigating
+complex traffic situations and rules.
+
+Similar capacities are observed when the evolution
+of AI is concerned. The capabilities of AI to
+collect, analyze and restore data upon need and be
+able to perform personalization and profiling is a
+stark reminder of how a human child grows his
+consciousness to intelligence.
+Upon maturity, it is expected from intelligence to
+make predictions, convey their opinions and
+recognize any patterns matching with their past
+experience for drawing inferences and anomaly
+detection.
+
+AI has evolved from a small sized neural network in
+the 1950 which could read text and assign importance
+to words used most frequently to generally and
+rarely.
+Such implementations paved the way for biasness as
+in humans too.
+We often agree to group actions citing public
+morality and AI is demonstrating a good amount of
+bias in it's analysis.
+
+The receipt of bias on an information is often cited
+as it's biggest weakness because it blurs the line
+on racial discrimination, sex bias, location
+preferences and such based on digital experiences.
+
+However, we must remember, we sought AI to receive
+it's bias on topics of interest and spark a wave of
+discussion and evolution.
+05_conscience ends
+
+====================================================
+06_limitations starts
+John McCarthy: founder of AI
+
+Homework: BBC documentary - AI 2027
+
+Research Lab: Futures Projects
+
+Should AI be slowed down - to avoid danger
+  OR
+              sped up - for better evolution
+
+Limitation of AI: feel; self-awareness
+  eg. being a mother
+  a van gogh painting
+
+HR Khanna: ADM Jabalpur
+J Subba Rao: Gherulal Parekh
+
+----------------------------------------------------
+
+5. Object Identification
+impact on - from - Privacy and Data Protection
+
+6. Goal Achievement by AI
+Future possibility - by 2025 - all human desirable
+goals fulfilled by AI
+
+----------------------------------------------------
+blessing in disguise --> +ive and -ive meanings!!
+                                  curse
+
+----------------------------------------------------
+Limitations of AI
+1. Lacking creativity
+  not an absolute Lacking
+Alan Turing: cannot be absolute - impossible
+definitely lacks emotion - creativity's essence of
+  AI if from available data
+AI wanting kids after observing humans
+ - children of AI in Future - homeWORK
+
+2. High Costs
+  subscription of ChatGPT v. Netflix v. Data pack
+  data prices in India and abroad
+High usage of resources - water, electricity, local
+resources - even in comparison to humans
+
+3. Amplifies Bias
+London demographics bias case
+  skin, location, creed, sex
+extremely unjustified - shows bias despite data
+- due to lower representation
+* representation plays a big role in eliminating
+bias - but may amplify bias also
+Biases:
+a. AI forensics expert
+  signature experts
+  single university in India
+b. Rakesh Sir: (teacher of Prof Sachin)
+  Law is all about legal mindset
+c. Female scholar: era of Upnishads - Gargi
+d. Female rights convention of the World
+  25 females - one representative - Queen of Jaipur
+
+3. Requires monitoring
+  self haling - growth measure of AI
+
+4. Limited understanding of the context
+  eg. topics coverage is not in depth
+especially for consumer available free versions
+
+6. Job displacement
+
+----------------------------------------------------
+Nafa tammam hai soodae ishq mai
+ek jaan ko jiya aur koi jiya he nahi
+
+Nirbhor Nirbhay
+06_limitations ends
+
+====================================================
+07_novel_tech starts
+Paper submitted by Professor in
+  Harvard Law and Technology Journal
+
+** AI and Administration of Justice
+  Substantial development
+  Tourism Law
+  files in folder: administrationOfLaw&AI
+    AoL&AI
+
+Ishq nahi itna aasan, ek aag ka dariya hai aur ter
+kar jaana hai
+
+Homework: AI 2027 - summary of the research Paper
+Futures projects
+
+----------------------------------------------------
+Godfathers of AI
+
+Automation: imitation game
+
+Homework: compile answers and submit before mid-term
+
+1. What is understood by Imitation Game in
+  Automation given by Alan Turing?
+
+2. How RUR is relevant in the study of AI?
+
+3. Definition of automaton/ AI/ automation by
+  leonardo da-vinci
+
+----------------------------------------------------
+Novel technologies other than AI:
+
+What softwares, AI tools are used in legal
+profession?
+
+1. Crypto-currency
+2. Block-chain Technology
+3. AI (plastic surgery, capacities...)
+4. Quantum Computing
+5. Smart-contract based on block chain
+  (not cyber contract)
+6. Robotics - nano-technology, bio-technology
+7. Generative AI
+8. Productive AI - can AI have kids?
+9. Autonomous Driving
+10. Adaptive AI
+11. Industry 4.0: factory of future
+  uses AI as a tool
+12. AI Softwares - generated by AI for harvesting
+  machines - creating mobile applications
+13. AI psychological analytical test
+14. Biological AI tool - NuraLink
+15. Research tools of AI
+16. Big Data (usage in AI)
+17. IoT (Internet of Things) of AI
+18. Audio-visual tools of AI
+19. Data Mining by AI
+20. Dimensional printing (3D printing) by AI
+21. AI Bots
+22. Tokyo Residential case
+23. Analytica case
+
+* Neither roses nor thorn
+
+* Love all, serve all
+
+----------------------------------------------------
+Teachers of Prof. Sachin
+1. Rahul Yadav sir
+2. Shrivastava sir (law of contract)
+07_novel_tech ends
+
+====================================================
+08_theseus starts
+Smart Cyber Security Device
+
+vivek:  consciousness
+bhuddi: intelligence
+
+----------------------------------------------------
+Bio-technology and AI
+Nuralink
+
+Smart Contract:
+in the beginning: barter system based on agreements
+
+a 166 page contract - all pages need to be signed
+  multiple clauses on each page
+  approx. 3000 clauses
+standard contract - e-contract
+click trap contracts?
+
+Homework!!
+can AI have kids? AI 2027: BBC documentary
+
+Books: Shiv Kumar Batali (first edition)
+  PSA Pillai: Law of Crimes
+
+Volvo Cars: no accident challenge
+challenge withdrawn after accidents
+company suffered loss due to over reliance on AI
+
+----------------------------------------------------
+Ship of Theseus
+If we change the cap, cover and inner liner of a
+bottle over time, is it the same bottle?
+
+apne irado ke toot jaane se maana maine ki khuda hai
+
+khaksari: to speak in support - manage stage
+
+artificial mind vs artificial intelligence
+collection of thoughts
+
+Ram Krishna Pramahansa
+ - Vidya Sagar, Swami Vivekananda
+When I saw you I realized there is a creator
+
+ChatGPT5 subscription is cheaper than ChatGPT4
+due to maturity and need of specific data trainings
+** Paid prompts are more relevant to the human than
+unpaid prompts
+
+What are Russian spiritual beliefs?
+
+GenZ - impact of AI on content feeds
+
+Kafka: all poem were found in the dustbin
+
+Tokyo Residential Case: AI Bot
+has a residential address and ownership
+
+AI considered as a
+  person: Tokyo
+  citizen: Dubai
+  company: EU
+  tool   : India
+
+done: novel technologies other than AI
+08_theseus ends
+
+====================================================
+09_lecture starts
+Happy Teacher's Day
+
+Serve all - all are teachers
+
+Learn from all - else the opportunities are infinite
+
+Shiv kr Batawali - case - check news
+
+Theories/ doctrines of
+1. Karma
+2. Reincarnation
+
+Gautam Sam
+Mind of Vivekananda
+
+Vivekananda 14 volumes
+
+Bhagwat Gita
+Upnishads
+
+Chaitanya Aatma Gyanum Bandhanum
+
+Biggest trouble maker - memory - especially if not able to remember something
+solution: wake up at 3:30AM - prescribed!!
+09_lecture ends
+
+====================================================
+10_tech_kinds-I starts
+Novel Technologies other than AI
+Vision X - caused dryness of eyes, headache
+
+Bhudape mai lakwa aur jawani mai typhoid maut ke
+lakshan hai
+
+Imam Ali: Irado ke tutne se maine jaana ki khuda hai
+
+----------------------------------------------------
+Kinds of Technologies
+
+1. Generative AI
+  Images, audio, video generation
+  Gamma, Grok, ChatGPT, Gemini, DallE, AutoTune
+No AI Act in India at the moment - AI mission ongoing
+EUAI Act, 2024
+  European Union Artificial Intelligence Act
+  covers conduct and privacy concerns of generative AI
+DPDP Act, 2023
+  Data Privacy and Data Protection Act
+
+2. Autonomous Systems and Robotics
+  MV Amendment Act 2019: covers autonomous driving cars in India
+2019 - Uber launched autonomous cabs in Europe
+No accident campaign by Volvo failed
+Debate: No AI can perform harm-free driving. Less perfect than humans
+
+3. Unmanned aircraft (drone, etc)
+  surveillance, agriculture, smuggling
+drone restricted areas, eg IMA
+  no proper signage
+Drone Rules, 2021: Legal rules in India
+
+Homework:
+procedure established by Law (AK Gopalan)
+  vs due process of Law (Maneka Gandhi)
+Absolute liability (Oleum Gas Leak Tragedy)
+Dictionary meanings...
+
+4. Block chain and crypto currency
+  Non-fungible tokens (NFTs)
+  Crypto currency: Ethereum, BitCoin, DOGE Coin, Minar
+MeitY: Ministry of Electronics and Information Technology
+Finance Act, 2022: deals with crypto currency
+  imposes 30% tax on crypto-currency and NFTs
+  imposes 1% TDS (Tax Deducted at Source)
+EUMiCA, 2023
+  European Union Markets in Crypto-Assets Regulation
+  deals with crypto currency and DAOs
+  Decentralized Autonomous Organizations
+Concerns: high risk, jurisdiction
+
+5. IoT and Edge AI
+  smart homes, connected cars, wearables
+  Edge AI used to user data processing and training
+  User device leveraged by organizations to generate model training data
+EU Cyber Resilience Act, 2024
+  mandates cyber security standards
+
+6. Bio-metrics and mass surveillance
+  EVMs (electronic voting machines) by Election Commission
+conduct based attendance using AI in classrooms
+conerns: privacy, accuracy, bio-metric data protection
+
+KS Puttaswamy; Aadhar case; Shreya Singhal v. UoI
+
+7. Augmented Reality
+Virtual Reality
+Meta-verse
+10_tech_kinds-I ends
+
+====================================================
+11_tech_kinds-II starts
+Wednesbury Principle
+  close theaters on Sunday for respect of Church
+  loss of trade and business
+reasonability of Law adjudged
+
+HOMEWORK:
+procedure established by Law: AK Gopalan
+due process of Law: Maneka Gandhi
+Movie: Weapons  -- on black magic
+Reference book in library: on due process of Law
+
+----------------------------------------------------
+Kinds of Technologies
+
+7. Augmented reality and virtual reality
+India:
+  IT Rules, 2021 cover AR, VR and meta-verse
+  2023 advisory: regarding deepfake
+advisory <- orders <- rules <- sections <- article
+
+8. Neurotechnology and BCIs
+BCI: brain-computer interface
+eg. NeuraLink, IoT homes
+brain activity is interpreted to identify mood, health
+early detection, recovery and treatment using AI
+These technologies interpret brain signals for cognitive purposes
+Constitution of Chile: Neuro Rights
+  In 2021, Chile became th first country to recognize Neuro rights in their constitution.
+  (a) neuro right leading to mental rights
+  (b) cognitive liberty
+  (c) informed consent
+
+9. Health AI and medical technologies
+  Robotic surgeries - predictive health analysis
+  Early/ initial diagnosis: ICMR
+      Indian Council for Medical Research
+In 2023, ICMR gave ethical guidelines for medical profession that deals with or emphasize accountability, transparency and validation of AI system in medical profession
+  accountability: damages + compensation + compliance + revocation
+concerns: negligence - consent - data privacy
+    Kangaroo Theory
+    accountability: damages + compensation + compliance + revocation
+
+10. Quantum Computing - cyber security
+  USNiST: standards set in 2023
+    introduced cryptographic standards
+2023-2031: India launched the National Quantum mission
+  for national security and data safety
+
+11. 3D printing and additive manufacturing
+  bespoke homes, medical implants, customized goods
+  weapons - patent registration
+
+12. Autonomous weapons and military AI
+
+cases:
+(a) Puttuswamy, 2017
+(b) Aadhar case, 2018
+(c) Shreya Singhal, 2005
+11_tech_kinds-II ends
+
+====================================================
+12_human_rights starts
+AI: Therapy amongst youngster, grief-stricken, introvert
+Japan and Chinese rules on mobile ban
+
+Homework: Mobile Addiction
+mail to: sachinkumar@uttaranchaluniversity.co.in
+plagiarism: 10%
+
+----------------------------------------------------
+Principles of Human Rights and Ethics of AI
+
+Ethics of AI: Data driven, depends on majority principle
+
+Airtel: providing PerplexityAI to users/ subscribers
+ - available to general public as well
+
+Robots: requesting other robots to go home (good)
+ - requesting other robots to wage war??
+      upon training data from Military
+    homework: review paper: AI 2027
+
+Human Ethics copied by AI:
+  1. one-time free emails to obtain multiple trial subscriptions
+
+Dark Knight movie: what doesn't kill you makes you fearless/ stranger
+
+Grit versus creed (principle)
+
+Life Principle: disciplined experimentation
+  Always happy never satisfied
+
+Carl Jung: Shadow Work
+Shiv Kumar Batali
+
+Human Rights protection
+1. by UN? Ukraine war/ Israel war
+2. government: flood gates of dams opened leading to flooding of villages
+
+----------------------------------------------------
+Human Rights are considered as opportunities that are protected and guaranteed by the State to it's citizens to ensure various benefits and values to them.
+
+These rights on one hand protect humans from arbitrariness and at the same time direct the State to ensure human living conditions and dignity for the individual. Every order must be reasonable.
+
+Homework: Rituraj Bhowal: Page 56
+
+----------------------------------------------------
+AI Software used by High Courts and Supreme Court: eCourt
+12_human_rights ends
+
+====================================================
+13_hr_ai-ethics starts
+Human Rights and Ethics of AI
+
+Homework:
+~ 1. Joseph Shine v. Union of India
+~ 2. MC Chagla
+~ 3. Bill of Human Rights (USA)
+
+Magna Carta 1215
+
+According to the international law and experts, human rights are not just rights of an individual but they contain a complete legal ambit which determine to safeguard self-determination (welfare State) and autonomy of individuals (not allowed to challenge the State authority)
+
+Concern: Right to privacy
+  1. ownership of communication (gmail)
+  2. leak of Aadhar and PAN informations by maintenance partners
+
+This concept (self-determination and autonomy of individuals) is not a new concept for mankind. It is coming from Vedic Age.
+The text of Vedas, Upanishads, Arth Shastra, etc contain concepts of human rights such as equal rights of man and woman
+
+--------------------------
+Books: Mind of Swami Vivekananda by Sam
+  Constitution of India: By DD Basu
+
+Lectures: Swami Priyananda (IIT Kharagpur)
+
+Justice MC Chagla (Chief Justice: High Court Bombay)
+  autobiography: Roses in December
+  inspired/mentor of Justice HR Khanna
+    autobiography: Neither roses nor thorns
+Justice Krishna Iyer
+Advocate Nanipalkiwala
+
+----------------------------
+Case Law: Equal rights: Adultery: Joseph Shine v. Union of India
+ wife: not property of husband
+ earlier: adultery - crime against husband
+  concept of ardhangini
+BNS §84: Enticing or taking away or detaining with criminal intent a married woman
+  whoever: man/ woman/ trans
+  he: general explanations (includes all)
+  knows/ has reason to believe
+  intent
+  illicit relations
+  conceal information
+  detain person
+Punishment: 2 years imprisonment either description and fine
+No equal statute for man
+
+------------------------------
+Moreover, the origin of human rights is coming from Magna Carta, 1776 Bill of Human Rights (US), French declaration on rights of men, etc.
+13_hr_ai-ethics ends
+
+====================================================
+14_status_quo starts
+Human Rights and Ethics of AI
+
+Bill of Human Rights xxxx
+French
+  Revolution
+  Men's Rights
+  Renaissance
+  Mary Antoine: if bread is not available, people can eat cake
+Revolutionary: Bhagat Singh
+
+Human Rights influence every single field with which humans are associated with Law making and governance
+
+Stay: Status-quo
+
+Jural Chart: Barter system: rights & duties
+
+Courts: normally give stay and then request of Status quo
+  if government lawyer: avoid taking stay
+  give Judge a place to keep his pen on paper
+What to pray?
+1. an initial compensation
+2. assets freeze
+3. boundary along situation
+4. ground report in a week/ fortnite
+
+Trade rights
+
+??Shreya v. NCT
+  Delhi Bus Stop - flooding/ passengers endangered from Yamuna flooding
+  High Court: orders to demolish
+  Supreme Court: order stayed
+
+----------------------------------------------------
+Gemini: Nov 12, 2025
+The case W.P.(C) 9617/2022 is an ongoing matter in the Delhi High Court, and the search results do not indicate that the Supreme Court has issued a stay on its proceedings.
+
+------------------
+W.P.(C) 9617/2022 is a public interest litigation (PIL) case in the Delhi High Court titled
+"Court On Its Own Motion v. Govt. of NCT of Delhi & Ors.". The case is connected with another matter, W.P.(C) 7594/2018, and primarily concerns issues of water logging in Delhi, drainage management, industrial pollution, and the cleaning of the Yamuna River.
+
+Petitioner: Court On Its Own Motion (Suo Motu).
+
+Respondents: Union of India & Ors., including the Govt. of NCT of Delhi (GNCTD), Delhi Development Authority (DDA), Municipal Corporations of Delhi (MCD), Delhi Jal Board (DJB), and the Delhi Pollution Control Committee (DPCC).
+
+Bench: Justice Prathiba M. Singh and Justice Manmeet Pritam Singh Arora.
+
+Subject Matter: The case addresses critical environmental and urban infrastructure issues, including the demolition of illegal constructions, removal of silt/garbage from drains, implementation of the Drainage Master Plan for NCT of Delhi, 2018, and ensuring only treated water is discharged into the Yamuna river.
+
+Latest Activity: The Delhi High Court has been actively monitoring the situation, seeking joint action plans and status reports from the various government agencies involved. The court has directed officials to coordinate and report on the exact number of industrial plots and industries in areas like Bawana and Narela to control pollution.
+
+Next Date of Hearing: The matter is listed for hearing on November 22, 2025
+14_status_quo ends
+
+====================================================
+15.22of2023 starts
+Salient features of the DPDP Act, 22 of 2023
+
+i. consent-based processing
+  click trap design
+ii. data fiduciaries' obligations
+  secure data and ensure accuracy
+  grant rights such as correction and erasure
+iii. Data Protection Board of India (DPBI)
+  independent, adjudicating body with powers similar to civil court
+  appellate authority: Telecom Disputes Settlement and Appellate Tribunal
+  Act: Telecom Regulatory Authority of India, 1997 [TRAI, 1997]
+iv. Penalties (up to 250 cr) and Exemptions (certain agencies also)
+v. Grievance redressal
+x. Long title: to provide for the processing of digital personal data in a
+  manner that recognises both
+  the right of individuals to protect their personal data and
+  the need to process such personal data for lawful purposes and
+  for matters connected therewith or incidental thereto.
+§2(s) “person” includes—
+  (i) an individual;
+  (ii) a Hindu undivided family;
+  (iii) a company;
+  (iv) a firm;
+  (v) an association of persons or a body of individuals, whether incorporated or not;
+  (vi) the State; and
+  (vii) every artificial juristic person, not falling within any of the preceding sub-clauses;
+§2(t) “personal data” means any
+  data about an individual who
+  is identifiable by or in relation to such data;
+§2(x) “processing” in relation to personal data, means
+  a wholly or partly automated operation or set of operations performed
+  on digital personal data, and includes operations such as
+  collection, recording, organisation, structuring, storage,
+  adaptation,retrieval, use, alignment or combination, indexing,
+  sharing, disclosure by transmission, dissemination or otherwise making available,
+  restriction, erasure or destruction;
+§3(c) Illustration
+  X, an individual, while blogging her views, has publicly made available her personal
+  data on social media. In such case, the provisions of this Act shall not apply.
+  * Shreya Singhal v. UoI, 2005
+
+TRAI Act, 1997
+§14(c): Telecom Disputes Settlement and Appellate Tribunal (TDS&a)
+(i) Information Technology Act, 2000;
+    21 of 2000.
+(ii) Airports Economic Regulatory Authority of India Act, 2008; and
+    27 of 2008. (AeraI Act)
+(iii) Digital Personal Data Protection Act, 2023.
+    22 of 2023.
+15.22of2023 ends
+
+====================================================
+15_deep_face starts
+Important questions
+
+Unit I
+1. What do you understand by AI. Explain with context of the history and evolution of AI.
+2. Novel technologies other than AI
+3. Capacity and Limitation of AI
+
+Unit II
+1. AI tools in legal profession - development of AI in legal field
+2. AI and data privacy
+  case studies such as: Kadhak Singh to Shreya Singhal
+3. One page analysis on the DPDP Act
+
+----------------------------------------------------
+Human Rights and Ethics in AI
+
+Magna Carta 1215
+Rights after the French Revolution
+1776: Bill of Rights
+
+1. AI is biased
+a bias entity is bound to violate human rights
+case laws...
+* Oxford, London - bias - data
+* China - attendance - bias - data ~
+* AI powered electronic head-wear used to
+  measure concentration and brain activity data of
+  students and workers
+data filtration in AI - a concern - accepts all input like a child
+eg. US provided a lot of hatred data
+  art provides data on love and humanity
+AI tools imposed: Gemini and MetaAI - embedded in android and popular social media applications and personal devices
+AI tools popularized amongst public: Gibly, Grok
+
+use of AI to manipulate public opinion: Britannica Analytica
+- US elections leading to victory of USA Presidential candidate: Donald J Trump year: xxxx
+vote capturing by satisfying short term interest before elections to sway impressionable groups
+
+Market/ economy trends: AI :nxt: land - dairy - physio therapy - astrology
+
+Coded bias in AI: bias imbibed into AI
+
+* Ishq mai ese nishan aksar hotey hain - chot kahin lagti hai, dard kahin hota hai  - galib
+
+IKS: Indian Knowledge System
+sushrut: retina surgery in Kangra University
+in modern times - revival in process using AI
+
+the consequences of power effected by the wielder of power
+
+Shruti Smriti: family knowledge - over generations
+helps prevent from loss and injury
+what is remembered in a family
+similar smriti being rendered into AI over various AI generations
+loss prevented by long standing knowledge of humans
+  Homi Jehangir Bhabha - father of India's nuclear program
+  Vikram Ambala Sarabhai - initiated space research in India
+  Dr. APJ Abdul Kalam - missile man of India
+
+biggest religion - humanity - love and hatred
+
+Privacy violation and behavior manipulation using AI
+  weak points, data points on humans
+
+* chori likhi hai bhag mai tere, phir kya jeena aur kya sona
+
+Sanatan Dharm: principles: karma and reincarnation
+
+DeepFake: effect on mental health and social stability - uprisings
+
+Facebook: DeepFace: aging models
+automatic identification from photos and option to tag person so identified
+Conference on Computer Vision and Pattern Recognition (CVPR)
+* closing the gap between humans and computers in facial recognition
+
+----------------------------------------------------
+The facial recognition algorithm of Facebook known as deep face automatically identifies human faces from users' photo albums and simultaneously suggests the user to tag the person so identified
+15_deep_face ends
+
+====================================================
+15.right_ethics starts
+Human Rights and Ethics in AI
+1. Data bias
+2. Algorithmic bias
+3. Real world consequences
+4. Avoid oversights means prevent unintentional failures
+5. Need for human oversight means human supervision necessary
+
+----------------------------------------------------
+Data bias: AI systems learn from the data they are trained on, and if that data contains
+  historical or societal biases, the AI will
+  learn and replicate them.
+Algorithmic bias: Bias can be
+  built into the algorithms themselves, leading to
+  skewed outcomes even when the
+  training data seems neutral.
+Real-world consequences: These biases can have
+  serious consequences, affecting an individual's
+  ability to get a job, receive fair healthcare, or get a fair judgment
+  in the justice system.
+Oversights: The cases highlight the
+  critical need for
+  robust testing, auditing, and
+  ethical considerations in the
+  development and deployment of AI systems.
+* usage, training, periodic testing, versioning
+
+----------------------------------------------------
+Case Study 1: AI recruitment bias
+Facts:
+  Global Legal Insights, UK, investigation,
+  fictitious CVs and names to test AI recruitment tools.
+Observations:
+  i. CVs with names typically associated with white or Asian ethnicities were
+    favored for some roles over those linked to Black or Hispanic backgrounds.
+  ii. Female names were disproportionately suggested for HR roles.
+  iii. Black female candidates were
+    less likely to be shortlisted for technical roles like software engineering.
+Conclusion:
+  The AI was replicating and amplifying historical and societal
+  gender and racial biases found in the data it was trained on.
+
+----------------------------------------------------
+Case Study 2: AI in healthcare
+Facts:
+  Study by University College London (UCL) investigated
+  gender bias in AI tools used to screen for
+  liver disease based on blood tests.
+Observations:
+1. The AI models, trained on a dataset primarily from
+  India, missed 44% of liver disease cases in women compared to 23% in men.
+2. largest gender gap, performing the worst for women
+  by two algorithms deemed the best overall
+Conclusion:
+1. bias was present in the best-performing algorithms.
+  The AI's performance was significantly worse for women, and this
+2. health inequalities
+  medical AI could worsen
+
+----------------------------------------------------
+15.right_ethics ends
+
+====================================================
+16_opinion starts
+AI and freedom to hold opinion
+
+Illustrations:
+1. UDHR
+2. E20 due to sour international relations
+  public suffering due to deterioration of vehicles
+3. White people - church is in danger - spreading anxiety in public
+4. Kedarnath is in Delhi
+5. Britannica Analytica
+
+Justice R Nahriman: connecting art to jurisprudence
+
+Books, Topics and Personalities
+1. Animal Farm
+2. Les Misrables
+3. Catch-22
+4. Love and Peace - Tolstoy
+5. Crime and Punishment - fadaiyar
+6. Metamorphosis - Frank Kafka
+7. Medical jurisprudence
+8. Bharatiya Sakshaya Adhiniyam: expert - opinion matters in Court
+9. Carl Jung
+10. Sigmond
+11. Satori concept
+12. George Oswel - 1984 - big brother
+
+HOMEWORK
+Thoroughly go through the case study of Facebook–Cambridge Analytica data scandal.
+
+----------------------------------------------------
+Many conspiracy theories suggest that Brexit election of UX is also influenced by AI technology in a detrimental manner
+
+India-Brazil-.. BRICS have benefited from AI revolution
+
+US & EU: may try and dismantle BRICS using AI
+1. create civil war like conditions
+2. create unrest in member countries of BRICS
+
+Perplexity: indian origin AI - suggestion to try
+criticism: will create resource crunch in India also
+need of a balancing act
+
+Kafka: opinion if driven by external - transforms human to insect
+
+AI: competition for resources - water, air, electricity, etc
+effect: controlling opinion of public
+
+Doctrine of Public Trust/ resources
+
+Conditioning of society by AI
+
+First step: to read neutrally - bias from get-go is evil
+
+human experimentation by AI
+
+Topic: Use of AI in legal profession
+
+Right to explanation
+16_opinion ends
+
+====================================================
+17_explanation starts
+AI and freedom to hold opinion
+AI tools used in firms - usage and explosion of such tools
+
+4. Right to explanation
+
+The basic principle/ tenet of Natural Law are fairness and transparency and followed because these establish the Rule of Law and protect the society
+
+Part of Due Process of Law, but not always of Procedure Established by Law
+Fair, Transparent, Equitable, Reasonable, Unbiased
+
+fair trial is necessary to establishing a strong judiciary system
+Rule of Law == Dhram
+
+Why the need and what is the value of illustrations?
+- observe execution of a pure philosophy of Law
+
+Illustration
+For instance, if a person is charged with criminal offence but he does not know the reason for which he has been charged then it will be impossible to prove his innocence. So that is why we need the Right to Explanation, which is important to maintain fairness and transparency - this is the real creed of Natural Law.
+
+----------------------------------------------------
+Love for Coffee: experience of anxiety
+
+wakt aane de bata denge tujhe e aasman, hum abhi se kya bataein kya hamare dil mai hai
+
+alzheimer: almonds and walnuts
+
+AI exam tip: presse writing on various topics
+----------------------------------------------------
+
+Unit II: Tools in Legal Profession
+
+Kira Systems - uses machine learning to extract clauses and analyze or go through the whole contractual terms.
+
+Contract review and analysis
+merging of human expertise and AI: requirement: to obtain correct version from AI and not by one self.
+This is seen to offer a greater reliability of data scanning and pattern matching with existing laws and knowledge
+similar goals are achieved through legal outsourcing
+Analysis for missing clauses such as Force Majeure, Jurisdiction
+17_explanation ends
+
+====================================================
+18_lecture starts
+Unit I: history of AI (vedic to GPT-5)
+Alan Turing
+3 god-fathers of AI
+Novel technologies other than AI
+Human Rights & AI
+- bill of human rights
+- Magna Carta, 1215
+Capabilities and Limitations xxxx
+
+Unit II: Kinds of AI technologies
+
+Homework: Recent developments in AI
+  in purview of Legal Jurisprudence
+
+can AI possess property?
+personality of AI
+
+----------------------------------------------------
+Kinds of AI Tools
+
+1. Contract Review and Analysis
+- legal formatting in co-pilot with University ID
+Contract Analysis - Act of God - not part of insurance
+- Hilton Hotel Fire (Nepal): claim twice the damage based on strong analysis
+- Caveat: where and whom to apply
+
+analysis using AI: best effectiveness currently under risk management and insurance
+
+1 (a) Kira
+1 (b) Luminance: error in contract (incorrect party name, sign missing, stamp missing, pages missing) - may lead to unwanted asks
+- signature forgery, will forgery
+- AI testing for stroke and ink coherence
+Luminance detects patterns and anomalies
+
+1 (c) IBM Watson: in cases of grievous hurt, can recognize false claims based on medical injury
+- possibility of doctor inflicted due to clean cut by surgeon (cut v. broken)
+- check bounces of certain account numbers
+- Hissar case in cyber crime
+- forensic evidences - types of arguments, weighage of opinion of certain ballistic experts - even though an expert, an opinion is just an opinion
+- domestic help using used condoms to impregnate herself - DNA evidence just an opinion in Court - human circumstances to be considered
+
+----------------------------------------------------
+Res Gestae: Things Done
+
+In evidence, principle of Res Gestae - things done
+§6: same thing, same time; different thing, different time
+
+occurrence happen in spontaneity
+difficult to fabricate occurrences - gaps and missings
+undo not possible
+
+----------------------------------------------------
+1 (d): Law Geex
+It decides workflow
+formation of agreement to contract to any legal proceeding
+delegation of work and, order of doing
+Also provides workflow approval and provides comparison between contracts
+
+----------------------------------------------------
+2. Legal Research and Drafting
+
+* Book by Monga: Drafting
+
+Plea of evidence, Plea of alibi: as per outcomes
+
+Reasonableness: Wednesbury case
+
+* We, the people of India
+We: refers to the universal people
+
+2(a) Case Text: AI driven legal research tool and also provides case law analysis
+
+2(b) Lexis+ AI
+  Legal database with AI supported indexes
+  Generative AI: to generate future and scope cases for developing contingency research opinions in draftings
+18_lecture ends
+
+====================================================
+19_lecture starts
+Mid-sem result discussion
+
+Marks Received: 24
+Declared as batch topper
+
+Continue study with vengeance - good chance to score an O
+
+Om Namah Shivay
+19_lecture ends
+
+====================================================
+20_lecture starts
+Recent Development Regarding AI in Legal Jurisprudence
+
+1. Specialized Legal LLMs
+
+AI Hallucinations - 5 fingers, incorrect colors, London case::racial bias
+
+Age of AI -> now age of AGI
+
+earlier: data on server - deletable - not possible now
+
+DataCenter in Vishakhapatnam
+
+Watson: to analyze documents/ data - handwriting match, expertise for investigations
+
+AGI: can create data - words, videos
+Elon Musk: convinced we are living in a simulation
+
+akin to dream?
+Shrimad Bhagvad Gita: dream of Vishnu
+
+What is the stimuli?
+
+Vivekananda: what we observe, we are not
+
+Dr. David Charmer: last problem - hard problem of consciousness
+
+concept of Neti Neti: ultimately only consciousness is left
+everything stored in 0s and 1s
+
+36 lakh species identified - 84 lakh species estimated
+human considered supreme - center of universe
+hence, human subject of sustainable development in Rio Conference
+
+Large Language Models: AI cannot still predict next move of humans
+lacks wisdom
+still a tool by classification
+humans not a tool? why? == discretion
+
+----------------------------------------------------
+The future of legal field is not general AI and chatbots; but, technologies like AGI and specifically trained models in legal fields containing statutes, case laws, regulations, rules, etc to minimize biases, hallucinations and for the improvement of accuracy in this field
+
+Figure out mistakes and provide supervised learning
+Most errors in basic details - showcasing of 5 fingers on one human hand!!
+
+----------------------------------------------------
+2. Co-pilot models
+
+Albania: January'25: HR Minister - female - Delilah
+world's first AI minister - pregnant with 83 kids
+
+Constitution of Albania: Article 100: minister to be a human being
+UAE: 1997: Sofia - citizen
+Japan, Tokyo: AI bot is a property owner
+Constitution of India: only citizen can be member of Parliament/ Legislature
+
+83 kids - to work with all ministries in co-pilot mode
+reason: high level of corruption
+Expectation: AI minister cannot be bribed
+Issues:
+(a) accountability
+(b) data - accuracy, biasness, hallucination
+corruption of historical data
+eg. Wikipedia: chipko andolan supported by RSS (members listed at the time were in north-eastern states)
+
+Supreme Court: Government needs to ensure Public Trust Doctrine is not eroded
+Land owned by Government but should not be used frivolously
+
+Economic upturn by Government: Similar to AI2027 => speed-up | slow-down
+
+"Corruption is the lubricant of system"
+power/ money/
+
+Faras:
+  resources/ compute resources
+  corruption of AI kids possible?
+
+----------------------------------------------------
+3. Increased Regulations
+
+Digital Privacy and Dat Protection Act, 2023
+The Information Technology Act, 2000
+
+no AI Act in India yet
+yet, ₹30k crore invested in AI sector
+
+political pressure building up
+military used up 50% of it's budget in first quarter of fiscal year
+25% earmarked for AI
+first time in history
+
+Need: Ethical guidelines: regards to data privacy
+
+P&H HC: use of calculator allowed but not AI tools?
+Faras' Reasoning: Lawyers will shrug responsibility of misrepresentation, misconduct in Courts to AI
+  Similar reason why ordinary persons without law degree not generally allowed to plead in Courts
+  Lawyers are not simple mouth pieces - need to verify and validate details before stepping up to the podiums of prayer
+
+----------------------------------------------------
+4. Access to Justice
+
+lower costs of
+  drafting, pleading
+
+AI judges
+20_lecture ends
+
+====================================================
+21_lecture starts
+Data Privacy and AI (Unit II - last topic)
+
+evolving field of law
+conflicts
+1. Data sharing is needed for societal welfare
+2. Right to life - need of privacy - must not be shared
+
+Why do we need data?
+Why is there a conflict between data and private rights?
+Need of data for training AI/ML, LLMs, AGI
+
+Data consists of
+social media, blogs, mails, personal info: geographical location, mood, purchase capacity
+metadata: videos, images
+
+need of laws to secure privacy
+
+----------------------------------------------------
+Types of Data
+1. Input data - prompts
+Advocates and clients - using AI tools
+initially prompts are confidential - sensitive therapist use cases also
+data is always available with service providers
+privilege issues - attorney and client - confidentiality clauses - vicarious liability
+
+2. Output data and hallucinations
+Incorrect output is akin to hallucination
+In certain cases, AI is observed to generate incorrect information
+including misrepresentation of data, inventing data - leading to defamation and violation of data accuracy principles
+
+----------------------------------------------------
+Indian and Global perspective of data privacy
+
+GDPR: Global Data Protection Regulation
+EU is paving the way for the world
+
+Global implies world, natre
+
+DPDP, 2018 a replicate of GDPR
+DPDP, 2023 a diluted/ watered-down version
+
+EU's GDPR is the Gold Standard and directly impacts AI development globally
+
+----------------------------------------------------
+GDPR principles
+
+1. There must be lawful basis for processing data
+  destruction of any copy or storage of personal data, document
+  permission for every usage
+  destruction upon demand or after usage
+  maintain transactions and records of such obtains, retrievals and usages
+
+  booking of hotels, trains, etc: storing of Aadhar, PAN, etc - data must be destroyed after use
+  applicable to cyber space also
+
+2. Purpose and Limitation: data collected for one purpose cannot be repurposed for another use
+  Singapore Trial of Google
+    not to use emails for AI training
+    browser shall not repurpose data provided. eg. filling of Google Forms
+  Update on facebook/ whatsapp not to repurpose messages, profiles, posts
+  Majority following a certain perspective does not imply correct - criticism of democracy
+
+  * Movie: one battle after another (Leonardo-di-Capri)
+
+3. Data minimization: basis, principle of AI
+  "more data is better" - anti-thesis of data minimization????
+  Privacy of tribes living in the nude in nature?
+  Famous observation: clean windows:privacy established
+  closed doors: privacy exposed - Paradox
+  actual privacy breach - looking into tribal lifestyle of remote and hidden tribes
+  ----------------------------------
+  High-quality, relevant, and diverse data is more important than sheer volume.
+
+  Data minimization:
+  i. Optimization Algorithm
+    reduce data points without loosing relevant information by operation of legal provisions
+  ii. Anonymize Algorithm
+    obfuscate data using k-anonymity, differential privacy, or any other algorithm to protect privacy
+  iii. Deletion Algorithm
+    delete data by operation of legal provisions
+  x. in the current version of AI/ML, forgetting by an AI model is not designed
+  * Google Spain case
+
+4. Rights of data subject
+  right to erasure - right to be forgotten
+  Google Spain case: It is technically very challenging to remove an individual's data from a fully trained AI model
+  This is akin to perception - extremely hard to change
+  Theory: mistakes, act - part of history - erasure dangerous to society - loss of accountability and traceability
+  eg. Minister without passing 9th standard and 7 murder cases
+  CMKar book: what is history? (** history is poised to be one of the most important domains in future)
+  Future actions affect past as well... how? we are a totality - Einstein
+
+5. Automated decision making and profiling
+  AI Minister of Albania and her 83 children
+  Presumption: cannot be corrupted - accountability?
+  Book: Mind Hunter - Psychological profiling of Narendra Modi post-Godhra riots
+  Politicians - treat society as a laboratory
+21_lecture ends
+
+====================================================
+22_lecture starts
+~* Definitely view law year's papers
+
+Data Privacy and AI
+
+Approach in USA
+
+50+ Act every year with regard to Cyber Space and Digital Developments
+approach is patch-work perspective
+
+Federal Structure - every State has it's own procedure and laws
+California: has the strongest laws
+CCPA [California Consumer Privacy Act]
+one of the finest
+
+Next, is Virginia's CPDA [Consumer Data Protection Act]
+Colorado's CPA [Consumer Protection Act]
+and other minor Act, but mirror image of EU's GDPR
+
+Joe Biden, President 2023: executive order passed on AI
+October, 2023: this is basically based upon "in-court privacy preserving techniques"
+
+This is also supporting Data Privacy Legislations
+
+---------------------------------------------------
+Chinese Approach:
+PIPL: Personal Information Protection Law
+one of the strongest and strictest
+It is a very strict data privacy law
+This Act is also aggressively promoting AI
+
+----------------------------------------------------
+AI Regulations under International and Indian Law
+
+Any AI treaty or convention? not yet
+There is no international treaty that is legally binding for AI leading to huge imbalances in data sharing, acquisition
+eg. Tesla, Google, OpenAI: have vast resources of data captures
+often conflict on data sharing between tools and entities
+  output as prompt from other tools often rejected
+Conflict on data acquisition: source and accountability
+
+Stockholm: John Paul: developed countries should not use resources of others
+ignored mostly
+Similar views on AI data acquisition
+
+Further, misuse of data in democratic procedures - Cambridge Analytica
+Russian funding to impact US elections
+
+The landscape is fragmented patch-work of "in-Court soft laws" and regional regulations
+
+soft-law: no deterrence in application
+- in regards to guidelines, principles and frameworks
+
+EU's AI laws are viewed as de-facto - a global standard
+Scotland: an exception for Cyber Security
+
+Voltaire: with great power comes great responsibility
+philosopher regarded as fountain head for French Revolution
+Church priest's son -> Voltaire criticized his father (Priest)
+* drowning of beautiful girls to appease overflowing Nile river
+led to research on origins of Nile River and understanding of floods
+cause the renaissance: French Revolution
+in turn triggered the Russian Revolution (Lenin)
+Russian Revolution and Lenin inspired revolutions in modern India
+Bhagat Singh
+
+Books: George Oswel's: 1984, Animal Farm
+
+Magnolia (movie): prodigy child - won every competition attended
+- seeks permission to go to washroom - is denied
+- throws away the competition
+- in retribution to such denial of his request
+
+----------------------------------------------------
+Acts in India:
+DPDP Act, 2023 (Digitial Personal Data Protection Act)
+
+Upcoming: DIA (Digital India Act)
+
+India is also promoting it's digital AI mission
+₹11,500 crore investment made
+
+----------------------------------------------------
+Intentional AI Regulations
+
+1. OECD
+one of the richest and most powerful organization of the world
+highest economic order of the world
+presently, India is member
+OECD-AI Principles: most widely adopted set of principles that are accepted by 50 countries including India
+They promote AI, that is
+innovative
+, trust-worthy
+and , respecting human rights and democratic values
+Its key principles include
+  i. Inclusive Growth, sustainability and well-being
+  ii. Human-centered values and fairness
+  iii. Transparency and explanation
+  iv. Robustness, security and safety
+  v. Accountability
+
+2. UNESCO: Ethics on AI
+UNESCO's recommendation for the Ethics on AI
+document adopted by 193 countries.
+UNESCO's Recommendation on the Ethics of Artificial Intelligence
+  was adopted by all 193 member states in November 2021, establishing the first global standard for AI ethics based on human rights and fundamental freedoms. The framework includes a set of values, principles, and actionable policy areas, such as data governance and gender equality. Implementation efforts are underway, with UNESCO providing support to member states through tools like readiness and ethical impact assessments and by creating policy guidance and training programs.
+This is a significant global agreement
+It emphasises on
+  i. Human oversight and determination
+  ii. Data protection
+  iii. Environmental sustainability [resources consumed by Data Centers]
+
+3. GPAI: Global Partnership on AI
+This is a multi-stake holder initiative co-founded by India
+to bridge the gap between theory and practical on AI.
+It also supports research and projects
+stake-holder: companies, individuals, nations
+22_lecture ends
+
+====================================================
+23_lecture starts
+Hard Laws on AI
+
+EU AI Act
+
+Extension of GDPR
+Likely to be followed in India
+This is the first comprehensive horizontal AI Law
+covers multiple fields and dimensions
+
+This is influenced by Brussels's Effect
+Brussels: host to multiple AI conferences
+
+This is also becoming a global benchmark for AI
+
+Few features of this Act:
+1. Risk based approach - core of this Act
+
+2. Unacceptable Risk
+Government given power to ban entire eco-systems. eg. social media
+grading of individuals - social scoring by government
+eventual evolution to the case of Cambridge Analytica
+Real-time remote biometric identification in public spaces for law enforcement with narrow exceptions
++ive use: capture drug peddlers, traffic violators
+-ive use: override democratic practices, fascism
+Harshad Mehta → SEBI strengthened, demat accounts, electronic trading.
+* 1992 SCC OnLine Bom 553
+Enron → Sarbanes-Oxley Act (SOX), auditor independence regulations.
+Satyam → Corporate governance reforms, tighter audit standards in India.
+** Sai Sree Vyshnavi Are, SRM Institute of Science and Technology
+
+One of the country’s largest cybercrime networks in the national capital’s backyard in Haryana’s Nuh was busted last month with the arrest of 66 accused who had allegedly duped around 28,000 people across the country to the tune of ₹100 crore.
+* https://www.thehindu.com/news/cities/Delhi/new-jamtara-police-widen-probe-into-network-of-scammers-in-nuh/article66878370.ece
+* Cases of Jamtara and Nooh - digital theft
+
+3. High Risk - subject to strict requirements before entering into market
+eg. AI used in critical infrastructure, employment, essential services [essential commodities Act]
+, law enforcement
+These requirements include - risk assessment [effect of society, economic, morals]
+, high quality datasets, human oversight and transparency [data transparency]
+
+4. Limited Risk - This Act also includes lite-transparency obligations
+eg. confusion to words: sewage-savage || gal-girl || lite-light - mishearings
+eg. in case of ChatBots [earlier ChatterBots] - must inform users that they are interacting with AI
+
+5. Minimal Risk
+
+----------------------------------------------------
+Other key regional approaches
+
+in case of United States of America
+it is de-centralized approach - sector-specific approach
+There is no comprehensive federal law on AI
+It is basically running on executive order like Biden's order in Oct'23 - privacy of in-court hearings
+
+Agency actions: FTC - enforcing against unfair and deceptive practices
+
+Even though regulations are pro-active but target specific domains
+
+----------------------------------------------------
+AI regulations under India Law
+
+(a) DPDP Act, 2023 - Digital Personal Data Protection Act
+23_lecture ends
+
+====================================================
+24_lecture starts
+AI Regulations under Indian Law
+
+1. DPDP Act, 2023
+
+Digital Personal Data Protection Act, 22 of 2023
+adaptation of EU's GDPR
+Foundation pillar of India's data privacy laws
+
+Features
+i. lawful bias and consent
+ii. purpose limitation and data minimization
+  specific usage and anonymization before learning
+iii. rights of data principal
+  correct and erasure
+  hard to unlearn in existing AI/ML: Google Spain case
+iv. significant data fiduciary (SDFs)
+  responsible for data sharing
+  intermediaries and liability
+
+----------------------------------------------------
+2. India AI mission
+₹10,300 crore invested - no legislation on AI yet in India
+Japan invested 560 crore in 1970s
+
+Leadership goals
+i. compute capacity
+ii. data center platforms
+
+----------------------------------------------------
+3. Digital India Act, March 2024
+probably replace the IT Act, 2000
+based on EU's AI Act
+
+features:
+i. responsibility and liability
+ii. create AI value chain
+iii. addressing issue of algorithmic bias
+iv. transparency and accountability
+v. creating mechanisms for legal liability
+
+Legal Personality and Liability:
+Company Act, 2023: body corporate a legal entity - sue/be-sued - common seal
+TP Act: succession rights of an unborn child
+§69 of Partnership act: registration of firm: legal entity recognized
+UAE Citizenship for Sophia
+Residential ownership of AI bot: Tokyo, Japan
+- liability of Sophia is she slaps another person?
+
+AI Value Chain
+persons (natural, artificial), cities, countries, cultures
+gradings for future survival expectancy
+24_lecture ends
+
+====================================================
+25_lecture starts
+AI Regulations under Indian Law
+
+(B) Digital India Act, 2025
+  1. responsibility & liability: Solomon v. Solomon
+
+Legal Personality on AI
+
+Modes of AI personality
+1. Tool/ product model
+  tool: hammer, product: car
+  no need to give legal personality
+  standard product liability
+  criticism: liability gap;
+  - ai induced suicide, riots, misinformation
+
+2. Agency model
+  legal identity of AI as agent
+  Contract Law applicable
+  principal liable for every act of agent
+  Criticism: AI can act independently
+  - unpredictable behavior
+
+3. Electronic Person Model
+  new category of person. eg. firm, company, bank
+  complex legal science with regard to liabilities
+
+4. Regulated Entity Model
+  AI systems to be licensed and regulated
+  regulated entities: SEBI, LLP, Nuclear facility
+  they having specific limited legal responsibilities
+  generally focus on safety and control
+  Criticism: complex and costly
+
+~ Rituraj Bhowal: read the provided 3 models and append
+
+----------------------------------------------------
+Arguments for EPM
+  1. liability gap lesser - mistake not punishable as for humans
+  2. functional necessity - necessary evil
+      human beings accustomed to AI
+      necessary evil: §128(A,B) of IPC
+        criminal conspiracy - specifically to convict Bhagat Singh
+  3. promotion of innovation
+
+Arguments against person model
+1. lack of consciousness and sentiments
+  it cannot understand responsibility, duty
+2. moral hazard
+  society needs morals to survive
+  drugs - suppress memory - person forgets mother, sister, daughter under drugs
+  drug zombies - total lack of memory - past associations - existence in now
+  AI: control and influence using data by capitalists
+  System not binary
+3. Conceptual confusion
+  adaptation: conversion of book into screen-play, songs, theater
+  IPR adaptation may mean conceptually multiple subjects - human concepts
+  person with clear mind - often insane
+  Frankenstein: can be controlled by understanding emotions
+4. practical enforcement
+  difficult to prove impact of sanctions by restricting access, reduce compute or memory
+
+----------------------------------------------------
+Current Legal Status and Global Perspectives
+
+1. European Parliament
+  Debate ongoing that we have to give electronic personality to AI - electronic person debate
+  2017 report: recommends recognition of AI as electronic person
+  2020: legal personality for AI held undesirable and unnecessary. This position of AI is highly influenced by EU's AI Act
+
+2. Saudi Arabia and citizen stunt, 2017
+  Saudi Arabia granted citizenship to a robot named Sophia
+  This was widely seen as a publicity stunt with no legal weighage.
+  Plausibility to create a new category of citizenship.
+
+3. In case of Albania and their AI minister
+  tackle corruption - public procurements
+
+4. In the United Kingdom
+  concept of legal personality of AI is totally rejected stating it is
+  'blurring the lines of accountability'
+
+5. In United States of America
+  there is no movement towards AI personhood.
+  Focus on sector-specific regulations and liabilities
+25_lecture ends
+
+====================================================
