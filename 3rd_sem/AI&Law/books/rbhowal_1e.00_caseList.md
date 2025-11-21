@@ -1,14 +1,16 @@
 ~ extract references from book as need be - download judgments
 ~ analysis
+~ download from SCC Online
 
 |why|when|what|page_no|
 |--|--|--|--|
 | <b>Introduction                        ||| 002 - 019 |
-| strict liability - hazardous substance escape premises, mens rea not necessary, principal liable if independent person as agent | 1868 | Rylands v. Fletcher | 16, 63 |
-| art. 20(3), 21; lie-detection, narco-analysis, brain mapping; murder charges; rights, duties and liabilities | 2010 | Selvi v. State of Karnataka | 16, 57 |
+| hazardous substance escape premises, mens rea not necessary, principal liable if independent person as agent | 1868 - strict liability | ~ Rylands v. Fletcher | 16, 63 |
+| |  - vicarious liability | ~ Donoghue v. Stephenson | xx |
+| art. 20(3), 21; lie-detection, narco-analysis, brain mapping; murder charges; rights, duties and liabilities | 2010 | ~ Selvi v. State of Karnataka | 16, 57 |
 | <b>Purpose, function                   ||| 020 - 055 |
-| predictive coding recognized for discovery | 2017 | Brown v. BCA Trading Ltd. | 41 |
-||| Da Silva Moore v. Publicis Groupe | 41 |
+| predictive coding recognized for discovery | 2017 | ~ Brown v. BCA Trading Ltd. | 41 |
+|$2.87mil; 5 females; discriminatory pay, promotion and termination on gender and pregnancy; Court allowed for TAR (technology assisted review) on ESI (electronically stored information); not to be held to a higher standard than keyword and manual search, also prone to human errors; | 2012 - Right to Discovery | Da Silva Moore v. Publicis Groupe | 41 |
 ||| Moore v. Publicis Groupe | 41 |
 | <b>responsibility, liability, rights  ||| 056 - 104 |
 ||| Katz v. United States | 57 |
