@@ -60,7 +60,7 @@ GP Singh
 ## UNIT IV Salient Features (Total Topics - 03 and Hrs.- 10):
 1. The Religious Endowment Act, 1863;
 1. The Charitable Endowment Act 1890;
-1. The Charitable & Trust Act, 1920
+1. The Charitable & Religious Trust Act, 1920
 
 ## References:
 ### Text Books:
