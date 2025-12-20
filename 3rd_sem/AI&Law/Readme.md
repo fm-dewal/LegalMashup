@@ -16,14 +16,12 @@ Rituraj Bhowal
 6. ZERO LECTURE
 
 ## UNIT II Artificial Intelligence & Law
-
 1. Development and Application of Artificial Intelligence in Legal Field
 2. AI Tools in the Legal Profession - AI for Law & Policy making
 3. Recent developments regarding AI in Legal Jurisprudence
 4. AI and Data Privacy.
 
 ## UNIT III Regulation of Artificial Intelligence
-
 1. Legal Personality of Artificial Intelligence
 2. AI regulation under International & Indian Law
 3. AI regulation & Role of Indian Judiciary.
