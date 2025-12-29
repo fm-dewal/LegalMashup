@@ -83,7 +83,7 @@ declaratory statutes.
       CIT v. Scindia Steam Navigation Co. Ltd.
       AIR 1961 SC 1633.
    ii. Rudal Shah v. State of Bihar
-   iii. Ratan Lal v. State of MP
+   iii. Ratan Lal v. State of Punjab
    iv. Nullum crimen sine lege
       no one can be punished for
       an act not an offence at the time.

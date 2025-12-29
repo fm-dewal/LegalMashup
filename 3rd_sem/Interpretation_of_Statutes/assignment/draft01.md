@@ -52,6 +52,7 @@ Lord Esher MR said, “If the words of an Act are clear, you must follow them ev
 The Supreme Court interpreted Sexual Harassment at the Workplace as a violation of the Fundamental Rights of Equality (art. 14 & 15), Right to Livelihood (art 19(1)(g)) and Right to Life with Dignity (Art 21). Due to legislative vacuum, the Supreme Court constructed a new law - The Vishaka Guidelines - under Article 141, binding all employers. The Court utilized the Convention on the Elimination of All Forms of Discrimination Against Women (CEDAW) to expand the meaning of domestic law. It served as the law until Parliament formally enacted the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013.
 #### Abhiram Singh v. C.D. Commachen, (2017) 2 SCC 629
 Page 635: Literal v. Purposive interpretation
+
 ### Construction
 #### Meaning
 Construction goes beyond literal meaning; it is the process of drawing legal conclusions from the words, sometimes by supplementing, modifying, or restricting the language to give effect to legislative or contractual intent.
@@ -82,10 +83,10 @@ The Supreme Court of India held that in construing a statutory provision, courts
 ### Distinction between Interpretation and Construction
 | Basis | Interpretation | Construction |
 |--|--|--|
-|Nature|Discovering the meaning of words|Drawing conclusions as to legal effect|
-|Focus|Language of the text.|Intention, purpose, and effect of the law.|
-|Stage|First step – plain language — applied when the words are clear.|Next step – where ambiguity exists or absurdity arises.|
-|Scope|Narrow (literal), limited to grammatical and ordinary meaning.|Wider (purposive, contextual), or harmonious approaches|
+|Nature |Discovering the meaning of words|Drawing conclusions as to legal effect|
+|Focus  |Language of the text.|Intention, purpose, and effect of the law.|
+|Stage  |First step – plain language — applied when the words are clear.|Next step – where ambiguity exists or absurdity arises.|
+|Scope  |Narrow (literal), limited to grammatical and ordinary meaning.|Wider (purposive, contextual), or harmonious approaches|
 |Example|Determining that “shall” ordinarily denotes a mandatory requirement.|Whether “shall” can be read as “may” depending on context and to prevent injustice|
 
 ### Conclusion
@@ -124,37 +125,60 @@ Together, these processes ensure that legal texts are applied in a way that refl
 17. State of Maharashtra v. Marwanjee Desai, (2002) 2 SCC 318
 18. Conclusion
 ### Introduction
-The Golden Rule is a modification of the Literal Rule of statutory interpretation. Literal Rule directs that words must be given their ordinary, natural meaning even if the result is harsh. Literal Rule is the strict construction of Litra Logic. Golden Rule allows the Court to depart from the plain meaning of words to avoid an absurdity, repugnancy, or inconsistency. The Golden Rule is described as a “safety valve” to correct obvious drafting errors or to prevent outcomes that Parliament could not possibly have intended. The validity of implementation of the Golden rule can be adjudged by a through study of the chain of judgment comprising of the Orbiter Dictum (something said in the passing) and the Ratio Decidendi (rationale for the decision).
+The Golden Rule is a modification of the Literal Rule of statutory interpretation. Literal Rule directs that words must be given their ordinary, natural meaning even if the result is harsh. \
+
+Literal Rule is the strict construction of Litra Logic.
+
+Golden Rule allows the Court to depart from the plain meaning of words \
+to avoid an absurdity, repugnancy, or inconsistency. The Golden Rule is described as \
+a “safety valve” to correct obvious drafting errors or to prevent outcomes that Parliament could not possibly have intended. The \
+validity of implementation of the Golden rule can be adjudged by a \
+through study of the chain of judgment comprising of \
+the Orbiter Dictum (something said in the passing) and \
+the Ratio Decidendi (rationale for the decision).
+
 ### Ut res magis valeat quam pereat
 A construction that upholds the law is to be preferred to one that renders it void.
 ### Absurdum est ut eadem res sit et possit esse
 It is absurd that the same thing should be and not be.
+
 ### Scope and Operation
 The Golden Rule operates at two levels:
-1. Narrow Sense – Where a word or phrase is ambiguous and can bear more than one meaning, the Court chooses the meaning that avoids absurdity.
-2. Broad Sense – Where the words have only one clear meaning but applying it would lead to a wholly unreasonable or unjust result, the Court may modify or add words to prevent that result.
+1. Narrow Sense – Where a \
+    word or phrase is ambiguous and can bear more than one meaning, the Court chooses the meaning that avoids absurdity.
+2. Broad Sense – Where the \
+    words have only one clear meaning but applying it would lead to a wholly unreasonable or unjust result, the Court may \
+    modify or add words to prevent that result.
+
 ### Grey v. Pearson (1857) 6 HL Cas 61
 Lord Wensleydale formulated the principle: The grammatical and ordinary sense of the words is to be adhered to, unless that would lead to some absurdity or some repugnance or inconsistency with the rest of the instrument, in which case the grammatical sense may be modified.
 In this case, the Court laid down the principle of Golden Rule with observation that this rule will apply only when there is any conflict in the language of the Statute. Where the language is plain and clear, the application of this rule will create absurdity (arth ka anarth)
+
 ### R v. Allen, (1872) LR 1 CCR 367
 In this case, the Court applied the Golden Rule to defining the word marrying and gave the observation that any act as a ceremony is not sufficient to establish marriage. The Court instead of applying literal rule, deviated and applied Golden Rule and held that solemnization of marriage is mandatory to establish marriage.
+
 ### Re Sigsworth [1935] Ch 89
 1. A son murdered his mother to inherit her estate under the Administration of Estates Act.
 2. Literal application would allow him to inherit.
 3. Court invoked the Golden Rule to prevent a killer from benefiting from his crime.
+
 ### A. K. Gopalan v. State of Madras, 1950 SCC 228
 The Supreme Court gave a narrow, literal meaning to the phrase "procedure established by law" in Article 21. The Court rejected the contention that "procedure established by law" was synonymous with the American concept of "due process of law," which requires the procedure to be just, fair, and reasonable. The majority also held that Articles 14, 19, and 21 were to be treated as mutually exclusive and operated in 'watertight compartments.' This narrow interpretation was later overruled by the landmark Maneka Gandhi v. Union of India (1978) case.
+
 ### Tirath Singh v. Bachittar Singh, (1955) 2 SCC 23
 1. Section 99 of the Representation of the People Act referred to giving notice to “all candidates.”
 2. Literally impossible to give notice to candidates who had not been nominated at all.
 3. Supreme Court applied the Golden Rule to read “all” as “only such of the candidates as were affected.”
+
 ### Re: Vinay Chandra Mishra, (1955) 2 SCC 584
 In the case of criminal contempt of Court, the Supreme Court judgement imbibed that the Rule of Law reigns supreme and not the Rule of Man. The Court held that, Power under CoI.129 is not subject to the Advocates Act, 1961 and the Constitutional power to do complete justice in a matter could no be limited by ordinary Acts. The Court interpreted that the apology letter not a "free and frank admission of the misdemeanor" but was "couched in a sophisticated and garbed language exhibiting more an attempt to justify his conduct"
+
 ### Adler v. George [1964] 2 QB 7
 1. The Official Secrets Act made it an offence to obstruct Her Majesty’s Forces “in the vicinity of” a prohibited place.
 2. The accused obstructed inside the prohibited place, not merely in its vicinity.
 3. Literal meaning (“near to but not inside”) would acquit him, which was absurd.
 4. The Court applied the Golden Rule and read “in the vicinity of” to include “inside or near,” convicting the accused.
+
 ### State of Punjab v. Qaisar Jehan Begum, AIR 1963 SC 1604
 related: whatsapp message not proper form of delivery of summons
   court proceedings - summons under Civil Procedure Code - to person - delivered by-hand
@@ -167,14 +191,19 @@ Supreme Court: quashed entire proceedings - summon not proper
 defence: case had passed limitation period
   - SC: limitation period to start from the time of summon
   - no limitation law applicable unless summon is proper
+
 ### State of Madhya Pradesh v. Azad Bharat Financial Co., AIR 1967 SC 276
 In State of Madhya Pradesh v. Azad Bharat Financial Company (1967), the Supreme Court of India used the golden rule of interpretation to prevent a penal statute from punishing an innocent party. The court held that the word "shall" in a confiscation provision of the Opium Act was not mandatory and allowed for discretion, thus avoiding an absurd and unjust outcome.
+
 ### Indira Nehru Gandhi v. Raj Narain, 1975 Supp SCC 1
 Though largely a constitutional case, the Court highlighted that interpretation must avoid outcomes destructive of basic democratic principles.
+
 ### Maneka Gandhi v. UoI, 1978 1 SCC 248
 The Supreme Court established the "Golden Triangle" rule, holding that fundamental rights under Articles 14 (Equality), 19 (Freedoms), and 21 (Life and Personal Liberty) are not mutually exclusive but are interconnected and must be read together. The court effectively injected the requirement of 'due process of law' into Article 21's 'procedure established by law.'
+
 ### State of Maharashtra v. Marwanjee Desai, (2002) 2 SCC 318
 In this case, the hon'ble Supreme Court gave the observation, the true intent or spirit of the legislation shall be gathered from the language of the statute.
+
 ### Conclusion
 | Aspect      | Literal Rule                        | Golden Rule                       |
 | ----------- | ----------------------------------- | --------------------------------- |
@@ -182,7 +211,13 @@ In this case, the hon'ble Supreme Court gave the observation, the true intent or
 | Flexibility | None, even if result is harsh       | Allows limited departure          |
 | Purpose     | Certainty and legislative supremacy | Justice, prevention of absurdity  |
 
-The Golden Rule stands midway between the Literal Rule (strict adherence to text), and the Mischief/Purposive Rule (focus on legislative intent). It preserves parliamentary supremacy while allowing Courts to ensure that statutes operate sensibly and fairly, reflecting the presumed intention of the legislature. In short, when literal interpretation produces an absurdity, the Golden Rule permits the Court to bend the words—but not break them—to uphold justice and common sense.
+The Golden Rule stands \
+midway between \
+the Literal Rule (strict adherence to text), and \
+the Mischief/Purposive Rule (focus on legislative intent). It \
+preserves parliamentary supremacy while allowing \
+Courts to ensure that statutes operate sensibly and fairly, reflecting the presumed intention of the legislature. In short, when literal interpretation produces an absurdity, the Golden Rule \
+permits the Court to bend the words—but not break them—to uphold justice and common sense.
 
 ## 3. What do you mean by aid to construction? Discuss internal aid and external aid with examples and decided cases
 ### Synopsis
