@@ -26,14 +26,14 @@ If a law mentions "cats, dogs, and other animals," a court applying ejusdem gene
 
 To make a legal essay authoritative, you must cite how the courts have applied the rule in practice.
 
-### Powell v Kempton Park Racecourse (1899)
+### Powell v. Kempton Park Racecourse (1899)
 
 This is the classic English case regarding the Betting Act 1853, which prohibited keeping a "house, office, room or other place" for betting. The defendant was betting in an open-air enclosure.
 
  The Ruling: The House of Lords held that the "other place" had to be ejusdem generis with "house, office, or room"—meaning an indoor, defined structure.
  The Outcome: Since the racecourse enclosure was outdoors, the defendant was not guilty.
 
-### Williams v Golding (1865)
+### Williams v. Golding (1865)
 
 The court examined a statute protecting "houses, walls, and other buildings." It was determined that "other buildings" had to be similar to houses and walls (substantial structures). A temporary wooden hoard was excluded from the definition because it didn't share the same level of permanence.
 

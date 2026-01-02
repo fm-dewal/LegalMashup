@@ -24,10 +24,10 @@ h. contract|agreements enforceable by law
 i. voidable contract|agreement not enforceable by law by any of the party to the contract
 j. contract when void|agreement when ceases to be enforceable
 
-### Kedarnath Bhattacharji v Gorie Mohomed, (1886) ILR 14 Cal 64
+### Kedarnath Bhattacharji v. Gorie Mohomed, (1886) ILR 14 Cal 64
 **consideration**: suit would lie for the recovery of the promised subscription where on the faith of the promisee, the proposer entered into a contract with a contractor
 
-### Chidambaram v PS Renga, AIR 1965 SC 193
+### Chidambaram v. PS Renga, AIR 1965 SC 193
 The consideration should be something which not only the parties regard by the law can also regard as having some value.\
 It must be real and not illusory, whether adequate
 or not.
@@ -45,23 +45,23 @@ or not.
     ii  omission
     iii intention
     iv  implicit
-    v   explicit
+    v.   explicit
 
-#### Felthouse v Bindley, (1862) 6 LT 157
+#### Felthouse v. Bindley, (1862) 6 LT 157
 An offer is accepted when the acceptance is
 communicated.\
 The communication must be made to the offeror and
 a communication of acceptance made to a third
 person creates no contact.
 
-#### Lalman Shukul v Gauri Dat, (1913) 11 All. L.J. 489
+#### Lalman Shukul v. Gauri Dat, (1913) 11 All. L.J. 489
 Though an offer may be made to the whole world, a contract can arise only by acceptance of the offer.\
 The servant tasked to search the boy could not claim as consideration for an offer of reward the finding of the boy.
 
-#### Pharmaceutical Society of Great Britain v Boots Cash Chemists (Southern) Ltd., (1952) 2 QB 795
+#### Pharmaceutical Society of Great Britain v. Boots Cash Chemists (Southern) Ltd., (1952) 2 QB 795
 The exposure of goods by a shopkeeper does not amount to an offer to see. On picking the goods, it is an offer by the customer to buy, and sale is not effected until the buyer's offer price is accepted by the shopkeeper.
 
-#### Bhagwan Das Goverdhan Das Kedia v Girdhari Lal & Co., AIR 1966 SC 543
+#### Bhagwan Das Goverdhan Das Kedia v. Girdhari Lal & Co., AIR 1966 SC 543
 A mere making of an offer does not form part of the cause of action for damages for breach of contract which has resulted from the acceptance of the offer. \
 Ordinarily it is the acceptance of the offer and intimation of that acceptance which results in a contract.
 
@@ -104,12 +104,12 @@ as against B|when the telegram is dispatched
 as against A|when the telegram reaches A
 |
 
-#### Carlil v Carbolic Smoke Ball Co., (1893) 1 QBD 256
+#### Carlil v. Carbolic Smoke Ball Co., (1893) 1 QBD 256
 A notification of acceptance is required for the benefit of the person making the offer\
 The person who is making the offer may dispense with notice to himself if he thinks it is desirable to do so\
 Where the person in an offer made by him to another person expressly or impliedly, intimates a particular mode of acceptance as sufficient to make the bargain binding, it is only necessary for the other person to whom such offer is made to follow the indicated mode of acceptance\
 if the person making the offer expressly or impliedly intimates in his offer that it will be sufficient to act on the proposal without communicating the acceptance of it to himself, performance of the condition is a sufficient acceptance without notification
-#### Entores Ltd. v Miles Far East Corporation, (1955) 3 WLR 48
+#### Entores Ltd. v. Miles Far East Corporation, (1955) 3 WLR 48
 Where an offer is made by a method of instantaneous communication like telex, \
 the contact is only complete when the acceptance is received by the offerer,\
 and the contract is made at the place where the acceptance is received.
@@ -133,7 +133,7 @@ as against the acceptor|acceptance may be revoked before complete communication 
 1. lapse of time, reasonable or as prescribed in the offer, of the acceptance of the proposal
 1. failure to fulfill condition precedent to acceptance
 1. death or insanity of proposal, if the fact is known before the complete communication of acceptance
-#### Airfred Schonlank v Muthurayna Chetty, (1892) 2 Mad LJ 57
+#### Airfred Schonlank v. Muthurayna Chetty, (1892) 2 Mad LJ 57
 Where an offer gives the offeror an option to accept within a fixed period, it may be withdrawn even before the expiry of that period unless there is some consideration for keeping it open.
 
 ### 7. consensus ad idem
@@ -142,23 +142,23 @@ Where an offer gives the offeror an option to accept within a fixed period, it m
     1. expressed in some usual and acceptable manner
     1. as prescribed and insisted upon
 
-#### Dickinson v Dodds, 1876 Ch. D. 462
+#### Dickinson v. Dodds, 1876 Ch. D. 462
 The rule of law is that a mere offer to sell property, which can be withdrawn at any time, and which is made dependant on the acceptance of the person to whom it is made, is a mere nudum pactum.\
 The person to whom, the offer has been made, cannot, by acceptance make a binding contract after he knows that the person who has made the offer has sold the property to someone else.
 
-#### Haji Mohd Haji Jiva v E Spinner, (1900) 24 Bom 510
+#### Haji Mohd Haji Jiva v. E Spinner, (1900) 24 Bom 510
 An acceptance with a variation is no acceptance; it is simply a counter proposal which must be accepted by the original proposer before a contract is made
 
-#### Hardiwar Singh v Begum Sumbrui, AIR 1972 SC 1942
+#### Hardiwar Singh v. Begum Sumbrui, AIR 1972 SC 1942
 When the acceptor puts in a new condition while accepting, the contract already signed by the proposer is not complete until the proposer accepted the condition
 
-#### Rakesh Kumar Dinesh Kumar v UG Hotels and Resort Ltd, AIR 2006 HP 135
+#### Rakesh Kumar Dinesh Kumar v. UG Hotels and Resort Ltd, AIR 2006 HP 135
 The acceptance of a promise can be in express terms and can be in implied terms.\
 Conduct of the parties showed that plaintiff had impliedly accepted offer and received part of the amount.
 
 ### 8. acceptance by performing conditions, or receiving consideration
 
-#### Carlil v Carbolic Smoke Ball Co., (1893) 1 QBD 256
+#### Carlil v. Carbolic Smoke Ball Co., (1893) 1 QBD 256
 The defendant company advertised that they would pay 1000 pounds to any person who used their carbolic smoke ball for a certain time and yet contracted influenza.\
 The plaintiff purchased the medicine, used it for the stated time but contracted the disease.\
 It was held that the contract was accepted by being acted upon, that the defendant had not stipulated for any communication of acceptance and therefore the plaintiff was entitled to recover the amount.
@@ -167,7 +167,7 @@ It was held that the contract was accepted by being acted upon, that the defenda
   express: made in words
   implied: made otherwise than in words
 
-#### State of Maharashtra v Saifuddin Mujjaffarali Saifi, AIR 1994 Bom 48
+#### State of Maharashtra v. Saifuddin Mujjaffarali Saifi, AIR 1994 Bom 48
 It is a fundamental principle of law that the court should not make a contract for the parties.\
 A contract implied in fact requires meeting of mind.\
 The court should refuse to read an implied term into a contract which is silent on the point or did not clearly indicate the nature of the term.\
@@ -179,13 +179,13 @@ However, when the stipulations are clear and in contemplation of the parties or 
     ii   by parties competent to consent
     iii  for lawful consideration
     iv   with lawful object
-    v    not expressly declared void
+    v.    not expressly declared void
 
   and as need be or required by law
   vi   in writing
   vii  in the present of witness
   viii documents are registered
-* Mohoribibi v Dharmodas Ghose
+* Mohoribibi v. Dharmodas Ghose
   A person person who by reason of infancy is
   incompetent to contract cannot make a contract
   within the meaning of the Act.
@@ -195,12 +195,12 @@ However, when the stipulations are clear and in contemplation of the parties or 
   within the meaning of the Act, and cannot arise in
   the case of an infant.
 (1903) 30 I.A. 114 (P.C.)
-* SAIL v Salem Stainless Steel Suppliers
+* SAIL v. Salem Stainless Steel Suppliers
   SAIL: Steel Authority of India
   In order to constitute a contract, both the
   parties must consent to the agreement
 AIR 1994 SC 1415
-* Thermal Power Ltd. v State of Madhya Pradesh
+* Thermal Power Ltd. v. State of Madhya Pradesh
   If entering into a contact containing prescribed
   terms and conditions is a must under the statute
   then that contract becomes a statutory contract.
@@ -209,11 +209,11 @@ AIR 1994 SC 1415
   conditions in it, which are statutory then the
   said contract to that extent is statutory.
 AIR 2000 SC 1005
-* MV Shankar Bhat v Claude Pinto (Deceased) by LRs
+* MV Shankar Bhat v. Claude Pinto (Deceased) by LRs
   Agreement subject to ratification by others who
   are not parties to it is not a conclusive contract
 (2003) 4 SCC 86
-* Dresser Rand SA v Bindal Agro Chem Ltd
+* Dresser Rand SA v. Bindal Agro Chem Ltd
   A letter of intent merely indicates a party's
   intention to enter into a contract with other
   party in future.
@@ -229,7 +229,7 @@ AIR 2006 SC 871
   i   majority of age
   ii  of sound mind
   iii not disqualified from contracting by any law
-* Mohoribibee v Dharmodas Ghose
+* Mohoribibee v. Dharmodas Ghose
   Where a mortgage was made by a minor and the money
   lender who has advanced money to the minor on the
   security of the mortgage sued the minor on the
@@ -241,7 +241,7 @@ AIR 2006 SC 871
   competent to contract and that a minor's contract
   is void.
 (1903) 30 I.A. 114 (P.C.)
-* Raj Rani v Prem Adib
+* Raj Rani v. Prem Adib
   A contract of marriage, entered into by a father
   for the benefit of his minor child is not void for
   want of a consideration
@@ -306,7 +306,7 @@ AIR 1949 Bom 215
     §351 of the BNS was not in force at the
     time when or place where the act was done
   ??Does this mean retrospective application of law?
-* Chikam Amiraju v Chikam Seshamma
+* Chikam Amiraju v. Chikam Seshamma
   The threat to suicide amounts to coercion within
   §15
 (1912) 16 IC 344
@@ -358,13 +358,13 @@ AIR 1949 Bom 215
     transaction in the ordinary course of business,
     and the contract is not induced by undue
     influence.
-* Mahboob Khan v Hakim Abdul Rahim
+* Mahboob Khan v. Hakim Abdul Rahim
   Undue influence is said to be a subtle species of
   fraud whereby mastery is obtained over the mind
   of the victim, by insidious approaches and
   seductive artifices.
 AIR 1964 Raj 250
-* Shrimati v Sudhakar R Bhatkar
+* Shrimati v. Sudhakar R Bhatkar
   If the transaction appears to be unconscionable
   then the burden of proving that the contract was
   not induced by undue influence is to lie upon the
@@ -415,12 +415,12 @@ AIR 1998 Bom 122
     which would affect B's willingness to proceed
     with the contract.
     A is not bound to inform B.
-* Mithoo Lal Nayak v LIC of India
+* Mithoo Lal Nayak v. LIC of India
   It is the duty of the assured to put the insurer
   in possession of all material facts affecting the
   risk covered
 AIR 1962 SC 814
-* Sultan Ahmad v Rashid Ahmad
+* Sultan Ahmad v. Rashid Ahmad
   Parties are in parli delicto.
   Court shall not grant any discretionary relief.
 AIR 1990 All 47
@@ -606,14 +606,14 @@ AIR 1990 All 47
       C promises to pay A.
   (k) A agrees to let her daughter to hire to B for
     concubinage.
-* Indian Airlines v Madhuri Chowdhuri
+* Indian Airlines v. Madhuri Chowdhuri
   The exemption clause containing that the carrier
   shall not under no liability for any damages to
   the passengers, is valid and it legally excludes
   all liability for negligence and such clause
   cannot be held bad under §23 of Act.
 AIR 1965 Cal 252
-* Nutan Kumar v IInd Additional District Judge,Banda
+* Nutan Kumar v. IInd Additional District Judge,Banda
   The term 'law' in §23 must be understood in
   the sense of the term explained in the Art. 13(3)
   of the Constitution.
@@ -646,7 +646,7 @@ AIR 1994 All 298
   The agreement is void, the object of A's promise,
   and the consideration for B's promise being in
   part unlawful.
-* Union Carbide Corporation v Union of India
+* Union Carbide Corporation v. Union of India
   Non-compoundable offences, which are a matter of
   public concern, cannot be subject matter of
   private bargains and administration of criminal
@@ -718,7 +718,7 @@ Valid contract
 
 26. Every agreement in restrain of the marriage of
   any person, other than a minor, is void.
-* A Suryanarayan Murthy v P Krishna Murthy
+* A Suryanarayan Murthy v. P Krishna Murthy
   An agreement between co-widows that if any of them
   remarried, she should forfeit her right to her
   share in the deceased husband's property is not in
@@ -742,7 +742,7 @@ AIR 1957 Ori 125
   provided that such limits appear to the Court
     reasonable,
   regard being had to the nature of the business
-* Mahbub Chander v Raj Coomar
+* Mahbub Chander v. Raj Coomar
   The words "restrained from exercising a Lawful
   profession, trade or business", do not mean an
   absolute restriction, and are intended to apply to
@@ -781,7 +781,7 @@ AIR 1957 Ori 125
         not less than one year from the date of
           occurring or non-occurring of a specified
             event
-* Patel Roadways v Prasad Trading Company
+* Patel Roadways v. Prasad Trading Company
   It has been held that it is not open to the
   parties by agreement to confer jurisdiction on any
   court which it did not otherwise possess under
@@ -826,11 +826,11 @@ AIR 1992 SC 1514
   Nothing in this §shall be deemed to
     legalize any transaction connected with horse
     racing, to which provisions of s297 of BNS apply
-* Narayana Ayyangar v KV Ambalam
+* Narayana Ayyangar v. KV Ambalam
   A chit-fund does not come within the scope of
   wager
 (1927) ILR 50 Mad 696 (FB)
-* Subhash Kumar Manwani v State of Madhya Pradesh
+* Subhash Kumar Manwani v. State of Madhya Pradesh
   To treat an agreement by way of wager as void is
   that the law discourages people to enter into
   games of chance and make earning by trying their
@@ -865,7 +865,7 @@ Chapter III: contingent contracts
   (c) A contracts to pay B a sum of money when B
     marries C. C dies without being married to B.
     The contract becomes void.
-* Satyabrata Ghose v Mugneeram Bangur
+* Satyabrata Ghose v. Mugneeram Bangur
   The essential idea upon which
   doctrine of frustration
   is based is that of
@@ -964,7 +964,7 @@ Chapter IV: Performance
     A dies before that day.
     The contract cannot be enforced either by A's
     representatives or by B.
-* RK Associates v V Channappa
+* RK Associates v. V Channappa
   It is well settled principle of law that an
   arbitration clause is assignable, if the main
   contract is assignable.
@@ -973,13 +973,13 @@ Chapter IV: Performance
   actual parties to it, but also an assignee of the
   contract containing it.
 AIR 1993 Kant 248
-* Harnam Singh v Purbi Devi
+* Harnam Singh v. Purbi Devi
   A person cannot be subject to the obligation of a
   contract to which he is not a party and the
   logical consequence is that a stranger cannot
   acquire rights under a contract
 AIR 2000 HP 108
-* Syndicate Bank v R Veerana
+* Syndicate Bank v. R Veerana
   If the agreement makes express provision for
   enhancement of rate of interest held, bank need
   not put borrower on notice before charging higher
@@ -1216,7 +1216,7 @@ AIR 2000 HP 108
     The debt is discharged as soon as B puts into
     the post a letter containing the note duly
     addressed to A
-* Bishamber Nath Agarwal v Kishan Chand
+* Bishamber Nath Agarwal v. Kishan Chand
   If any agreement states that a particular act
     relating to the furtherance of a contract is
     to be done in a particular manner,
@@ -1373,7 +1373,7 @@ AIR 1990 All 70
   agreed, unless, at the time of such acceptance he
   gives notice to the promisor of his intention to
   do so.
-* Gomathinayagam Pillai v Palaniswami Nadar
+* Gomathinayagam Pillai v. Palaniswami Nadar
   In a contact for the sale of land or immovable
   property,
   it would normally be presumed that time was not of
@@ -1422,14 +1422,14 @@ AIR 1967 SC 868
     On several occasions A is too ill to act.
     The contract to act on those occasions becomes
     void.
-* Taylor v Caldwell
+* Taylor v. Caldwell
   In contracts in which the performance depends on
   the continued existence of a given person or thing
   , a condition is implied that the impossibility
   arising from the perishing of the person or thing
   shall excuse performance
 (1863) 3 B & S. 826
-* Satyabrata Ghose v Mungneeram Bangur & Co.
+* Satyabrata Ghose v. Mungneeram Bangur & Co.
   It is not permissible for the courts to travel
   outside the provisions of the §and import
   the principles of English law de hors the
@@ -1538,7 +1538,7 @@ AIR 1954 SC 44
       but C does not assent to the agreement.
       B still owes C 1,000 rupees, and no new
         contract has been entered into.
-* Sasan Power Ltd. v North American Coal Corporation
+* Sasan Power Ltd. v. North American Coal Corporation
                               India Pvt. Ltd.
   mere variation of some terms of contract does not
   constitute a novation
@@ -1580,14 +1580,14 @@ AIR 2016 SC 3974
         demands (16 annas make a rupee)
       Payment to B of 1,000 rupees is a discharge of
         B's demand.
-* Mohiribibee v Dharmodas Ghose
+* Mohiribibee v. Dharmodas Ghose
   §65 starts from the basis of there being an
   arrangement or contract between competent parties
   and has no application to a case in which there
   never was, and never could have been any contract,
   e.g. where one the parties was a minor
 (1903) 30 I.A. 114 (P.C.)
-* Central Bank of India v VG Naidu & Sons (Leather)
+* Central Bank of India v. VG Naidu & Sons (Leather)
                                       Pvt. Ltd.
   The plaintiff bank accepted the sump of Rs 10lakhs
   from the defendant towards the full discharge of
@@ -1602,7 +1602,7 @@ AIR 2016 SC 3974
   made by the plaintiff has been directly hit by s63
   of the Indian Contract Act, 1872.
 AIR 1992 Mad 139
-* Jagad Bandhu Chatterjee v Nilima Rani
+* Jagad Bandhu Chatterjee v. Nilima Rani
   A waiver is nothing unless it amounts to a release
 
   It signifies nothing more than an intention not to
@@ -1659,7 +1659,7 @@ AIR 1992 Mad 139
           made if A had been able to sing,
       but must refund to B the 1,000 rupees paid in
         advance
-* National Insurance Company Ltd v Seema Malhotra
+* National Insurance Company Ltd v. Seema Malhotra
   Frustrated Contracts
 
   Where under a contract of Insurance the insured
@@ -1735,7 +1735,7 @@ Chapter V: Quasi-contracts
     of his own lease, pays the Government the sum
     due from A
   A is bound to make good to B the amount so paid
-* Jagpatiraju v Sadnusannama
+* Jagpatiraju v. Sadnusannama
   Where a person is jointly liable with other to pay
   , a payment by him of the other's share would not
   give him a right of recovery under §69
@@ -1759,7 +1759,7 @@ AIR 1916 Mad 980
     A is not entitled to compensation from B,
       if the circumstances show that he intended to
         act gratuitously
-* VR Subramanyam v B Thayappa
+* VR Subramanyam v. B Thayappa
   Where a contactor
   whose work has been accepted by the other party
   claims compensation under an oral agreement
@@ -1767,7 +1767,7 @@ AIR 1916 Mad 980
   he would still be
   entitled to compensation under §70
 (1961) 3 SCR 663
-* State of West Bengal v BK Mondal
+* State of West Bengal v. BK Mondal
   Where a claim for compensation is made under s70,
   by one person against another,
   it is not on the basis of any subsisting contract
@@ -1798,7 +1798,7 @@ AIR 1962 SC 779
     obtain the goods.
     He is entitled to recover so much of the charge
       as was illegal and excessive.
-* Somaiya Organics (India) Ltd. v State of UP
+* Somaiya Organics (India) Ltd. v. State of UP
   Under this section,
   the principle of unjust enrichment
   cannot be extended to give
@@ -2097,7 +2097,7 @@ Chapter VI: Consequences for breach of contract
           upon for the first,
       but not the sum of money which B lost by
         arriving in Sydney too late.
-* Hedley v Bexendale
+* Hedley v. Bexendale
   In cases of breach of contract
   the damages should be such as may fairly and
     reasonably
@@ -2112,19 +2112,19 @@ Chapter VI: Consequences for breach of contract
   remote and indirect loss or damages
   sustained by reason of the breach.
 (1854) 9 Ex 742
-* Pannala Jankidas v Mohanlal
+* Pannala Jankidas v. Mohanlal
   The party in breach must make compensation in
   respect of the direct consequences flowing from
   the breach and
   not in respect of loss or damage
   indirectly or remotely caused.
 AIR 1951 SC 145
-* Murlidhar Chiranji Lal v Harish Chandra Dwarkadas
+* Murlidhar Chiranji Lal v. Harish Chandra Dwarkadas
   A seller who commits breach will be liable to
   compensate according to the prices at the place of
   sale and not at destination.
 AIR 1962 SC 366
-* PV Paily v State of Kerala
+* PV Paily v. State of Kerala
   While there is a breach of contact, parties to the
   contract cannot determine as to who has committed
   the breach.
@@ -2234,7 +2234,7 @@ AIR 2000 Ket 268
         in default of payment of any instalment,
         the whole shall become due.
       This is a stipulation by way of penalty.
-* Prithvichand Ramchand Sablok v SY Shinde
+* Prithvichand Ramchand Sablok v. SY Shinde
   A clause in a contact can be described as penal if
   the party who has to pay a certain amount of money
   fails to pay the amount within the time stipulated

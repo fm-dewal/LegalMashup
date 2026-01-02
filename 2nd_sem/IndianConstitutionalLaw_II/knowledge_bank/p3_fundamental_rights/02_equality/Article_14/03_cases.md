@@ -1,4 +1,4 @@
-## 1951, Chiranjit v UoI
+## 1951, Chiranjit v. UoI
 both citizens and non-citizens -
 natural persons and legal persons.
 guaranteed without regard to race, color or
@@ -8,7 +8,7 @@ Corporations, companies and associations being
   benefit of Article 14.
 
 
-## 1974, EP Royappa v State of TN
+## 1974, EP Royappa v. State of TN
 Bhagwati, J held that,
 equality is a dynamic concept with many aspects &
 dimensions and it cannot be cribbed, cabined or
@@ -19,7 +19,7 @@ belongs to the rule of law in a republic while the
 other, to whim & caprice of an absolute monarch
 
 
-## 1978, Maneka Gandhi v UoI
+## 1978, Maneka Gandhi v. UoI
 Bhagwati, J held that,
 equality is a dynamic concept with many aspects &
 dimensions and it cannot be imprisoned within
@@ -30,7 +30,7 @@ action and ensures fairness & equality of
 treatment
 
 
-## 1983, DS Nakara v UoI
+## 1983, DS Nakara v. UoI
 The Supreme Court stuck down Rule 34 of the
 Central Services (Pension) Rules, 1972
 as unconstitutional on the ground that
@@ -42,7 +42,7 @@ not based on any rational principle and was
 arbitrary and violative of CoI.14
 
 
-## 1983, Mithu v State of Punjab
+## 1983, Mithu v. State of Punjab
 The court stuck down the provision of mandatory
 death penalty under §303 of the IPC as
 unconstitutional on the grounds that the
@@ -61,18 +61,18 @@ The discretion as to which sentence is to be
 awarded is to be exercised by the courts.
 
 
-## 1983, Sanjeev Coke Mfg Co v Bharat Cooking Coal Ltd
+## 1983, Sanjeev Coke Mfg Co v. Bharat Cooking Coal Ltd
 CoI.31C comes in, CoI.14 goes out
 
 
-## 1988, Arti Gupta v State of Punjab
+## 1988, Arti Gupta v. State of Punjab
 The reduction of minimum qualifying marks from 35%
 to 25% in order to accommodate more SCs and STs
 candidates to fulfil the reserved quota was held
 to be not arbitrary and violative of CoI.14.
 
 
-## 2001, K Thimappa v Chairman, Central BoD, SBI
+## 2001, K Thimappa v. Chairman, Central BoD, SBI
 BoD: 1872,TICA:2.10: Board of Directors
 Test of Reasonable Classification
 1.Classification must be founded on an intelligible
@@ -83,7 +83,7 @@ Test of Reasonable Classification
   object sought to be achieved by the Act.
 
 
-## 2001, AIIMS Students Union v AIIMS
+## 2001, AIIMS Students Union v. AIIMS
 The SC court held that having taken a common
 entrance test, the was no intelligible differentia
 which distinguished the institutional candidates
@@ -94,7 +94,7 @@ subversion of fraternity, unity, integrity and
 dignity of individual.
 
 
-## 2003, Vijay Lakshmi v Punjab University
+## 2003, Vijay Lakshmi v. Punjab University
 The SC held that the provision for the appointment
 of lady Principal or Teacher exclusively in Girls
 College was not violative of CoI.15 and CoI.15.3
@@ -110,7 +110,7 @@ based on public morals and particularly in view of
 the young age of the girl students to be taught.
 
 
-## 2012, Usha Mehta v Government of Andhra Pradesh
+## 2012, Usha Mehta v. Government of Andhra Pradesh
 Concept of equality is a positive concept.
 
 Court can command the State to give equal
@@ -131,15 +131,15 @@ necessary if a society is to progress.
 
 
 
-Abhay Singh v State of Haryana
-Priya Patel v Union of India
-Air India v Nargeesh Mirza
-Mithu v State of Punjab
-Legal Aid v Bar Council of India
-BALCO v UoI
-Randhir Singh v UoI         equal pay for equal work
+Abhay Singh v. State of Haryana
+Priya Patel v. Union of India
+Air India v. Nargeesh Mirza
+Mithu v. State of Punjab
+Legal Aid v. Bar Council of India
+BALCO v. UoI
+Randhir Singh v. UoI         equal pay for equal work
 
-2003, Javed v State of Haryana
+2003, Javed v. State of Haryana
   Panchayat Regulation Act
   Person with low economic status and more than two
     children cannot stand for post of Sarpanch
