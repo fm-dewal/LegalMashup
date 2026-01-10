@@ -93,3 +93,43 @@ One of the main reasons for the difference between theory and reality in Interna
 Article 2 of the UN Charter provides that the organisation is based on the principle of sovereign equality of all its members.
 
 ## a mere positive morality
+
+#### Prof. Oppenheim
+"A rule is a rule of morality if by common consent of the community it applies to conscience and to conscience only: whereas, on the other hand, a rule is a rule of law, if by common consent of the community it will eventually be enforced by external power"
+
+#### Fredrick Pollock
+If International Law were only a kind of morality, the framers of State papers concerning foreign policy would throw all their weight on moral arguments. But as a matter of fact, this is not what they do. They appeal not to the general feeling of moral righteousness, but to precedents, to treaties and to opinion of specialists.
+##### most convincing in my opinion
+
+##### South-West Africa Cases [ICJ Reports (1966)]
+the Court \
+"can take account of moral principles only in so far as these are given in a sufficient expression in legal form"
+
+##### North Sea Continental Shelf Cases [ICJ Reports (1966)]
+"whatever the legal reasoning of a court of justice, its decision must by definition be just and therefore in that sense equitable. Nevertheless, when mention is made of a court dispensing justice or declaring the law, what is meant is that the decision finds its objective justification in considerations lying not outside but within rules, and in this field it is precisely a rule of law that calls for the application of equitable principles.
+
+## a vanishing point of jurisprudence (pg. 49)
+#### Holland, Austin
+1. international law is vanishing point of jurisprudence
+2. international rules are followed by curtsey
+3. lacks sanctions (an important part of law)
+4. no judge or arbitrator to decide international disputes
+
+#### Justice VR Krishna Iyer
+IJIL 1973
+It is a sad truism that International Law is still the vanishing point of jurisprudence.
+
+#### Chapter VII of the UN Charter
+Sanctions under international law
+
+Security Council can take necessary action to maintain or restore international peace and security.
+
+Additionally, ILO, ICAO, WHO and UPU can impose sanctions in their own ways and means.
+
+Last but not lease, public opinion is the ultimate sanction behind international law and for that matter any law.
+
+#### RWM Dias
+"The principle reasons why State obey international law appear to be fear and self-interest. Fear operates through war, reprisals, restoration, pacific blockages and naval military demonstration."
+
+#### Court to decide International disputes
+

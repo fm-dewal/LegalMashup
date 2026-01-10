@@ -39,3 +39,6 @@ go.work.sum
 
 # env file
 .env
+
+# for internshipC
+*.cl
