@@ -131,5 +131,106 @@ Last but not lease, public opinion is the ultimate sanction behind international
 #### RWM Dias
 "The principle reasons why State obey international law appear to be fear and self-interest. Fear operates through war, reprisals, restoration, pacific blockages and naval military demonstration."
 
-#### Court to decide International disputes
+#### Permanent Court of International Justice
+Court to decide International disputes under the League of Nations
 
+Landmark for development of International Law
+
+- successor: International Court of Justice
+- under the UN Charter
+- based on statute of PCIJ
+- decisions of ICJ posses binding force
+
+enforced under certain circumstances
+1. binding upon the parties to dispute
+2. only in respect of that disputes
+
+@59 Statute of ICJ
+
+#### @94-UN Charter
+each member of UN undertakes to comply with the decision of the ICJ in any case to which it is a party \
+r/w @94 of ICJ
+
+##### @36(2) of the statute of ICJ
+provides that, \
+State may confer compulsory jurisdiction upon the Court in all legal disputes concerning
+1. the interpretation of a treaty
+2. any question of International Law
+3. existence of any fact which if established would constitute a breach of an international obligation.
+4. the nature or extent of the reparation to be made for the breach of an international obligation.
+
+47 States have conferred compulsory jurisdiction upon ICJ
+
+#### Gulf War (1991)
+- Iraq annexed Kuwait
+- UNSC: passed resultion for Iraw to free Kuwait
+- UNSC: imposed political and economic sanctions - failed
+- UNSC: allowed America and allies to use force
+
+#### Others
+1. enforcement against N. Korea, 1948
+2. enforcement against Congo, 1961
+
+#### Lockerbie case, 1988
+- UN Sanctions against Libya
+- bombing of Pan American (Flight) airliner
+- over Lockerbie, Scotland
+- killing 270 people
+
+#### Summary
+In case of a dispute relating to the obstruction in International Civil Aviation Organisation (ICAO), the decision of the Council of ICAO is binding.
+
+International organization imposing sanctions:
+1. ILO (International Labor Organisation)
+2. WHO (World Health Organisation)
+3. ITU (International Tele-Communication Union)
+
+International Law is in fact a body of rules and principles which are considered to be binding by the members of the international community in their intercourse with each other.
+
+If a State violates rules of International Law, it can be enforced by an external power. In innumerable treaties States have not only accepted it to be binding but also confirm the fact that it is a law between them.
+
+They also accept international Law by asking their officers, courts and nationals to act in accordance with obligations imposed by international law.
+
+The legal character of international law has also been recognized in the
+
+    1970, Declaration on the Principles of International Law Concerning Friendly Relations and Cooperation among States
+
+The 7th Principle of this Declaration says
+
+    It is the duty of every State to fulfil in good faith it obligations under the generally recognized principles and rules of International Law
+
+So is the case with the
+
+    Declaration on the Enhancement of the Effectiveness of the Principle of Refraining from the Threat or Use of FOrce in International Relations adopted by the General Assembly of the UN on 18 November, 1987.
+
+On the basis of the discussion, it may be concluded that international law is in fact law and it is wrong to say that it is the vanishing point of jurisprudence
+
+## international law and international comity
+The international comity consists of \
+"practices that are observed between States as a matter of curtsey or convenience"
+
+#### Edward Collins
+"the binding nature of International Law also distinguishes it from international comity, which consists of practices that are observed between States as a matter of curtsey or convenience"
+
+## Weakness of International Law
+In comparison to Municipal Law
+
+1. greatest shortcoming of International Law: lacks an effective executive authority to enforce its rules
+
+2. lacks an effective legislative machinery
+
+3. ICJ lacks compulsory jurisdiction in the true sense of the word
+
+4. due to lack of effective sanctions, rules of international law are frequently violated
+
+5. the enforcement machinery of international law is very weak
+
+6. a great limitation of international law is that is cannot intervene in the matters which are within the domestic jurisdiction of States.
+
+7. Compared to State rules, the rules of international law suffer from greater uncertainty.
+
+Despite these weaknesses, international alw is constantly developing and expanding in scope. It is a dynamic concept and endeavours to adopt itself to the needs of the day.
+
+Compared to Municipal Law, international law works in a decentralized system where all States are regarded independent and sovereign.
+
+Conventions are considered binding and States have consented to surrender a part of their sovereignties.
