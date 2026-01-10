@@ -138,15 +138,63 @@ public:
 
 class CourtRoom
 {
+public:
+  CourtRoom(std::string court_name, int floor, int room_no, std::string judge)
+  {
+    this->Name_of_the_Court = court_name;
+    this->floor = floor;
+    this->room_number = room_no;
+    this->judge = judge;
+  }
+
+  std::string Name_of_the_Court;
   int floor;
-  int room_no;
+  int room_number;
   int office;
-  std::vector<std::string> judges;
+  std::string judge;
   std::map<std::string, std::string> crt_staff;
   std::map<std::string, int> crt_contacts;
   std::map<std::string, std::string> ofc_staff;
   std::map<std::string, int> ofc_contacts;
   std::vector<Banam> case_list;
+};
+
+std::vector<CourtRoom> courtrooms = {
+    CourtRoom("adji", 1, 117, "Mahesh Chandra Kaushiwa"),
+    CourtRoom("adjii", 1, 116, "Vivek Shivastava"),
+    CourtRoom("adjiii", 1, 113, "Madan Ram"),
+    CourtRoom("adjiv", 1, 106, "Anjali Benjwal"),
+    CourtRoom("adjv", 1, 103, ""),
+    CourtRoom("cj jd", 1, 107, "Kalpana"),
+    CourtRoom("cj sd", 1, 112, "Syed Gufran"),
+    CourtRoom("cjm", 1, 111, "Rinki Sahni"),
+    CourtRoom("dj", 1, 101, "Prem Singh Khimal"),
+    CourtRoom("jmi", 1, 110, "Bhavna Pandey"),
+    CourtRoom("jmii", 2, 205, "Prateek Kapil"),
+    CourtRoom("jmiii", 2, 202, "Harshita Sharma"),
+    CourtRoom("jmiv", 2, 201, "Sonam Rawat"),
+    CourtRoom("acjmi", 2, 206, "Sanjeev Kumar"),
+    CourtRoom("acjmii", 2, 209, "Sandeep Singh Bhandari"),
+    CourtRoom("acjmiii", 2, 210, "Shahista Bano"),
+    CourtRoom("acjmiv", 2, 213, "Ramesh Chandra"),
+    CourtRoom("acjmv", 2, 218, "Vishal Vashisth"),
+    CourtRoom("acj sd", 2, 214, "Anamika Singh"),
+    CourtRoom("cjm office", 2, 217, ""),
+    CourtRoom("acjvi sd", 2, 221, "Mamta Pant"),
+    CourtRoom("acjv sd", 2, 222, "Amit Kumar"),
+    CourtRoom("acjiv sd", 2, 225, "Akhilesh Kumar Pandey"),
+    CourtRoom("acjiii sd", 2, 226, "Akram Ali"),
+    CourtRoom("acjii sd", 2, 229, "Neha Qayyum"),
+    CourtRoom("acji sd", 2, 230, "Shew Rawat Chauhan"),
+    CourtRoom("pla", 3, 301, ""),
+    CourtRoom("cc", 3, 302, "Pritu Sharma"),
+    CourtRoom("adj ftc", 3, 317, "Rajani Shukla"),
+    CourtRoom("pocso", 3, 318, "Archana Sagar"),
+    CourtRoom("acjv jd", 3, 322, ""),
+    CourtRoom("acjiv jd", 3, 325, ""),
+    CourtRoom("acjiii jd", 3, 326, "Nancy Chabbra"),
+    CourtRoom("acjii jd", 3, 329, "Hina Kousar"),
+    CourtRoom("acji jd", 3, 330, "Ishank"),
 };
 
 class Court
@@ -187,15 +235,12 @@ auto daily_floor_ordering(std::vector<Banam> daily_cases)
     cases_by_floor[1].push_back(banam);
   }
 
-  std::sort(cases_by_floor[1].begin(), cases_by_floor[1].end(), [](const Banam& a, const Banam& b) {
-        return a.Name_of_the_Court < b.Name_of_the_Court || (a.Name_of_the_Court == b.Name_of_the_Court && a.Case_Number < b.Case_Number);
-  });
-  std::sort(cases_by_floor[2].begin(), cases_by_floor[2].end(), [](const Banam& a, const Banam& b) {
-        return a.Name_of_the_Court < b.Name_of_the_Court || (a.Name_of_the_Court == b.Name_of_the_Court && a.Case_Number < b.Case_Number);
-  });
-  std::sort(cases_by_floor[3].begin(), cases_by_floor[3].end(), [](const Banam& a, const Banam& b) {
-        return a.Name_of_the_Court < b.Name_of_the_Court || (a.Name_of_the_Court == b.Name_of_the_Court && a.Case_Number < b.Case_Number);
-  });
+  std::sort(cases_by_floor[1].begin(), cases_by_floor[1].end(), [](const Banam &a, const Banam &b)
+            { return a.Name_of_the_Court < b.Name_of_the_Court || (a.Name_of_the_Court == b.Name_of_the_Court && a.Case_Number < b.Case_Number); });
+  std::sort(cases_by_floor[2].begin(), cases_by_floor[2].end(), [](const Banam &a, const Banam &b)
+            { return a.Name_of_the_Court < b.Name_of_the_Court || (a.Name_of_the_Court == b.Name_of_the_Court && a.Case_Number < b.Case_Number); });
+  std::sort(cases_by_floor[3].begin(), cases_by_floor[3].end(), [](const Banam &a, const Banam &b)
+            { return a.Name_of_the_Court < b.Name_of_the_Court || (a.Name_of_the_Court == b.Name_of_the_Court && a.Case_Number < b.Case_Number); });
   return cases_by_floor;
 }
 
@@ -275,14 +320,20 @@ int main()
   for (const auto &entry : floor_plan)
   {
     std::cout << "FLOOR " << entry.first << ": ";
-    // for (auto crt_name : entry.second)
-    // {
-    //   std::cout << crt_name << " || ";
-    // }
     std::cout << std::endl;
     for (Banam banam : floor_ordering[entry.first])
     {
-      std::cout << banam.raw_line << std::endl;
+      for (auto iter = courtrooms.begin(); iter != courtrooms.end(); ++iter)
+      {
+        if (banam.Name_of_the_Court == iter->Name_of_the_Court)
+        {
+          std::cout << iter->room_number << " | " << banam.raw_line << " | ";
+          std::cout << "* Judge " << iter->judge << std::endl;
+          break;
+        }
+        if (iter + 1 == courtrooms.end())
+          std::cout << "000 | " << banam.raw_line << std::endl;
+      }
     }
     std::cout << "----------------------------------------" << std::endl;
   }
