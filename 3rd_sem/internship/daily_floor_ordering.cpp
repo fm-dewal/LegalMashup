@@ -316,34 +316,34 @@ int main()
       "Next Date",
   };
   std::map<int, std::vector<Banam>> floor_ordering = daily_floor_ordering(daily_cases);
-
+  std::cout << "rNo | prevD | CASE/yy | COURT    | PARTY" << std::endl;
+  std::cout << "---------------------------------------------------------------------" << std::endl;
   for (const auto &entry : floor_plan)
   {
-    std::cout << "FLOOR " << entry.first << ": ";
-    std::cout << std::endl;
+    // std::cout << "FLOOR " << entry.first << ": ";
+    // std::cout << std::endl;
     for (Banam banam : floor_ordering[entry.first])
     {
       for (auto iter = courtrooms.begin(); iter != courtrooms.end(); ++iter)
       {
         if (banam.Name_of_the_Court == iter->Name_of_the_Court)
         {
-          std::cout << iter->room_number << " | " << banam.raw_line << " | ";
-          std::cout << "* Judge " << iter->judge << std::endl;
+          std::cout << iter->room_number << " | " << banam.raw_line << std::endl;
           break;
         }
         if (iter + 1 == courtrooms.end())
-          std::cout << "000 | " << banam.raw_line << std::endl;
+          std::cout << "000 | " << banam.raw_line << std::endl << std::endl;
       }
     }
-    std::cout << "----------------------------------------" << std::endl;
+    // std::cout << "----------------------------------------" << std::endl;
   }
 
+  std::cout << "----------------------------------------" << std::endl;
   std::cout << "FLOOR x: " << std::endl;
   for (Banam banam : floor_ordering[0])
   {
     std::cout << banam.raw_line << std::endl;
   }
-  std::cout << "----------------------------------------" << std::endl;
 
   return 1;
 }
