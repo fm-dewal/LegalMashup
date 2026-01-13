@@ -80,7 +80,7 @@ std::map<int, std::vector<std::string>> floor_plan = {
             "acjmiii",
             "acjmiv",
             "acjmv",
-            "acj sd",
+            "acjvii sd",
             "cjm office",
             "acjvi sd",
             "acjv sd",
@@ -95,7 +95,7 @@ std::map<int, std::vector<std::string>> floor_plan = {
         {
             "pla", // permanent lok adalat
             "cc",
-            "adj ftc",
+            "adj fstc",
             "pocso",
             "acjv jd",
             "acjiv jd",
@@ -178,7 +178,7 @@ std::vector<CourtRoom> courtrooms = {
     CourtRoom("acjmiii", 2, 210, "Shahista Bano"),
     CourtRoom("acjmiv", 2, 213, "Ramesh Chandra"),
     CourtRoom("acjmv", 2, 218, "Vishal Vashisth"),
-    CourtRoom("acj sd", 2, 214, "Anamika Singh"),
+    CourtRoom("acjvii sd", 2, 214, "Anamika Singh"),
     CourtRoom("cjm office", 2, 217, ""),
     CourtRoom("acjvi sd", 2, 221, "Mamta Pant"),
     CourtRoom("acjv sd", 2, 222, "Amit Kumar"),
@@ -188,7 +188,7 @@ std::vector<CourtRoom> courtrooms = {
     CourtRoom("acji sd", 2, 230, "Shew Rawat Chauhan"),
     CourtRoom("pla", 3, 301, ""),
     CourtRoom("cc", 3, 302, "Pritu Sharma"),
-    CourtRoom("adj ftc", 3, 317, "Rajani Shukla"),
+    CourtRoom("adj fstc", 3, 317, "Rajani Shukla"),
     CourtRoom("pocso", 3, 318, "Archana Sagar"),
     CourtRoom("acjv jd", 3, 322, ""),
     CourtRoom("acjiv jd", 3, 325, ""),
@@ -305,7 +305,7 @@ int main()
 {
   std::cout << "Hello, Faras!" << std::endl;
 
-  std::vector<Banam> daily_cases = read_daily_file("./3rd_sem/internship/keep_local/12_01_26.cl");
+  std::vector<Banam> daily_cases = read_daily_file("./3rd_sem/internship/keep_local/13_01_26.cl");
 
   std::vector<std::string> cHeader = {
       "Previous Date",
