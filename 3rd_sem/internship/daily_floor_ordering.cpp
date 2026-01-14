@@ -288,7 +288,7 @@ auto read_daily_file(std::string file_name)
       case 0:
         break;
       default:
-        std::cerr << "Unexpected number of elements: " << element_count << std::endl;
+        banam.remarks.push_back(banam_elements[6]);
         daily_cases.push_back(banam);
       };
     };
@@ -304,9 +304,9 @@ auto read_daily_file(std::string file_name)
 int main()
 {
   std::cout << "Hello, Faras!" << std::endl;
-
-  std::vector<Banam> daily_cases = read_daily_file("./3rd_sem/internship/keep_local/14_01_26.cl");
-
+  std::string filename = "./3rd_sem/internship/keep_local/14_01_26.cl";
+  std::vector<Banam> daily_cases = read_daily_file(filename);
+  std::cout << filename << std::endl;
   std::vector<std::string> cHeader = {
       "Previous Date",
       "Case ID",
