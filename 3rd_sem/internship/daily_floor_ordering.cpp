@@ -267,7 +267,6 @@ auto read_daily_file(std::string file_name)
     // Read the file line by line until the end
     while (std::getline(file, line))
     {
-      // std::cout << line << std::endl;
       std::vector<std::string> banam_elements = split(line, '|');
       int element_count = banam_elements.size();
       Banam banam;
@@ -304,14 +303,14 @@ auto read_daily_file(std::string file_name)
 int main()
 {
   std::cout << "Hello, Faras!" << std::endl;
-  std::string filename = "./3rd_sem/internship/keep_local/14_01_26.cl";
+  std::string filename = "./3rd_sem/internship/keep_local/16_01_26.cl";
   std::vector<Banam> daily_cases = read_daily_file(filename);
   std::cout << filename << std::endl;
   std::vector<std::string> cHeader = {
       "Previous Date",
       "Case ID",
       "Name of Court",
-      "Party"
+      "Party",
       "Position",
       "Next Date",
   };
@@ -320,8 +319,6 @@ int main()
   std::cout << "---------------------------------------------------------------------" << std::endl;
   for (const auto &entry : floor_plan)
   {
-    // std::cout << "FLOOR " << entry.first << ": ";
-    // std::cout << std::endl;
     for (Banam banam : floor_ordering[entry.first])
     {
       for (auto iter = courtrooms.begin(); iter != courtrooms.end(); ++iter)
@@ -335,7 +332,6 @@ int main()
           std::cout << "000 | " << banam.raw_line << std::endl << std::endl;
       }
     }
-    // std::cout << "----------------------------------------" << std::endl;
   }
 
   std::cout << "----------------------------------------" << std::endl;
