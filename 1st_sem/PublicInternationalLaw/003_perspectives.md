@@ -93,11 +93,11 @@ eg. Domicile
 
 **Fisheries case, 1951 - Maritime boundaries**
 - UK **v/s** Norway
-
-**UNCLOS codification**
+- **UNCLOS codification**
 - a customary, sovereign framework for future ICJ disputes
 - Salient Features
 1. Legal framework for baselines
 2. sustainable fisheries management
 3. codification of treaties
 4. historical rights doctrine
+
