@@ -7,13 +7,13 @@
 www.uudoon.in \
 Premnagar, Dehradun (Uttarakhand) INDIA-248007 \
 0135-2771461 \
-7248477771,0135-2770354 \
+7248477771,0135-2770354
 
 ## Syllabus
 **Course** : LL.B. (Hons.) \
 **Year/Sem** : 4 \
 **Branch** : null \
-**Subject** : ADMINISTRATIVE LAW \
+**Subject** : ADMINISTRATIVE LAW
 
 **UNIT I Basic of Administrative Law**
 1. Definition
