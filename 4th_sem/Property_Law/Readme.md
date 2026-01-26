@@ -17,10 +17,10 @@ Premnagar, Dehradun (Uttarakhand) INDIA-248007 \
 
 **Unit-1: Preliminary**
 1. Conditional Transfer ,
-2. Vested and Contigent Interests ,
+2. Vested and Contingent Interests ,
 3. Rule against perpetuity  ,
 4. Transfer for benefit of unborn person ,
-5. Condition restraiing alienation ,
+5. Condition restraining alienation ,
 6. Essentials of Valid Transfer ,
 7. Definitions: Immovable Property, Notice, Attested ,
 8. Zero Lecture
@@ -37,7 +37,7 @@ Premnagar, Dehradun (Uttarakhand) INDIA-248007 \
 1. Holding over, Determination of lease, Lease and Licence distinguished ,
 2. Rights and Liabilities of buyer and seller ,
 3. Sale: Definition and Essentials ,
-4. Actional claims ,
+4. Actionable claims ,
 5. Gift ,
 6. Exchange ,
 7. Lease: Meaning, Rights and duties of lessee and lessor, ,
