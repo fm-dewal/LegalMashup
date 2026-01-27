@@ -34,11 +34,12 @@ L T Credit \
 3. Rights & Liabilities of Buyer and Seller
 4. Sale: Definition and Essentials
 5. Charges
-6. Lease: Meaning, Rights and Duties of Lessee and Lessor, Holding over, Determination of Lease,
+6. Lease: Meaning, Rights and Duties of Lessee and Lessor,
+7. Holding over, Determination of Lease,
 Lease & License distinguished
-7. Exchange
-8. Gift
-9. Transfer of Actionable Claim
+8. Exchange
+9. Gift
+10. Transfer of Actionable Claim
 
 **Unit IV - Easement**
 1. Nature & Kinds of Easement

@@ -27,6 +27,8 @@ Premnagar, Dehradun (Uttarakhand) INDIA-248007 \
 8. Law Commission Report 47th, 1972
 9. Differential Association Theory by Sutherland
 10. Fraud Triangle – Donald Cressey. (Donald Cressey's Fraud Triangle theory)
+4. Mensrea and white collar crimes
+5. Vicarious and strict liability in white collar crimes
 
 **UNIT II Legislative Perspective I**
 
@@ -40,6 +42,9 @@ Premnagar, Dehradun (Uttarakhand) INDIA-248007 \
 8. The Prevention of Corruption Act, 1988; Application, Definition
 9. Power to Appoint Special Judge, Power of Special Judge, Penalty and Offenses, Investigation.
 10. Santhanam Committee Report (before PCA, 1988)
+3. The Food Safety And Standard Act, 2006
+4. Foreign Exchange Management Act, 1999
+1. Sutherland’s view and Indian approach on white collar crimes
 
 **UNIT III Legislative Perspective II**
 
@@ -54,6 +59,12 @@ Premnagar, Dehradun (Uttarakhand) INDIA-248007 \
 9. Appeal
 10. Directorate of Enforcement.
 
+**Unit III-A - Privileged class deviance and International Crimes**
+1. Concept of official deviance, police deviance and professional deviance
+2. International crimes
+3. Crime against peace, Humanity and war crimes
+4. Piracy, Genocide and Hijacking
+
 **UNIT IV Administrative Mechanism**
 
 1. Central Vigilance Commission
@@ -63,6 +74,10 @@ Premnagar, Dehradun (Uttarakhand) INDIA-248007 \
 5. Serious Fraud Investigation Office (SFIO) in Company’s Act 2013
 6. Ombudsman
 7. Commission of Enquiry Act 1952.
+
+**Unit IV-A - Response of legal order to the deviance of privileged class**
+1. Judicial approach reality to white collar crimes
+2. Societal reaction against white collar crimes
 
 ## Recommended References
 1. Legal Research Methodology, Dr. S.R. Myneni, (T1)
