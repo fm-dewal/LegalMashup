@@ -44,6 +44,7 @@ impact of wcc on international stage
 2. prevention of corruption Act §9, §12
 - penalty, investigation
 - report
+**Santhanam Committee Report (before PCA, 1988)** [important]
 
 ## Unit 4: administrative mechanism
 types, scope, nature of wcc \
@@ -56,6 +57,10 @@ different association theory: **sutherland**
 cressey's fraud triangle
 
 delegation of power - power of central government
+
+[important]
+central vigilance commission
+obudsman
 
 **SFIO**: serious fraud investigation officer - Company Act, 2013 \
 

@@ -59,6 +59,7 @@ Premnagar, Dehradun (Uttarakhand) INDIA-248007 \
 9. Appeal
 10. Directorate of Enforcement.
 
+**told as removed in class**
 **Unit III-A - Privileged class deviance and International Crimes**
 1. Concept of official deviance, police deviance and professional deviance
 2. International crimes
