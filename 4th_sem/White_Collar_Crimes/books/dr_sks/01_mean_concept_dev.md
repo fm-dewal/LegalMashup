@@ -1,0 +1,20 @@
+# Dr. Shailesh Kumar Singh
+ Rohilkand Uni, Bareilly: LLM, M.Phil (Law), Ph.D (Law)
+
+White-Collar Crimes \
+Causes, Prevention, Law and Judicial Trends
+
+2019 Reprint
+
+--------------------------------------------------------------------------------
+MK Gandhi
+- sufficiency in the world for man's need
+
+BR Ambedkar
+- idea of justice: equality, of proportion of compensation
+- justice another name of liberty, equality and faternity
+
+Criminologist Edwin Sutherland
+- 1939: white collar crime "committed by a person of respectability and high social status in the course of his occupation"
+- speech: The White-Collar Criminal - joint meeting of the AMerican Sociological Society and the American Economic Association
+
