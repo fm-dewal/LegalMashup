@@ -36,10 +36,17 @@ Similarities
 
 The relationship between administrative and constitutional law is not clearly marked. But the fact remains that the two are overlapping in several aspects. There exists a relationship which is fundamental in which if one were to represent two branches of law in a Venn Diagram, then both would have a common area known as the water shed area, not a complete subset.
 
+#### KC Davis
+"Administrative Law as the law concerns the powers and procedures of administrative agencies, including especially the law governing judicial review of administrative action."
+
+src: 'judex tutorials'
+
 #### Holland
 Nature of Constitutional Law: in rest (stable and foundational) \
 Nature of Administrative Law: in motion (experimental and procedural) \
-~ get exact definition also
+
+"The constitutional law describes the various organs of the government at rest, \
+while the administrative law describes them in motion"
 
 we see that constitutional and administrative laws are parts of public law.
 
@@ -49,22 +56,6 @@ it is impossible to distinguish administrative law with constitutional law and a
 meaning, only bleak and superficial differences
 
 Administrative Law and Constitutional Law overlap at certain place and the area which is termed as watershed includes the whole control mechanism provided in the constitution for control of administrative authorities.
-
-Constitution of India - few relevant articles
-- @12
-- @13(b, a)
-- @14
-- DPSPs
-- @32
-- @136
-- @226
-- @227
-- @263
-- @280
-- @301
-- @311
-- @315
-- @324
 
 Environment Protection Act, 1984: powers of central government to make rules: Air and Water Acts, Rules for Noise Pollution
 
@@ -95,5 +86,5 @@ in other words, it means that both deal with the government and individuals and 
 |**Source of Authority** | derived from Nation's Constitution which is the Supreme Legal document | derived from Constitutional Law, statutes and subordinated legislation authorized by/ under the Constitution |
 | **Focus** | primarily on the distribution of sovereign powers, the organisation of government and fundamental rights | primarily on the implementation, regulation and enforcement of law and the exercise of discretionary powers by administrative agencies |
 | **Judicial Review** | judicial review often addresses constitutional validity of laws ensuring no law contravenes constitutional principles | judicial review ensures administrative actions are legal, reasonable and procedurally proper but always subordinate to constitutional standards |
-| **Nature** |
-| **Principles** |
+| **Nature & Permeance** | relatively stable and foundational providing for a long term legal framework for governance | more flexible and dynamic adapting to the changing social-economic and political needs within constitutional limits |
+| **Rights & Freedoms** | directly enumerates and safeguards fundamental rights and freedoms | operationalises the rights by guiding how administrative bodies should act to not infringe upon them |

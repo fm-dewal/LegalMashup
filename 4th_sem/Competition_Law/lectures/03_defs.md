@@ -1,3 +1,18 @@
+## Definitions
+also known as Anti-Trust Law \
+earlier, MRTP Act
+
+### Fali S. Nariman
+Competition law is all about economics and economic behaviors
+
+Manmohan Singh: 5-year plans
+
+### Brandis J.
+for a proper appreciation of competition law, it is important to understand economic concepts
+
+### World Bank
+Business have one aim: to market their products and services to customer and earn profits so that competition law checks profits, sales and market shares.
+
 ## Assignments: (any 5 out-of 10 topics)
 - submission: march 11, 2026
 - one-sided, 20 pages
@@ -34,7 +49,7 @@ case: excel corp
 5. interfere/ interface between competition law and sectoral regulations. \
 sectoral regulations meaning company law, IPR, etc
 
-6. exclusive agreement and vertical restraint in e-commerce.
+6. exclusive agreement and vertical restraint in e-commerce. \
 regarding purchase, customer target, profit margins
 
 7. regulation of combination control and merger control.
@@ -42,24 +57,9 @@ combination: acquisition and/or merger
 
 8. objective justification in abuse of dominance claim.
 
-9. procedural fairness and CCI powers.
+9. procedural fairness and CCI powers. \
 which sections? mention all
 
-10. emerging issues in big-tech and app eco-system.
+10. emerging issues in big-tech and app eco-system. \
 google play store \
 new emerging conglomerates
-
-## Definitions
-also known as Anti-Trust Law \
-earlier, MRTP Act
-
-### Fali S. Nariman
-Competition law is all about economics and economic behaviors
-
-Manmohan Singh: 5-year plans
-
-### Brandis J.
-for a proper appreciation of competition law, it is important to understand economic concepts
-
-### World Bank
-Business have one aim: to market their products and services to customer and earn profits so that competition law checks profits, sales and market shares.

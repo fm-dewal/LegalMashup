@@ -71,8 +71,10 @@ max punishment up to 600 pannas
 intentional, negligent, fraud or ignorance \
 maximum punishment
 
-## Definition of Crime, Concept of Crime
-Dr. Ipshita Chaterjee (pg 1-3, 7-10)
+## Definition of Crime
+Dr. Ipshita Chaterjee \
+pg 1-3: concept of crime \
+pg 7-10: emergence of WCC in India
 
 ### Terrace Morris
 "crime is what society says is crime"
