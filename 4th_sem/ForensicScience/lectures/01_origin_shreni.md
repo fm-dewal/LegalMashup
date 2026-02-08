@@ -42,7 +42,7 @@ case:
 1. Arushi Talwar
 2. Sushant Singh Rajput
 
-Selvi **vs** State of Karnataka \
+Selvi **v.** State of Karnataka \
 right against self-incrimination \
 unconstitutionality of narco-tests
 

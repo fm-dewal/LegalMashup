@@ -10,7 +10,7 @@ Exceptions
 4. persons employed in administrative capacity and salary gt; ₹18,000/-
 
 
-employee **vs** worker
+employee **v.** worker
 - worker may be daily waged
 - as per work accomplished
 - all employees are workers

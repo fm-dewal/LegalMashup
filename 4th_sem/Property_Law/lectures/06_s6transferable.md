@@ -1,8 +1,8 @@
 ### §6(1).
 
-shamshuddin **vs** Abdul Hasan
+shamshuddin **v.** Abdul Hasan
 
-Sameer Kumar **vs** Nirmal Chand
+Sameer Kumar **v.** Nirmal Chand
 
 unheard from in 7 years \
 property transferred by bother \
@@ -32,14 +32,14 @@ to receive notice from Court of any pending right or dispute on the requested pr
 ### §6(d). anything which is beyond any trade or transaction
 eg. office of a temple, not transferable \
 landed, immovable property \
-Nagendra **vs** Rabindra
+Nagendra **v.** Rabindra
 
 ### §6(dd). right to future maintenance - not transferable
 
-Rani Annapurni **vs** Swaminatha (Mad HC) \
+Rani Annapurni **v.** Swaminatha (Mad HC) \
 not transferable
 
-Asrad Ali **vs** Haider Ali (Cal HC) \
+Asrad Ali **v.** Haider Ali (Cal HC) \
 transferable
 
 #### 1929 Amendment of TPA \
@@ -48,7 +48,7 @@ legislative will: not transferable
 ### §6(e). mere right to sue, not transferable
 locus standi
 
-sunder **vs** ramdas \
+sunder **v.** ramdas \
 claim for unliquidated damages cannot be claimed by another not wronged
 
 ### §6(f). public office & officer salary - not transferable

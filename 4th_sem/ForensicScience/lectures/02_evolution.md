@@ -21,7 +21,7 @@ sequencing, dna mapping, finger-printing
 
 ## Constitutionality of Forensic Science
 
-selvi **vs** State of Karnataka \
+selvi **v.** State of Karnataka \
 narco-test/ lie-detector deemed unconstitutional
 
 investigating team:

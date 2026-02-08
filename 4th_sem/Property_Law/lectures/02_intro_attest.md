@@ -52,7 +52,7 @@ standing timber: depends if planted as a farm or not \
 eg. if for use in building/ construction: considered not immovable
 
 [Case] \
-Shanta Bai **vs** State of Bombay
+Shanta Bai **v.** State of Bombay
 1. right to enter a land and collect forest produce
 2. trees meant for cutting - it is movable property
 
@@ -64,10 +64,10 @@ arrears: actionable claim
 
 --------------------------------------------------------------------------------
 Test to determine **Nature of Property**
-1. Chandramani **vs** State of Bihar \
+1. Chandramani **v.** State of Bihar \
 Intention of the parties - nature of property depends on intention of the parties
 
-2. Holland **vs** Hodgeson \
+2. Holland **v.** Hodgeson \
 degree and object of annexation
 
 --------------------------------------------------------------------------------

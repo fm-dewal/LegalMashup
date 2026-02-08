@@ -46,13 +46,13 @@ police, investigation officers, lawyers, judges
 
 6. prevent manhandling/ tampering of evidences
 
-Dhar Deo Yadav **vs** State of Uttar Pradesh, 2014, Supreme Court \
+Dhar Deo Yadav **v.** State of Uttar Pradesh, 2014, Supreme Court \
 if a criminal case with only circumstantial evidence, \
 forensic science plays a pivotal role in establishing the facts of the case
 - CPC referred at that time did not mandate Forensic Investigation
 - BNSS mandates forensic investigation in offences with 7+yr punishment
 
-Rohit Shekhar **vs** Narayan Dutt Tiwari & oths \
+Rohit Shekhar **v.** Narayan Dutt Tiwari & oths \
 father claiming paternity of girl child \
 Supreme Court allowed for paternity test to prove legality of parenthood \
 established legality of paternity test

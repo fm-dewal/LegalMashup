@@ -43,7 +43,7 @@ Administrative Law although part of Constitutional Law is not limited to only ex
 - branch of public law
 - judge-made laws
 
-    Maneka Gandhi **vs** UoI, 1978
+    Maneka Gandhi **v.** UoI, 1978
     passport seized - alleged flight-risk
     no valid reason in eyes of Court - arbitrary
     violation of @14, @19(1)(g), @21

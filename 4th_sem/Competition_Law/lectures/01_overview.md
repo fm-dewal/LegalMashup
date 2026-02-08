@@ -13,7 +13,7 @@ Raghavan Commission
 1. price fixation of products (eg. grains, vegetables, textiles, ... , water bottle)
 2. consumer welfare: quality and price
 - if water purchased (local ₹2 or bisleri ₹20) - if sick - compensation as per consideration itself
-- eg. Apollo Pharmacy **vs** Dawa India - not predatory pricing simply because cheaper than competition
+- eg. Apollo Pharmacy **v.** Dawa India - not predatory pricing simply because cheaper than competition
 - however, when being sold at less than price of manufacturer/ acquisition
 3. competition commission of India: sits in a tribunal - under NCLT
 - CCI competition law provisions under company laws

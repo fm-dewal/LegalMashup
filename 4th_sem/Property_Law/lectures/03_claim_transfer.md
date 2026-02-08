@@ -29,7 +29,7 @@ Modes of Transfer
 
 note: promise to pay time-barred debt is enforceable
 
-actual transfer **vs** creation of life interest
+actual transfer **v.** creation of life interest
 - based on terms and conditions of the deed
 
 unsecured debt being an actionable claim is transferable

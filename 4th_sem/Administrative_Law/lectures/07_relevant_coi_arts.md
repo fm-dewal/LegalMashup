@@ -5,7 +5,7 @@ municipal committee, district board, body of port commissioners \
 
 6 factor test: share-capital; financial assistance; monopoly; state control;
 functions; transferred \
-Ajay Hasia **vs** Khalid Mujib, 1981
+Ajay Hasia **v.** Khalid Mujib, 1981
 
 ### @13 inconsistent (1)/ derogation (2) of FR: void
 provides for judicial review
