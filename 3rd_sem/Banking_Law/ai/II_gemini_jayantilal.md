@@ -22,7 +22,7 @@ The RBI refused, citing exemptions under Section \
 §8(1) of the RTI Act, specifically: \
 §8(1)(a): Disclosure would affect the economic interests of the state. \
 §8(1)(d): Commercial confidence/trade secrets. \
-§8(1)(e): Information held in a "fiduciary capacity." \
+§8(1)(e): Information held in a "fiduciary capacity."
 
 ### The Supreme Court’s Decision
 

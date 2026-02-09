@@ -35,7 +35,7 @@ need of timely protection of crime area
 changes in
 1. victim
 2. criminal (eg. injury during crime healed)
-3. crime scene (eg. natural factors, human intervention, flies, animals, parasites) \
+3. crime scene (eg. natural factors, human intervention, flies, animals, parasites)
 
 chemical, physical and biological causes
 

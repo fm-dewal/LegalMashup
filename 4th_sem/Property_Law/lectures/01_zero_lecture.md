@@ -44,7 +44,7 @@ no right to alienate
 
 **conditional transfer** \
 eg. cannot sell to any one: *generally not possible* \
-eg. cannot sell and has to manage till child is mature or till...: *generally possible* \
+eg. cannot sell and has to manage till child is mature or till...: *generally possible*
 
 generally, **transfer must be absolute**
 

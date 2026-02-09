@@ -14,7 +14,7 @@ Admin Law regulates
 Administrative Law defines the organisation, powers, functions and procedures of administrative authorities. \
 It sets out the legal framework within which these agencies operate, ensuring that they act within their delegated authority and in accordance with the law.
 
-deals with/ regulates administrative authorities \
+deals with/ regulates administrative authorities
 
 provides for
 1. composition
@@ -114,7 +114,7 @@ dignity: subjective, objective, substantive
 2026 regulations **stayed**: held vague
 
 UGC: an administrative body \
-legislation enacted: provides for UCG to make rules for own \
+legislation enacted: provides for UCG to make rules for own
 
 in spotlight: regulations of 2026
 

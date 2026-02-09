@@ -102,7 +102,7 @@ nxt: source, origins and historical background
 
 CO: Course Outcome \
 PO: Programme Outcome \
-PSO: Articulation \
+PSO: Articulation
 
 **Bloom's Taxonomy**
 1. Remember

@@ -1,5 +1,5 @@
 use of various disciplines to establish motivation, cause and happening of a crime \
-differentiate between relevant possibilities \
+differentiate between relevant possibilities
 
 foren: Roman Word \
 Brutus committed murder (1 out of 24 stabs to the heart considered lethal)

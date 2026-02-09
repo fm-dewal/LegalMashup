@@ -1,8 +1,7 @@
 ## Definitions
 
 ### appropriate government
-as per jurisdiction, schedule 7 of CoI (union, center, state lists) \
-
+as per jurisdiction, schedule 7 of CoI (union, center, state lists)
 ```
 by Faras
 for persons under railways industry, power industry and such

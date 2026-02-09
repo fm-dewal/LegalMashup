@@ -43,7 +43,7 @@ src: 'judex tutorials'
 
 #### Holland
 Nature of Constitutional Law: in rest (stable and foundational) \
-Nature of Administrative Law: in motion (experimental and procedural) \
+Nature of Administrative Law: in motion (experimental and procedural)
 
 "The constitutional law describes the various organs of the government at rest, \
 while the administrative law describes them in motion"

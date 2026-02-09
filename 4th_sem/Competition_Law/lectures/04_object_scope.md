@@ -32,7 +32,7 @@ to promote fair competition
 
 2. anti-competitive agreement \
 destroys existing and emerging competition \
-not anti-competitive: US-India trade agreement: help for MSME & agri industries \
+not anti-competitive: US-India trade agreement: help for MSME & agri industries
 
 3. evaluate merger, acquisition, amalgamation \
 merger: participants still on old company profiles \
@@ -90,5 +90,3 @@ CCI performs checks and balance in the market
 5. Prevention of unnecessary government intervention
 - MRTP commission interfered heavily by Government
 - CCI: statutory principles, appellate body: NCLAT - 30 days: SC
-
-

@@ -35,13 +35,13 @@ to C and after his death to the successor of C
 VV Rangraj **v.** VB Gopal Krishnan
 
 ### 2. Family Arrangement \
-**Hindu Law: Succession, Partition** - actual transfer? \
+**Hindu Law: Succession, Partition** - actual transfer?
 
 - Sadhu Madhavdas **v.** Pundit Mukund Ram
 no new title being created, partition not demarcated \
 space to live and enjoy \
 not a partition \
-not a transfer \
+not a transfer
 
 - Narendra Prasad **v.** Ram Ashish Singh \
 Registration not required
@@ -63,7 +63,7 @@ If any person living separately in family arrangement, it is not a transfer.
 
 ### 4. Surrender - is not a transfer
 means merging of small interest with big interest \
-eg. tenant of 50 years moves out \
+eg. tenant of 50 years moves out
 
 - Morati **v.** Krishna \
 surrender by tenant to owner - not a transfer

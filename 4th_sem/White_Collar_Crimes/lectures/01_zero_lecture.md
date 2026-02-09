@@ -32,7 +32,7 @@ crime: objective
 ## Unit 2, 3
 legislative approaches \
 judicial approach \
-administrative approach (admin law) \
+administrative approach (admin law)
 
 impact of wcc on international stage
 
@@ -62,7 +62,7 @@ delegation of power - power of central government
 central vigilance commission
 obudsman
 
-**SFIO**: serious fraud investigation officer - Company Act, 2013 \
+**SFIO**: serious fraud investigation officer - Company Act, 2013
 
 Ombudsman: laws of new zealand, swedish
 

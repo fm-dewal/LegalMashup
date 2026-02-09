@@ -125,7 +125,7 @@ Together, these processes ensure that legal texts are applied in a way that refl
 17. State of Maharashtra v. Marwanjee Desai, (2002) 2 SCC 318
 18. Conclusion
 ### Introduction
-The Golden Rule is a modification of the Literal Rule of statutory interpretation. Literal Rule directs that words must be given their ordinary, natural meaning even if the result is harsh. \
+The Golden Rule is a modification of the Literal Rule of statutory interpretation. Literal Rule directs that words must be given their ordinary, natural meaning even if the result is harsh.
 
 Literal Rule is the strict construction of Litra Logic.
 

@@ -99,7 +99,7 @@ Constitution is the **primary** source of Administrative Law
 1. EPA \
 there has to be a Central Pollution Control Board \
 State Pollution Control Board established \
-administrative agencies created by legislature \
+administrative agencies created by legislature
 
 2. RTI Act \
 central information authority
@@ -115,3 +115,56 @@ RTO: provides licenses
 3. L Chandra
 
 4. Bridge **v.** Baldwin
+
+### Gemini
+#### Maneka Gandhi v. UoI, 1978
+"in the interest of the general public"
+
+Golden Triangle: 14, 19 & 21: not in isolation; law must pass test of all three
+
+Substantive Due Process: procedure established by law must be \
+just, fair and reasonable, not arbitrary
+
+
+Audi Alteram Partum: principles of Natural Justice implied in every administrative action
+
+#### AK Kraipak v. UoI, 1969
+administrative and quasi-judicial functions
+
+Naquishbund: panelist and candidate: Indian Forest Service Recruitment \
+did not choose himself - accused to have influenced panelists
+
+Court: reasonable apprehension of bias
+
+Admin v/s Quasi-Judicial: purely administrative actions must be performed justly and fairly
+
+Fair Play: focused on "requirement of velocity" in administration \
+power must be exercised without personal interest
+
+#### L Chandra Kumar v. UoI, 1997
+boundaries between judicial oversights and administrative tribunals defined
+
+Constitutional Amendment: @323A, @323B \
+tribunals to handle matters like tax and public service \
+excluding the jurisdiction of High Courts
+
+Relation to Administrative Law
+1. Judicial Review: @226, @32 is Basic Structure of the Constitution
+
+2. Tribunal Oversight: perform supplementary role, cannot replace higher judiciary \
+decisions of tribunal always subject to scrutiny by a **Division Bench** of the **High Court**
+
+#### Ridge v. Baldwin, 1964
+cornerstone for Administration Law in CommonWealth
+
+Charles Ridge: Chief Constable \
+dismissed by Watch Committee after acquittal of conspiracy charges \
+without notification or hearing
+
+Revival of Natural Justice \
+prior thought: natural justice applied only when "duty to act judicially"
+
+Universal Fairness: House of Lords \
+duty to act fairly of every decision-making body \
+if affecting rights, property or legitimate expectations \
+judicial or administrative

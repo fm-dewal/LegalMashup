@@ -45,7 +45,7 @@ Therefore, it is necessary for Courts to act as vigilant overseers in order to s
 
 Malbury **v.** Madison [1803], USA Supreme Court \
 held, that the red light theory exemplifies the judiciary's role in checking other branches of government. \
-This landmark case established the principle of judicial review empowering Courts to strike down laws and executive actions that violate the Constitutions \
+This landmark case established the principle of judicial review empowering Courts to strike down laws and executive actions that violate the Constitutions
 
 A earlier case from England stated similarly, however the above case is cited as foundational for @13
 

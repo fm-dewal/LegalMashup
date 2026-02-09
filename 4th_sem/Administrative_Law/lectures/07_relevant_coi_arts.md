@@ -1,7 +1,7 @@
 Constitution of India - few relevant articles
 ### @12: definition of State
 GoI, Parliament, GoStates, Legislature, local or other authority \
-municipal committee, district board, body of port commissioners \
+municipal committee, district board, body of port commissioners
 
 6 factor test: share-capital; financial assistance; monopoly; state control;
 functions; transferred \
