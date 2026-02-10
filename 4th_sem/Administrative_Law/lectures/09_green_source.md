@@ -125,7 +125,6 @@ Golden Triangle: 14, 19 & 21: not in isolation; law must pass test of all three
 Substantive Due Process: procedure established by law must be \
 just, fair and reasonable, not arbitrary
 
-
 Audi Alteram Partum: principles of Natural Justice implied in every administrative action
 
 #### AK Kraipak v. UoI, 1969
