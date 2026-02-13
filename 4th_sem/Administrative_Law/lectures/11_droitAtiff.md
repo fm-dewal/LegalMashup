@@ -1,3 +1,16 @@
+## Droit Administratif
+** war concept
+
+French concept
+
+Av Dicey: Equality before Law  - later considered a negative concept \
+observed dual court system in France \
+1. Administrative Court: judge is a State authority
+2. France perceived that administrative judges have the required expertise and are unbiased
+3. AV Dicey rejected the French system
+- administration is self-preferring
+- generally citizens are denied relief
+
 **Droit Administratif** \
 (Administrative Law) is the body of public law in France that \
 governs the organization, duties, and powers of the public administration and \
@@ -10,7 +23,6 @@ administration is subject to a separate set of rules and a separate court system
 
 Here is the summary of its evolution, key cases, and features.
 
----
 
 ### Evolution of Droit Administratif
 
@@ -19,6 +31,23 @@ separate the executive branch from the judicial branch, \
 preventing ordinary judges from interfering in government policy.
 
 #### 1. Conseil du Roi (King's Council)
+King and his counsellors/ advisers \
+wide powers vested, took over functions of Ordinary Courts \
+ordinary courts becoming obsolete \
+counsellors' suo moto privilege used to take over sub-judice matters \
+counsellors' responsible for dispute resolution between nobles and elites
+
+caused centralization of power - absolute power leading to arbitrariness
+
+##### 1789 French Revolution
+envisioned to abolish the Conseil du Roi due to
+1. no separation of powers
+2. inconsistency of justice and principles
+
+Napoleon Bonaparte, first counsellor post revolution abolished Conseil du Roi \
+Passed two ordinances
+1. Ordinary Courts and Administrative Courts (separate jurisdictions)
+2. Conseil de Etat (1799)
 
 * **The Origins:** \
 Before the French Revolution, \
@@ -33,6 +62,12 @@ handling complaints against royal officials.
 * **Transition:** It was the precursor to the modern Conseil d'État.
 
 #### 2. Conseil d'État (Council of State)
+- minister authority to receive and forward complaints
+- no direct communication between citizens and Administrative Courts
+
+not approved by Dicey
+1. complaint mechanism through government official
+2. not yet approving of Administrative Courts
 
 * **Establishment (1799):** Established by **Napoleon Bonaparte**, \
 this body was created to advise the government and draft laws.
@@ -49,6 +84,10 @@ transforming it into a true court and \
 the supreme authority on administrative law.
 
 #### 3. Arrêt Blanco Case (1873)
+Agnes Blanco, young girl \
+workers loading a truck, truck fell on girl \
+father filed case on owner of truck, owner was State \
+question: administrative or ordinary Court? Tribunal des conflits
 
 This is the most famous and foundational case in Droit Administratif.
 
@@ -72,6 +111,19 @@ balance the needs of the public service with the rights of private individuals. 
 This cemented the autonomy of Administrative Law.
 
 #### 4. Tribunal des Conflits (Tribunal of Conflicts)
+** From Arret Blanco case \
+- issue? which jurisdiction to apply to case?
+- objective of Tribunal des Conflits: same as the issue
+
+presided by Minister of Justice \
+equal portion of judges from Administrative and Ordinary Courts
+
+Arret Blanco case sent to Administrative Court \
+based on nature of parties, not nature of offence \
+Administrative Court: held the State vicariously liable
+
+Hence, citizen now available to Tribunal des Conflits and \
+not limited to Minister for deciding jurisdiction and grievance redressal
 
 * **Role:** Because France has two distinct court systems \
 (Ordinary Courts for private citizens and Administrative Courts for the state), \
