@@ -5,8 +5,10 @@ Dharm: Rajdharm (duty of King)
 Vedic Era: Sabha and Samiti, tribal assemblies \
 early forms of administrative accountability
 
+
 ### Mauryan Era, 322-185 BC
 first organized bureaucracy
+
 
 #### Kautilya's Arthshastra
 1. Saptanga Theory (Seven Limbs of the State) \
@@ -23,6 +25,7 @@ reduced discretion of officers
 - spy system, gudhapurush: monitored officials for corruption \
 internal vigilance mechanism
 
+
 ### Gupta Era, 320-550 AD
 a decentralized system (Mauryan is centralized system)
 
@@ -36,12 +39,14 @@ professional guilds - own administrative laws and Courts \
 recognized by State \
 early form of Delegated Legislation
 
+
 ### Delhi Sultanate, 1206 - 1526 AD
 King is supreme but does not interfere in Qazi's inference of religious texts \
 
 - diwan-i-wizarat: finance and general administration
 - diwan-i-arz: military administration
 - diwan-i-risalat: religious affairs and appeals
+
 
 ### Mughal Administration, 1526 - 1707 AD
 1. Mansabdari System
