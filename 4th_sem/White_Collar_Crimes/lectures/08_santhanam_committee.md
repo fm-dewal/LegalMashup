@@ -8,7 +8,8 @@ leads to revolt \
 noted that legal technicalities and long procedures  \
 made impossible to punish wrongdoers
 
-According to Santhanam Committee, causes & types of White Collar Crimes contains \
+## According to Santhanam Committee,
+causes & types of White Collar Crimes contains \
 following norms or characteristics.
 
 It also contains the categories & classification of crimes.
