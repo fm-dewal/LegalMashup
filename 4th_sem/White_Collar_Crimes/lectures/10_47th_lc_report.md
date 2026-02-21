@@ -52,4 +52,126 @@ Would you like me to dive deeper into the specific categories of "Social-Economi
 ### Lecture
 report: recommendations to tackle White Collar Crimes
 
-Ch 1.6 definition of white collar crimes
+Ch 1.6 definition, types of white collar crimes
+
+Background: 42nd report of the Law Commission of India \
+recommended need to new chapters and provision under IPC
+
+also relevant: \
+- Santhanam Committee Report, 1964 \
+setup under PM Lal Bahadur Shastri ji \
+finest report on corruption
+
+- Vohra Committee Report,
+
+- Scam of Dalmier Group and Jain Group \
+merger in 1930, scam revealed in 1948 \
+group splits \
+inquiry header in 1963 by Justice Vivian Bose \
+charges framed on Dalmier and Jain group: black marketing, tax evasions
+
+- Pratap Singh Kairon: CM of Punjab \
+extremely high corruption \
+inquiry commission setup did not frame charges \
+"family doing wrong by misusing his name, person himself not wrong" \
+even though frequent flaunting of money
+
+### 47th Law Commission Report
+around 19 chapters and 3 appendices
+
+#### Overview
+main concern
+- corporations and their crimes
+1. tax evasion
+2. laundering
+3. organisation
+- how to impose liability
+
+recommendation on how to penalize a company \
+by damaging reputation of the company
+
+In this report law commission states that corporation does'nt have a physical body, no pain can be inflicted upon them as a punishment.
+
+A corporation does'nt have a mind that can be accused of guilty intent and therefore new penalties should be imposed upon them to punish them for their illegal and wrongful acts. \
+eg. Excise Act, FERA, FEMA
+
+The commission observed that the real penalty for the corporation would be to experience a curtailment in their reputation. That is a disgrace for the corporation.
+
+The commission also stated that not only the directors or managers should be punished but the corporation as well. The people should be able to link the offence with the name of the corporation as well.
+
+The commission also recommended the inclusion of the following provisions in IPC1860 \
+3 recommendation given with respect to IPC
+
+1. in these kind of offences punishment must include imprisonment and fine. Courts have powers to impose only fines as well
+
+2. in everyone of those cases where the offender is the corporation and the punishment or his offences can be either imprisonment or fine, Court will have powers to impose both as well.
+
+3. Corporation should mean an incorporated company or other body corporate - it would also includes firms and other association of individuals, even religious in nature
+
+#### Indexing
+This report contains 19 chapters and 3 appendices \
+CH I, II: introduction and scope of inquiry \
+CH III: approach \
+CH IV, V: measures and causes
+
+CH VIII: corporation and their offences
+
+CH XI: sanction and complain \
+CH XII: evidentiary procedure and assumptions \
+CH XIII: tender of pardon \
+CH XIV : provides administrative rules and adjudications \
+CH XV  : individual's act recommendations \
+CH XVI : preventive detention \
+CH XVII: investigation \
+CH XVIII: miscellaneous work \
+CH XIX : summary of recommendation by the commission
+
+#### CH I: Introduction \
+points 1, 2 \
+discuss base of this report, includes amendments to
+1. essential commodities Act (prevent hoarding)
+2. food adulteration Act
+3. Drugs (Control) Act
+4. Import and Export Act
+
+#### §1.4 defined socio-economic offences
+in briefly summarizing this commission's revision the are the characteristics of White Collar Crimes
+1. motive of criminal is avarice (greed), not lust of hate
+
+2. background of these crimes is non-emotional unlike murder, rape, defamation, etc
+
+3. there is no emotional reaction as between the victim and the offender
+
+4. the victim is usually the State or a section of the public
+
+5. the modus operandi of the offender is fraud, not force
+
+6. usually the act is wilful and deliberate
+
+7. interest protected is two fold \
+(a) public interest in the preservation of \
+  (i) the property, wealth and health of it's individual/ public
+  (ii) protection of economic system as a whole from exploitation and waste, by individual/ group
+(b) social interest should be protected for the welfare of the company especially related to taxes and duties, foreign exchange, foreign commerce, industries and others
+
+#### §1.6. white collar crimes
+In Ch 1.6, this report deals with categories of social economic offences
+
+according to this report there are 8 types of SEO in India
+
+1. damage to economic development of the nation \
+    prevented, obstructive or calculated
+2. tax evasion
+3. by public servant
+4. breaches of contract
+5. black marketing or hoarding
+6. adulteration of food and drugs
+7. theft and misappropriation of public property and funds
+8. trafficking in licensing and permits
+
+#### §1.8. deals with Indian perspective of White Collar Crims
+for the present report, white collar crime is committed in the course of one's occupation by a member of upper class of the society \
+that means Edwin Sutherland's definition of White Collar Crime
+
+eg. manufacturer knowingly produces spurious drugs \
+bribery received by any public official
