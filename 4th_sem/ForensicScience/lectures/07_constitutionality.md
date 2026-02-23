@@ -62,7 +62,7 @@ compulsory and mandatory for offences with 7+ years
 wife shot dead by husband and burned in a tandoor (open clay oven) \
 husband denied corpse to be of wife \
 DNA matching of corpse with that of her mother and father used to establish identity \
-further, bullet with husband's fingerprint found in body
+further, gun used to fire bullet in the body found with husband's fingerprint
 
 
 2. Nithari case
