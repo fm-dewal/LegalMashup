@@ -26,3 +26,8 @@ Natural Justice: (move from ici)
 Title of the play:Practice Season 8: https://www.youtube.com/shorts/49eDlOmoMxI
 petition for political asylum - Res Ipsa Doozy
 Gemini: The phrase "res ipsa doozy" in a YouTube Short is a humorous variation of the Latin legal term "res ipsa loquitur," which translates to "the thing speaks for itself". The term likely implies that a situation is so obviously a significant problem ("a doozy") that it requires no explanation. Read more about the legal term at youtube.com.
+
+
+1. to be too good is very expensive for the self
+2. aapko ache hone ki keemat to chukani padegi
+3. being is a habit
