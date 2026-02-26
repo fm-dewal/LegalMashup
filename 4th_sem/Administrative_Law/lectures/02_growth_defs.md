@@ -78,7 +78,7 @@ Sir Ivor Jennings's formulation also leaves many aspects of administrative law u
 ### Dicey - Rule of Law
 influenced by Droit Administratiff
 
-Administrative Law as denoting that portion o a nation's legal system which determines:
+Administrative Law as denoting that portion of a nation's legal system which determines:
 1. the legal status and liabilities of all State officials
 2. the civil rights and liabilities of private individuals in their dealings with officials as representatives of the State
 3. the procedure by which those rights and liabilities are enforced
