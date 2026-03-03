@@ -110,3 +110,5 @@ protected/ unprotected
 The two finger test was long banned for testing vaginal elasticity and determination of possibility of abuse \
 similarly, hymen check and prone to breaking of hymen during exam is unlawful \
 prohibited by MCI with serious consequences upon violation of rules and regulations
+
+~ Homework: recent case where the Courts stressed on the 2-fingers test

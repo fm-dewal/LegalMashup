@@ -38,7 +38,18 @@ To understand the evolution of white-collar crime (WCC) in India, one must trace
 
 ---
 
-### A. The Era of Physical Scarcity: The Essential Commodities Act (ECA), 1955
+### A. Historical Context: From Vedic to Modern Eras
+
+* **Vedic & Ancient Era:** Kautilya’s *Arthashastra* is perhaps the earliest treatise acknowledging corruption. He famously noted that just as it is impossible not to taste honey placed on the tongue, it is impossible for a government servant not to take at least a bit of the King’s revenue. He identified 40 types of embezzlement.
+* **Medieval Era:** During the Mughal period, the *Kotwal* system dealt with market frauds and weights/measures violations.
+* **Industrial/British Era:** The rapid growth of corporations led to the first major financial frauds, necessitating the Indian Penal Code (1860).
+* **Modern Era:** Post-liberalization (1991), the complexity of crimes shifted to cyber-frauds, money laundering, and complex securities scams.
+
+### B. The Sutherland Paradigm
+
+The term was coined by **Edwin Sutherland** in 1939, defining it as *"a crime committed by a person of respectability and high social status in the course of his occupation."*
+
+### C. The Era of Physical Scarcity: The Essential Commodities Act (ECA), 1955
 
 In the decades following Independence, India grappled with severe shortages of food, fuel, and medicine. The WCC of this era was grounded in the physical world.
 
@@ -57,9 +68,7 @@ The **ECA, 1955** granted the government sweeping powers to regulate prices and 
 * **Criminalization:** Unlike modern corporate fraud, these were often "street-level" white-collar crimes committed by traders and wholesalers.
 * **The CVC Connection:** The CVC’s role here was to ensure that the inspectors and officers of the Food and Civil Supplies departments weren't taking "speed money" to look the other way while silos were being illegally emptied.
 
----
-
-### B. The Era of Capital Control: The Rise and Fall of FERA (1973)
+### D. The Era of Capital Control: The Rise and Fall of FERA (1973)
 
 As the economy grew, the focus shifted from grain to **Foreign Exchange (Forex)**. India was "forex-starved," leading to the draconian **Foreign Exchange Regulation Act (FERA), 1973**.
 
@@ -74,9 +83,7 @@ WCC evolved into the illegal movement of money across borders. FERA treated ever
 
 Post-1991 liberalization, FERA became an obstacle to global trade. It was replaced by the **Foreign Exchange Management Act (FEMA)**, which turned forex violations into **civil offenses**. However, this left a vacuum: how to handle the *criminal* use of money?
 
----
-
-### C. The Modern Era: PMLA and Global Money Laundering
+### E. The Modern Era: PMLA and Global Money Laundering
 
 By the late 90s, the "Suite Crimes" had moved into the digital realm. It wasn't just about moving money anymore; it was about **"cleaning"** it.
 
@@ -92,37 +99,12 @@ White-collar criminals moved from "stashing cash in walls" to sophisticated fina
 2. **Layering:** Moving money through a complex web of international bank accounts to make the original source untraceable.
 3. **Integration:** Bringing the "clean" money back into the legitimate economy through real estate or stock market investments (the "Round-Tripping" method).
 
----
-
-### D. Comparing the Eras of White-Collar Crime
-
-| Feature | The ECA Era (1955–1970s) | The FERA/PMLA Era (1990s–Present) |
-| --- | --- | --- |
-| **Asset Type** | Physical (Rice, Wheat, Kerosene) | Intangible (Digital Currency, Stocks) |
-| **Crime Nature** | Hoarding and Black Marketing | Laundering and Financial Engineering |
-| **Complexity** | Localized/Regional | Global/Cross-border |
-| **Detection** | Physical Raids and Inspections | Data Mining and Forensic Audit |
-| **Key Agency** | State Civil Supplies / Police | ED / SFIO / CVC |
-
----
-
-### E. The CVC’s Modern Mandate
+### F. The CVC’s Modern Mandate
 
 In this evolution, the CVC’s administrative role has transformed from a "policeman of petty bribery" to a **supervisory strategist**.
 
 * **Preventive Vigilance:** The CVC now pushes for "e-tendering" and digital footprints to prevent the very shell company scams that the PMLA investigates.
 * **Integrity Pacts:** By making corporations sign "Integrity Pacts" during large government tenders, the CVC tries to kill the "proceeds of crime" before they are even generated.
-
-### F. The Sutherland Paradigm
-
-The term was coined by **Edwin Sutherland** in 1939, defining it as *"a crime committed by a person of respectability and high social status in the course of his occupation."*
-
-### G. Historical Context: From Vedic to Modern Eras
-
-* **Vedic & Ancient Era:** Kautilya’s *Arthashastra* is perhaps the earliest treatise acknowledging corruption. He famously noted that just as it is impossible not to taste honey placed on the tongue, it is impossible for a government servant not to take at least a bit of the King’s revenue. He identified 40 types of embezzlement.
-* **Medieval Era:** During the Mughal period, the *Kotwal* system dealt with market frauds and weights/measures violations.
-* **Industrial/British Era:** The rapid growth of corporations led to the first major financial frauds, necessitating the Indian Penal Code (1860).
-* **Modern Era:** Post-liberalization (1991), the complexity of crimes shifted to cyber-frauds, money laundering, and complex securities scams.
 
 ---
 
