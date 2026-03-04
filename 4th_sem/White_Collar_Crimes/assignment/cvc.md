@@ -148,69 +148,16 @@ Under **Section 211 of the Companies Act, 2013**, the SFIO is a statutory body. 
 
 ## 5. Legislative Weapons against White-Collar Crime
 
-To understand the evolution of white-collar crime (WCC) in India, one must trace the shift from the **crimes of scarcity** (physical goods) to the **crimes of abundance** (digital capital). This transition mirrors India’s journey from a closed, socialist-leaning economy to a globalized financial powerhouse.
+The Essential Commodities Act (ECA), 1955 targets WCC in the form of hoarding, black marketing, and adulteration—crimes that affect the common man's survival.
 
----
+As the economy grew in a "forex-starved" India WCC evolved into the illegal movement of money across borders.
 
-### A. The Era of Physical Scarcity: The Essential Commodities Act (ECA), 1955
+The **Foreign Exchange Regulation Act (FERA), 1973** treated every violation of foreign exchange as a **criminal offense**. Under FERA, the burden of proof was on the accused
 
-In the decades following Independence, India grappled with severe shortages of food, fuel, and medicine. The WCC of this era was grounded in the physical world. This Act targets WCC in the form of hoarding, black marketing, and adulteration—crimes that affect the common man's survival.
+Post-1991 liberalization, FERA was replaced by the **Foreign Exchange Management Act (FEMA)**, which turned forex violations into **civil offenses**.Criminalities in foreign exchange are now strictly handled under PMLA.
 
+By the late 90s, the "Suite Crimes" had moved into the digital realm. It wasn't just about moving money anymore; it was about **"cleaning"** it. The **Prevention of Money Laundering Act (PMLA)** was enacted to focus on the **"Proceeds of Crime."**
 
-#### (i) The "License-Quota-Permit" Raj
-
-During this period, the state controlled the production and distribution of "essential" goods. This created a fertile ground for:
-
-* **Hoarding:** Creating artificial scarcity to drive up prices.
-* **Black Marketing:** Selling controlled goods outside the official rationing system.
-* **Profiteering:** Charging exorbitant prices during emergencies.
-
-#### (ii) Administrative Mechanism
-
-The **ECA, 1955** granted the government sweeping powers to regulate prices and prohibit withholding of stocks.
-
-* **Criminalization:** Unlike modern corporate fraud, these were often "street-level" white-collar crimes committed by traders and wholesalers.
-* **The CVC Connection:** The CVC’s role here was to ensure that the inspectors and officers of the Food and Civil Supplies departments weren't taking "speed money" to look the other way while silos were being illegally emptied.
-
----
-
-### B. The Era of Capital Control: The Rise and Fall of FERA (1973)
-
-As the economy grew, the focus shifted from grain to **Foreign Exchange (Forex)**. India was "forex-starved," leading to the draconian **Foreign Exchange Regulation Act (FERA), 1973**.
-The transition from the draconian **Foreign Exchange Regulation Act (FERA)** to the more liberal **Foreign Exchange Management Act (FEMA)** reflected India’s economic maturity. However, criminalities in foreign exchange are now strictly handled under PMLA.
-
-#### (i) The "Hawala" Phenomenon
-
-WCC evolved into the illegal movement of money across borders. FERA treated every violation of foreign exchange as a **criminal offense**.
-
-* **Presumption of Guilt:** Under FERA, the burden of proof was on the accused (a rarity in criminal law).
-* **The "Jain Hawala" Case:** This landmark case exposed how political executives used illegal forex channels, directly leading to the Supreme Court’s intervention to make the CVC an independent statutory body.
-
-#### (ii) The Transition to FEMA (1999)
-
-Post-1991 liberalization, FERA became an obstacle to global trade. It was replaced by the **Foreign Exchange Management Act (FEMA)**, which turned forex violations into **civil offenses**. However, this left a vacuum: how to handle the *criminal* use of money?
-
----
-
-### C. The Modern Era: PMLA and Global Money Laundering
-
-By the late 90s, the "Suite Crimes" had moved into the digital realm. It wasn't just about moving money anymore; it was about **"cleaning"** it.
-
-#### (i) The PMLA Framework (2002)
-
-The **Prevention of Money Laundering Act (PMLA)** was enacted to fulfill India’s international obligations (FATF). It shifted the focus from the *transaction* to the **"Proceeds of Crime."**
-
-#### (ii) The Evolution of Technique
-
-White-collar criminals moved from "stashing cash in walls" to sophisticated financial engineering:
-
-1. **Shell Companies:** Creating "paper-only" entities to obscure the trail of funds (seen in the *2G Spectrum* and *Coal Block* scams).
-2. **Layering:** Moving money through a complex web of international bank accounts to make the original source untraceable.
-3. **Integration:** Bringing the "clean" money back into the legitimate economy through real estate or stock market investments (the "Round-Tripping" method).
-
----
-
-### D. Comparing the Eras of White-Collar Crime
 
 | Feature | The ECA Era (1955–1970s) | The FERA/PMLA Era (1990s–Present) |
 | --- | --- | --- |
@@ -220,25 +167,10 @@ White-collar criminals moved from "stashing cash in walls" to sophisticated fina
 | **Detection** | Physical Raids and Inspections | Data Mining and Forensic Audit |
 | **Key Agency** | State Civil Supplies / Police | ED / SFIO / CVC |
 
----
-
-### E. The CVC’s Modern Mandate
-
-In this evolution, the CVC’s administrative role has transformed from a "policeman of petty bribery" to a **supervisory strategist**.
-
-* **Preventive Vigilance:** The CVC now pushes for "e-tendering" and digital footprints to prevent the very shell company scams that the PMLA investigates.
-* **Integrity Pacts:** By making corporations sign "Integrity Pacts" during large government tenders, the CVC tries to kill the "proceeds of crime" before they are even generated.
 
 
-### F. PMLA (Prevention of Money Laundering Act, 2002)
+The Commission of Enquiry Act, 1952, often used in massive scams (like the Mundhra Scandal), allows the government to appoint a Commission to investigate matters of public importance, providing the foundational facts for later CVC or CBI action.
 
-This is the "heavy artillery." It focuses on the **proCEEDS OF CRIME**. It shifted the burden of proof in certain cases to the accused, making it a dreaded tool against financial fugitives.
-
-### G. Commission of Enquiry Act, 1952
-
-Often used in massive scams (like the Mundhra Scandal), this allows the government to appoint a Commission to investigate matters of public importance, providing the foundational facts for later CVC or CBI action.
-
----
 
 ## 6. The Ombudsman and Accountability
 
@@ -321,8 +253,6 @@ Despite the statutory integration, several hurdles remain:
 
 ## 7. Landmark Case Laws in India
 
-1. **Vineet Narain v. Union of India (1998):** This is the "Magna Carta" for the CVC. The Supreme Court directed that the CVC be given statutory status and that the CBI should be free from executive control.
-2. **Satyam Computers Scam (2009):** The "Enron of India." It highlighted the failure of auditors and the necessity of the SFIO.
 3. **Harshad Mehta Scam (1992):** Exposed the loopholes in the banking system and led to the creation of SEBI’s modern regulatory framework.
 4. **Vijay Mallya/Nirav Modi Cases:** These brought the **Fugitive Economic Offenders Act, 2018** into the limelight, augmenting the CVC’s oversight on bank frauds.
 
@@ -333,6 +263,8 @@ This "deep dive" analyzes the landmark judicial pronouncements that have shaped 
 ### A. The Genesis: Vineet Narain v. Union of India (1998)
 
 Often called the **"Jain Hawala Case,"** this is the single most important judgment for the CVC.
+
+This is the "Magna Carta" for the CVC. The Supreme Court directed that the CVC be given statutory status and that the CBI should be free from executive control.
 
 * **The Conflict:** High-ranking politicians and bureaucrats were implicated in a hawala (illegal money transfer) racket, but the CBI was hesitant to investigate its "administrative masters."
 * **Legal Breakthrough:** The Supreme Court (SC) introduced the concept of **"Continuing Mandamus"**—monitoring the investigation until its completion to ensure no political interference.
@@ -359,6 +291,7 @@ This was India's first major WCC involving the **Life Insurance Corporation (LIC
 ### D. Corporate Fraud & The SFIO: The Satyam Scam (2009)
 
 Ramalinga Raju’s confession to inflating accounts by **₹7,000 crore** changed Indian corporate law forever.
+The "Enron of India." It highlighted the failure of auditors and the necessity of the SFIO.
 
 * **Administrative Impact:** This led to the empowerment of the **Serious Fraud Investigation Office (SFIO)** under the *Companies Act*.
 * **CVC’s Role:** The CVC collaborated with the SFIO and CBI to track the "audit failure." This case was the catalyst for the **Companies Act, 2013**, which introduced stringent provisions for "Fraud" (Section 447) and mandatory reporting by auditors to the Central Government.
