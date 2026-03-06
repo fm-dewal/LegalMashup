@@ -9,41 +9,33 @@
 ## Introduction
 This document contains an official order from the Securities and Exchange Board of India (SEBI) regarding a massive corporate fraud at Satyam Computer Services Ltd. The investigation was triggered by a 2009 confession from Chairman B. Ramalinga Raju, who admitted to falsifying financial statements and inflating cash balances by over 50 billion rupees. SEBI's findings reveal that several promoters and family members engaged in insider trading by selling or pledging shares while possessing non-public information about the company’s actual financial distress. The text details the specific entities involved, the magnitude of their unlawful gains, and the legal violations cited under the SEBI Act. It also records the various defences presented by the accused, who largely denied having direct knowledge of the manipulation. Ultimately, the sources outline the regulatory proceedings intended to hold these individuals accountable through disgorgement of profits.
 
-1. How did B. Ramalinga Raju manipulate Satyam's financial statements over several years?
-2. What were the legal consequences for the insiders involved in this fraud?
-3. How did the pledging of shares benefit the promoter group during the crisis?
-Thursday, 5 March
-
-In legal contexts from the sources herein
-1. What has been said bout forensic science?
-2. What are the forensic evidences provided?
-3. Testimonies that corroborated the forensic evidences
-4. Criticism of forensic science if any?
-
-The provided sources do not explicitly use the term "forensic science" or define it. Instead, they describe a massive financial investigation and accounting analysis conducted to uncover the manipulation of financial statements at Satyam Computer Services Ltd. *[Source 1, para 2]*.
+## Forensic Science
+The provided sources do not explicitly use the term "forensic science" or define it. Instead, they describe a massive financial investigation and accounting analysis conducted to uncover the manipulation of financial statements at Satyam Computer Services Ltd. *[2014judgement:para2]*.
 
 The following details regarding forensic-style evidence, corroborating testimonies, and related legal critiques are drawn from the sources:
 
-## forensic science
-While the specific phrase is absent, the sources describe the investigative process as an inspection and investigation of books of account, financial statements, and auditing documents to identify "fudged financial numbers" *[Source 4, para 119]*. The investigation was "sophisticated" and uncovered a "pre-meditated and well thought of plan" involving white-collar financial fraud
-. The sources also highlight the failure of internal audit to maintain "professional scepticism" regarding potential material misstatements due to fraud *[Source 6, para 115]*
-.
+1. While the specific phrase is absent, the sources describe the investigative process as an inspection and investigation of books of account, financial statements, and auditing documents to identify "fudged financial numbers" *[2014judgement:para119]*.
 
-2. Forensic Evidence Provided
+2. The investigation was "sophisticated" and uncovered a "pre-meditated and well thought of plan" involving white-collar financial fraud *[2014judgement:para143]**.
+
+3. The sources also highlight the failure of internal audit to maintain "professional scepticism" regarding potential material misstatements due to fraud *[2014judgement:para115]*.
+
+## Forensic Evidences
 The investigation produced extensive evidence of financial manipulation:
-Fake Bank Statements: Investigators identified two sets of bank statements for the Bank of Baroda, New York account. "Daily Bank Statements" were accurate, while "Monthly Bank Statements" were faked to show an inflated balance of over ₹1,700 crore
-.
-7,561 Fictitious Invoices: Evidence was presented of an "S" series of invoices created via "excel porting" to manually insert fake revenues into the Invoicing Management System (IMS), overstating revenues by ₹4,782.75 crore over several years
-.
-Forged Fixed Deposit Receipts (FDRs): The investigation found that approximately ₹3,308 crore in fixed deposits were non-existent. This was proved by comparing forged bank confirmation letters against actual records from banks like HSBC, HDFC, and ICICI
-.
-Fictitious Customers: A search for "Cellnet Inc," a purported customer, revealed its London address and website were fake, and the software product allegedly developed for them was never delivered
-.
-Unrecorded Funds: Evidence showed that ₹1,425 crore was received by Satyam via cheques from 37 entities but deliberately omitted from the official "Oracle Financials" accounting system
-.
-TDS Discrepancies: Glaring mismatches were found between the Tax Deducted at Source (TDS) figures in the company's books and the actual amounts claimed in income tax returns
-.
-3. Testimonies that Corroborated Forensic Evidence
+
+1. **Fake Bank Statements**: Investigators identified two sets of bank statements for the Bank of Baroda, New York account. "Daily Bank Statements" were accurate, while "Monthly Bank Statements" were faked to show an inflated balance of over ₹1,700 crore *[2014judgement:para24]*.
+
+2. **7,561 Fictitious Invoices**: Evidence was presented of an "S" series of invoices created via "excel porting" to manually insert fake revenues into the Invoicing Management System (IMS), overstating revenues by ₹4,782.75 crore over several years *[2014judgement:para41]* *[2014judgement:para53]*.
+
+3. **Forged Fixed Deposit Receipts (FDRs)**: The investigation found that approximately ₹3,308 crore in fixed deposits were non-existent. This was proved by comparing forged bank confirmation letters against actual records from banks like HSBC, HDFC, and ICICI *[2014judgement:para62]*.
+
+4. **Fictitious Customers**: A search for "Cellnet Inc," a purported customer, revealed its London address and website were fake, and the software product allegedly developed for them was never delivered *[2014judgement:para48]*.
+
+5. **Unrecorded Funds**: Evidence showed that ₹1,425 crore was received by Satyam via cheques from 37 entities but deliberately omitted from the official "Oracle Financials" accounting system *[2014judgement:para63]*.
+
+4. **TDS Discrepancies**: Glaring mismatches were found between the Tax Deducted at Source (TDS) figures in the company's books and the actual amounts claimed in income tax returns *[2014judgement:para64]*.
+
+## Testimonies that Corroborated Forensic Evidence
 Finance Executives (Malla Reddy and Suresh Kumar): They testified that they manually imported fake data from Excel files into the IMS and were instructed to "hide" these invoices while updating collections
 .
 Senior V.P., Finance (V.V.K. Raju): He furnished the specific details of the 7,561 fake invoices and confirmed they lacked linkage to actual project IDs
