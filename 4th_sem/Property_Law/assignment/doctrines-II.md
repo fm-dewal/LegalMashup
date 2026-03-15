@@ -80,6 +80,59 @@ Section 15 provides a "severability principle" for transfers made to a class of 
 
 ---
 
+### **1. Jumma Masjid, Mercara v. Kodimaniandra Deviah (1962)**
+
+**Core Doctrine:** *Section 43 – Feeding the Grant by Estoppel*
+The Supreme Court resolved the apparent conflict between **Section 6(a)** (transfer of *spes successionis* is void) and **Section 43** (estoppel). The Court held that while a person cannot technically transfer a mere chance of succession, if they represent themselves as having a present interest and transfer property for consideration, any title they subsequently acquire "feeds the grant." Essentially, if you pretend to own it and then actually inherit it, the law won't let you hide behind the "void transfer" rule to cheat the buyer; the interest automatically passes to the transferee at their option.
+
+---
+
+### **2. Suraj Lamp & Industries (P) Ltd. v. State of Haryana (2012)**
+
+**Core Doctrine:** *Section 54 – Definition of Sale and Mode of Transfer*
+In this landmark ruling, the Court struck a blow against the pervasive practice of transferring "title" via General Power of Attorney (GPA), Sale Agreements, and Wills (SA/GPA/Will transactions). The Bench clarified that immovable property can only be legally transferred through a **registered deed of conveyance**. It held that SA/GPA/Will transactions do not confer title nor do they constitute "transfer" or "sales" under the TPA, though they may be used to seek specific performance or protect possession under **Section 53A**.
+
+---
+
+## Landmark Case Laws: Indian Property Transfer Law
+
+### **1. Jumma Masjid, Mercara v. Kodimaniandra Deviah (1962)**
+
+**Core Doctrine:** *Section 43 – Feeding the Grant by Estoppel*
+The Supreme Court resolved the apparent conflict between **Section 6(a)** (transfer of *spes successionis* is void) and **Section 43** (estoppel). The Court held that while a person cannot technically transfer a mere chance of succession, if they represent themselves as having a present interest and transfer property for consideration, any title they subsequently acquire "feeds the grant." Essentially, if you pretend to own it and then actually inherit it, the law won't let you hide behind the "void transfer" rule to cheat the buyer; the interest automatically passes to the transferee at their option.
+
+---
+
+### **2. Suraj Lamp & Industries (P) Ltd. v. State of Haryana (2012)**
+
+**Core Doctrine:** *Section 54 – Definition of Sale and Mode of Transfer*
+In this landmark ruling, the Court struck a blow against the pervasive practice of transferring "title" via General Power of Attorney (GPA), Sale Agreements, and Wills (SA/GPA/Will transactions). The Bench clarified that immovable property can only be legally transferred through a **registered deed of conveyance**. It held that SA/GPA/Will transactions do not confer title nor do they constitute "transfer" or "sales" under the TPA, though they may be used to seek specific performance or protect possession under **Section 53A**.
+
+---
+
+### **3. Jayaram Mudaliar v. Ayyaswami (1972)**
+
+**Core Doctrine:** *Section 52 – Lis Pendens*
+This case provides the definitive Indian exposition of the doctrine of **Lis Pendens** (pending litigation). The Court clarified that the purpose of Section 52 is not to annul a transfer made during a lawsuit, but rather to ensure that the transfer remains subservient to the final court decree. The transfer isn't "void" *ab initio*; it is simply "voidable" or ineffective insofar as it interferes with the rights of the parties as determined by the court. It essentially prevents a defendant from "alienating" the subject matter of the suit to frustrate the plaintiff's potential victory.
+
+---
+
+### **4. Ram Baran Prasad v. Ram Pyari Devi (1967)**
+
+**Core Doctrine:** *Section 14 – Rule Against Perpetuity*
+The Court addressed whether a covenant for **pre-emption** (a right of first refusal) in a partition deed violates the rule against perpetuity. It was held that the Rule Against Perpetuity applies only to contracts that create an **interest in the land**. Since a right of pre-emption is a personal contractual obligation and does not, by itself, create an interest in the property (unlike English Law), it does not attract the restrictions of Section 14. This distinction is vital for maintaining the validity of long-term family settlements and commercial "first refusal" clauses.
+
+---
+
+### **5. Bishwanath Prasad Singh v. Rajendra Prasad (2006)**
+
+**Core Doctrine:** *Section 58(c) – Mortgage by Conditional Sale*
+This judgment clarified the thin line between a **mortgage by conditional sale** and a **sale with an option to repurchase**. The Court emphasized that for a transaction to be classified as a mortgage under Section 58(c), the condition for repurchase **must be embodied in the same document** that effects or purports to effect the sale. If the condition is in a separate document, it is a sale with a separate contract for repurchase, meaning the transferor loses the equitable "right of redemption" that is inherent to mortgages.
+
+---
+
+**Would you like me to analyze the specific procedural differences between Section 52 and the concept of an interim injunction under the CPC?**
+
 ### Conclusion
 
 The doctrines of the Transfer of Property Act, 1882, represent a sophisticated marriage of law and conscience. From the protection of the "disappointed transferee" in election to the shield of "part performance" for those in possession, these principles ensure that the technicalities of conveyancing do not become instruments of injustice.
