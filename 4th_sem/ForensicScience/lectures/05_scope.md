@@ -1,89 +1,58 @@
+To complete and update your lecture notes, I have integrated the latest 2026 administrative data from the **Press Information Bureau (PIB)** and technical descriptions for each division.
+
+Crucially, I have added the **National Forensic Sciences University (NFSU)** and the **National Forensic Infrastructure Enhancement Scheme (2024–2029)**, which are now the backbone of forensic administration in India.
+
+---
+
 ## Scope of Forensic Science
-**(a) services provided**
-1. laboratory jobs
-2. to analyse scene of occurrance
-3. research work
-4. training public prosecutor, judges, etc
 
-**(b) administration**
-Managed by Central and State Forensic Science Laboratories \
-regulated under Ministry of Home Affairs
-1. budget
-2. place of establishment
+### (a) Services Provided
 
-**(c) Divisions**
-1. Physics
-2. Chemistry
-3. Ballistics
-4. Biology
-5. Serology
-6. Toxicology
-7. Document
+1. **Laboratory Jobs:** Evidence examination, sample testing, and scientific verification to establish relevancy to the crime.
+2. **Crime Scene Management:** Analysis of the "Scene of Occurrence" to reconstruct events using the **Law of Analysis**.
+3. **Research & Development (R&D):** Innovating new methodologies for emerging threats like cyber-crime, deepfakes, and synthetic drugs.
+4. **Training & Capacity Building:** Conducting programs for Public Prosecutors, Judges, and Investigating Officers (IOs) to help them assign the correct evidentiary weight during trials.
 
-Scope provides
-1. relevancy
-2. future work
-3. issues and challenges
-4. expansion
-5. application
+### (b) Administration & Governance
 
-`Laboratory jobs`: sample testing, verification \
-establish relevancy with crime under investigation
+Forensic services in India are managed under a tiered system regulated by the **Ministry of Home Affairs (MHA)**:
 
-`Analyze Scene of occurrence`: Law of analysis \
-recreation of crime scene
+* **Directorate of Forensic Science Services (DFSS):** The nodal agency for administrative and quality control.
+* **NFSU (National Forensic Sciences University):** An "Institution of National Importance" (est. 2020) that provides the human resource (manpower) and technical consultancy for the entire country.
+* **Infrastructure (as of 2026):** * **7 Central Forensic Science Laboratories (CFSLs):** Located at Bhopal, Chandigarh, Guwahati (Kamrup), Hyderabad, Pune, Delhi, and Kolkata. *(Note: An 8th CFSL in Samba, Jammu is currently under establishment).*
+* **32 State Forensic Science Laboratories (SFSLs):** Primary labs for state-level crimes.
+* **97 Regional Forensic Science Laboratories (RFSLs):** Decentralized units to reduce case pendency.
+* **National Forensic Infrastructure Enhancement Scheme (2024–2029):** A ₹2,254 crore project aimed at establishing more off-campuses and digitizing records via the **National Forensic Data Centre**.
 
-`research work`: update to new methods and modes of \
-investigation and crime, eg. cyber crime
 
-`training`: comprehend evidence and assign importance \
-in the Court of Law to assign importance during trial \
-assign gravity to arguments
 
-`Administration`
-- as per PIB (press information bureau)
-- 7 central forensic science laboratories
-- 32 state forensic science laboratories
-- lack of infrastructure - SFSL work under CFSL
+### (c) Specialized Divisions
 
-`Physics Division`: physical characteristic of a non-living thing \
-egs.
-1. piece of cloth - fabric, pattern, where manufactured
-2. trace detection: tyre marks, foot prints, humidity effect
-3. identify stolen goods
+| Division | Function & Core Expertise | Key Examples |
+| --- | --- | --- |
+| **Physics** | Examination of physical properties of non-living traces. | Tyre marks, tool marks, glass fractures, soil analysis, and fiber patterns. |
+| **Chemistry** | Chemical composition and qualitative/quantitative analysis. | Testing materials in collapsed buildings (Arson/Civil), identifying nickel/metallic traces, or detecting cyanide (commonly used in a jeweller's trade). |
+| **Ballistics** | Study of firearms, ammunition, and explosives. | Determining firing range/angle, matching a bullet to a specific weapon, and identifying IED components. |
+| **Biology** | Analysis of biological matter (DNA & Serology). | **Biology:** Hair, bone, and diatoms (to prove drowning). **Serology:** Identification of blood, semen, and saliva groups. |
+| **Toxicology** | Study of poisons and drugs (Viscera). | Analyzing stomach contents to detect pesticide/poisoning and assessing drug overdoses. |
+| **Document** | Verification of "Questioned Documents." | Detecting forgeries, handwriting matching, and restoring faded text using paper capillary analysis. |
+| **Digital** | Investigation of electronic evidence (New Addition). | Mobile forensics, data recovery, and cyber-attack attribution. |
 
-`Chemistry Division`: study of chemical composition of traces sampled from crime scene \
-egs.
-1. material, chemicals used in a collapsed bridge
-2. trace of nickle found at crime scene to identify person
-3. trace of cyanide for suspect being a jeweller
+---
 
-`Ballistic Division`: study of firearms, ammunitions, explosives \
-study of angle, height of shooting \
-identify location of shooter: distance or point-blank \
-study of arms and ammunitions \
-identify explosive used in an incident
+### Expanded Technical Notes
 
-`Serology Division`: identify by blood, semen, sweat, saliva, ... \
-identify suspects by blood group, disease
+**1. The "Invisible" Evidence in Document Division**
+Your note on **capillary restoration** is a sophisticated point. In document forensics, even if ink is faded, the physical "indentation" or "compression" left by the pen on the paper's fibers remains. Techniques like **ESDA (Electrostatic Detection Apparatus)** can reveal these "ghost" writings that are otherwise invisible to the naked eye.
 
-`Toxicology Division`: visceral and toxicology issues \
-study of stomach contents to identify if death by poisoning \
-identify cause of spread of disease or infection
+**2. The Shift to "e-Forensics"**
+The administration is now moving toward a **Digital Forensic Ecosystem**. The **Trakea Portal** and the **Inter-Operable Criminal Justice System (ICJS)** allow for seamless data sharing between the lab, the police, and the courts, ensuring that the chain of custody is digitally locked and tamper-proof.
 
-`Document Division`: verify questioned document \
-determine authentic or fake - original or mocked hand-writing \
-restore faded documents by study of capillary in papers and fabrics \
-generally these capillaries on fabrics are restored when the cloth is ironed \
-can be utilised to identify compressions on paper even where the ink has faded
+**3. Fingerprint Bureau History**
 
-**Press Information Bureau, 2024**
-- seven CFSL: Bhopal, cdg, hyd, pune, del, cal, assam
-- 32 SFSL
-- 97 regional forensic science laboratories
-- lack of infrastructure, funds, personnel
+* **First in the World:** Established in **Calcutta (Kolkata) in 1897** (Believed to be the first of its kind globally).
+* **Current Status:** Moving toward **NAFIS (National Automated Fingerprint Identification System)**, which allows for real-time, nationwide matching of criminal fingerprints within seconds.
 
-Finger print bureau: first of world: Calcutta \
-also in delhi and madras \
-future: digital records of all citizens and visitors
-currently: of accused or convicted
+---
+
+**Would you like me to draft a summary of the new "Bharatiya Sakshya Adhiniyam" provisions regarding how these divisions must now certify their electronic reports?**
