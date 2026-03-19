@@ -33,7 +33,7 @@ during or in the course of **his occupation**
 According to Sutherland, the definition includes crimes committed by \
 corporations and other legal entities
 
-According to Sutherland's theory, the introduction of the concept of white collar crime into the study o criminal behavior changes the thinking of the field by no longer letting it remain possible to employ class specific explanations to understand such behavior.
+According to Sutherland's theory, the introduction of the concept of white collar crime into the study of criminal behavior changes the thinking of the field by no longer letting it remain possible to employ class specific explanations to understand such behavior.
 
 In the article entitled 'White Collar Crimes', Sutherland discussed a \
 form of law breaking that had previously been widely ignored by criminological \

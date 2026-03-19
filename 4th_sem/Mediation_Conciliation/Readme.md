@@ -16,7 +16,8 @@ Premnagar, Dehradun (Uttarakhand) INDIA-248007 \
 **Subject** : MEDIATION AND CONCILIATION
 
 **I- Basic concepts of Dispute settlement**
-1. Understanding of Conflict & Dispute - Nature, causes & Kinds , 2. Historical Background of Outside Court Settlement with special emphasis on current scenario ,
+1. Understanding of Conflict & Dispute - Nature, causes & Kinds ,
+2. Historical Background of Outside Court Settlement with special emphasis on current scenario ,
 3. International approaches & status of Outside court settlement ,
 4. Outside court settlement In India - Panchayats, Lok Adalats, Ombudsman ,
 5. ZERO LECTURE

@@ -23,6 +23,25 @@ Premnagar, Dehradun (Uttarakhand) INDIA-248007\
 5. Notice ,
 6. Unfair Labour Practice: Meaning and Concept
 
+
+**The Industrial Relations Code, 2020**
+1. Meaning & Concept of Industry ,
+2. Industrial Dispute and its distinction ,
+3.  Definition , Industry, Employee, Employer, Worker , Wages ,
+4.  Bi-Partite Forums:  , Works Committee , Grievance Redressal Committee ,
+5. Mechanism for Resolution of Industrial Disputes:  , Conciliation Officers , Industrial Tribunal , National Industrial Tribunal , Procedure and Powers of Arbitrator , Conciliation Officer , Conciliation and Adjudication of Dispute , Form of Award
+
+**Trade Unions**
+
+1. Registrar, Rights and Duty of Registrar ,
+2. Procedure of Registration ofTrade Union ,
+3. Cancellation of Registration ,
+4. Dissolution of Trade Union ,
+5. Immunity from Civil and Criminal Liability ,
+6. Rights of Member and Office Bearer of Trade Union ,
+7. Recognition of Negotiating Union or Negotiating Council ,
+8. Penalties, Disqualification of Office-Bearers of Trade Union.
+
 **The Code on Wages, 2019**
 1. Definition ,
 2. Minimum Wages ,
@@ -45,24 +64,6 @@ Premnagar, Dehradun (Uttarakhand) INDIA-248007\
 19. Deductions for services rendered,
 20. Deductions for recovery of advances,
 21. Deductions for recovery of advances.
-
-**The Industrial Relations Code, 2020**
-1. Meaning & Concept of Industry ,
-2. Industrial Dispute and its distinction ,
-3.  Definition , Industry, Employee, Employer, Worker , Wages ,
-4.  Bi-Partite Forums:  , Works Committee , Grievance Redressal Committee ,
-5. Mechanism for Resolution of Industrial Disputes:  , Conciliation Officers , Industrial Tribunal , National Industrial Tribunal , Procedure and Powers of Arbitrator , Conciliation Officer , Conciliation and Adjudication of Dispute , Form of Award
-
-**Trade Unions**
-
-1. Registrar, Rights and Duty of Registrar ,
-2. Procedure of Registration ofTrade Union ,
-3. Cancellation of Registration ,
-4. Dissolution of Trade Union ,
-5. Immunity from Civil and Criminal Liability ,
-6. Rights of Member and Office Bearer of Trade Union ,
-7. Recognition of Negotiating Union or Negotiating Council ,
-8. Penalties, Disqualification of Office-Bearers of Trade Union.
 
 ## Recommended References
 1. Legal Research Methodology, Dr. S.R. Myneni, (T1)

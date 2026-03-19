@@ -5,7 +5,7 @@ by feeding the grant by estoppel
 meaning
 
 essentials
-1. two or more property, one or more mortgaged
+1. two or more property mortgaged
 2. all property belongs to same owner
 3. sells one of his mortgaged property
 4. marshalling to be exercised by buyer over property(s) not bought by the buyer
