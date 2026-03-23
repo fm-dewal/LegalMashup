@@ -34,28 +34,28 @@ eg. firearm licensing
 **rights**: claim, entitlements \
 hohfeld's classification
 
-    jurispridence 46_duty
-    Hohfeld's Classification:
+    3rd_sem/Jurisprudence/lectures/46_duty \
+    Hohfeld's Classification: \
     practically more appropriate
 
-    1. Right arises from Duty
-    There is no right without duty
-    COI: provides for rights and duties
-    ~ list rights and duties in COI
-    Roscoe Pound: not power of law to protect supreme interest of everyone
-      interest are cause of conflicts
-    Salmond: interest recognized and protected by law
+    1. Right arises from Duty \
+    There is no right without duty \
+    COI: provides for rights and duties \
+    ~ list rights and duties in COI \
+    Roscoe Pound: not power of law to protect supreme interest of everyone \
+      interest are cause of conflicts \
+    Salmond: interest recognized and protected by law \
       eg. COI@19: freedom of speech and expression with reasonable restrictions
 
-    2. Liberty - no right
-      not right to curtail liberty
+    2. Liberty - no right \
+      not right to curtail liberty \
       ~ prevalence under www (AI&Law)
 
-    3. Power - liability
+    3. Power - liability \
       exercise of power with due care
 
-    4. Immunity - Disability
-      protection on parliamentary procedures
+    4. Immunity - Disability \
+      protection on parliamentary procedures \
       protection of judges from discussion in parliament
 
 **privileges**: exemptions - for oneself

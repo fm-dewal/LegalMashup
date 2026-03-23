@@ -3,7 +3,7 @@
 Features to identify
 1. no time specified
 2. immediate transfer of interest
-3. transfer of happening of certain (must happen) event
+3. transfer on happening of certain (must happen) event
 
 Explanation: \
 events not affecting nature of interest (vested or contingent)

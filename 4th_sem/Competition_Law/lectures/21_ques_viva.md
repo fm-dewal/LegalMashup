@@ -12,13 +12,10 @@ Synopsis
   - limit|control
   - share market
   - bid rigging or collusive bidding
-5. vertical
-  -
-  -
-  -
-  -
-  -
-6. case laws and judicial approach
+5. §3(4). vertical
+6. §3(5). exceptions
+7. §19. inquiry
+8. case laws and judicial approach
 
 ## Important
 Unit I

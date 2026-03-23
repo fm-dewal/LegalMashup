@@ -7,7 +7,7 @@ The Green Light idea is associated with a permissive attitude towards administra
 
 The approach is predicated on the notion that authorities and administrative bodies possess the required expertise and specialization to proficiently handle intricate regulatory and administrative matters.
 
-The Green Light theory supports the idea od maintaining administrative discretion to ensure efficient and successful governance.
+The Green Light theory supports the idea of maintaining administrative discretion to ensure efficient and successful governance.
 
 This perspective aligns with the fundamental principles of the separation of powers suggesting that Courts should avoid encroaching beyond their authority and on the roles of the Executive or Legislative branches.
 
@@ -49,7 +49,7 @@ DPSP \
 2. natural justice
 3. anti-thesis of arbitrariness
 
-`@51`: separation of powers
+`@50`: separation of powers
 
 `DPSP`: Ireland
 

@@ -63,7 +63,7 @@ procedure established by law and substantive due process (AKGopalan, MGandhi)
 
 3. proportionality (equitable)
 
-4. procedural impropriety (not performed in the manner prescibed)
+4. procedural impropriety (not performed in the manner prescribed)
 
 5. male-fide (bad intention)
 
@@ -81,7 +81,7 @@ procedure established by law and substantive due process (AKGopalan, MGandhi)
 
 AK Kraipak: thin line between Administrative and Quasi-Judicial \
 gave 4 guidelines ~~ \
-not exhaustive, futher evolved
+not exhaustive, further evolved
 
 | Quasi-Judicial                            | Administrative                              |
 | --                                        | --                                          |

@@ -1,4 +1,4 @@
-§5. Transfer of property
+## §5. Transfer of property
 
 ### inter-vivos transfer (between living persons)
 1. to/by Idol: not covered under TPA \
@@ -18,7 +18,7 @@ transfer under orders by the Court - **operation of law**
 3. to himself - yes, covered under TPA \
 Narayan Bhai **v.** Suleman
 
-## Conveys
+### Conveys
 means an act of transfer by which certain new title or interest are created
 
 Shriniwas (sri niwas) Ray **v.** Saraswati Ammal \
@@ -29,12 +29,12 @@ Shriniwas (sri niwas) Ray **v.** Saraswati Ammal \
 **Held**: B's daughter has no right because the property was transferred
 to C and after his death to the successor of C
 
-## Illustrations
-### 1. Transfer of Share
+### Illustrations
+#### 1. Transfer of Share
 - immovable property: benefits arising from movable property
 VV Rangraj **v.** VB Gopal Krishnan
 
-### 2. Family Arrangement \
+#### 2. Family Arrangement \
 **Hindu Law: Succession, Partition** - actual transfer?
 
 - Sadhu Madhavdas **v.** Pundit Mukund Ram
@@ -52,7 +52,7 @@ in family arrangement
 - Santra Devi **v.** Pradeep Kumar \
 if minor has not been added, then it would not be a valid family arrangement.
 
-### 3. Partition: not a transfer
+#### 3. Partition: not a transfer
 
 - Girja Bai **v.** Sadashiv \
 **held**, partition does not create any new interest.
@@ -61,7 +61,7 @@ It only demarcates the share of the owner held independently from other existing
 - G Rangaiya **v.** Govindappa \
 If any person living separately in family arrangement, it is not a transfer.
 
-### 4. Surrender - is not a transfer
+#### 4. Surrender - is not a transfer
 means merging of small interest with big interest \
 eg. tenant of 50 years moves out
 
@@ -72,7 +72,7 @@ surrender by tenant to owner - not a transfer
 reversal of the property from widow to reversenal \
 operation of law - not a transfer
 
-### 5. Release - is a transfer
+#### 5. Release - is a transfer
 means merger of larger interest with small interest
 
 [sher billi ka kissa - jao maine tumhe baksh diya!]

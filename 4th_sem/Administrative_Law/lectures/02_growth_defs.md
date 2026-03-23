@@ -70,7 +70,7 @@ Father of Administrative Law
 3. no mention of remedies
 
 This formulation does not differentiate between administrative and constitutional law.
-It lays entire emphasis on the organisation, powr and duties to the exclusion of the manner of their exercise.
+It lays entire emphasis on the organisation, power and duties to the exclusion of the manner of their exercise.
 
 Sir Ivor Jennings's formulation also leaves many aspects of administrative law untouched, especially the control mechanism (remedies)
 

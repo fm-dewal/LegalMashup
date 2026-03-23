@@ -31,7 +31,7 @@ eg. maintenance claim over a property for a widow
 not transferable
 
 Govind **v.** Dwarka Nath \
-charge nota transfer under §5 of TPA, 1882
+charge not a transfer under §5 of TPA, 1882
 
 ### Present or future transaction
 transferee must come into existence before the death of the transferor \
@@ -47,7 +47,7 @@ Khatauni - non mutable
 
 ## §6. what may be transferred
 
-### §6(a). spec successionis
+### §6(a). spes successionis
 probability of getting a property in the future through succession \
 **general rule**: not legally transferable
 

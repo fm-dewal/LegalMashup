@@ -71,7 +71,7 @@ Intention of the parties - nature of property depends on intention of the partie
 degree and object of annexation
 
 --------------------------------------------------------------------------------
-**attestation**
+§3. **attestation**
 - minimum 2 attestors are required generally
 - except for sale, lease
 - each of whom has seen the executor sign
@@ -87,10 +87,7 @@ degree and object of annexation
 Who can attest? \
 9 of 1872, §11: competent to contract
 
-**Mandatory** attestation:\
-§59: mortgage \
-§123: gift \
-   : will (as per succession Act)
+**Mandatory attestation**: §59: mortgage \
+§123. gift;; will (as per succession Act)
 
-**non-**mandatory attestation:\
-sale & lease
+**non-mandatory attestation**: sale & lease

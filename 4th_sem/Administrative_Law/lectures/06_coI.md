@@ -34,7 +34,7 @@ Similarities
 3. good governance (dpsp)
 4. courts/ law enforcement (remedies)
 
-The relationship between administrative and constitutional law is not clearly marked. But the fact remains that the two are overlapping in several aspects. There exists a relationship which is fundamental in which if one were to represent two branches of law in a Venn Diagram, then both would have a common area known as the water shed area, not a complete subset.
+The relationship between administrative and constitutional law is not clearly marked. But the fact remains that the two are overlapping in several aspects. There exists a relationship which is fundamental in which if one were to represent the two branches of law in a Venn Diagram, then both would have a common area known as the water shed area, not a complete subset.
 
 #### KC Davis
 "Administrative Law as the law concerns the powers and procedures of administrative agencies, including especially the law governing judicial review of administrative action."
@@ -51,7 +51,7 @@ while the administrative law describes them in motion"
 we see that constitutional and administrative laws are parts of public law.
 
 #### Justice Keith
-it is impossible to distinguish administrative law with constitutional law and all the attempts to do so are artificial.
+it is impossible to distinguish administrative law from constitutional law and all the attempts to do so are artificial.
 
 meaning, only bleak and superficial differences
 
@@ -71,7 +71,7 @@ in other words, it means that both deal with the government and individuals and 
 
 3. both are concerned with imposing boundaries and the accountability on those who exercise the governmental powers
 
-4. Their application is founded on constitutional study of the administrative law which involved reference of constitutional law.
+4. Their application is founded on constitutional study of the administrative law which involves reference of constitutional law.
 
 5. Both are concerned with human rights issues.
 

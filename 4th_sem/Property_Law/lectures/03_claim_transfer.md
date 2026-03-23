@@ -10,7 +10,7 @@
 2. growing crops
 3. grass
 
-Essentials/ Nature of TRansfer
+Essentials/ Nature of Transfer
 1. ownership
 2. right to transfer
 
@@ -57,7 +57,7 @@ transfer under TPA: mandatory to register if above **₹100** - since **1990**
 ## Chapter II: transfer of property by act of parties
 
 ### §5. transfer of property defined
-essentials for transfer of propert
+essentials for transfer of property
 1. an act \
 of human being \
 not be operation of law \
@@ -76,5 +76,5 @@ an act means act of the parties and not by operation of law
 
 eg. operation of law: inheritance, succession, **insolvency**, forfeiture
 
-it does not include transfer of spes-successionis **§6** \
+it does not include transfer of spes successionis **§6** \
 - future probability of getting property through succession

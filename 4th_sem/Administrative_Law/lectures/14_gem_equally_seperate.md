@@ -99,4 +99,4 @@ Your statement implies that **Equality is the default state**, and **Law is the 
 
 In modern Administrative Law, the consensus is slightly different: **Chaos is the default state**, and **Law is the architect** that builds a framework of equality, while leaving "reasonable" doors open for discrimination to ensure that justice (Equity) is actually served.
 
-Would you like to look at a specific court case—like *State of West Bengal v. Anwar Ali Sarkar*—where the judges had to decide exactly where "reasonable discrimination" ends and "arbitrariness" begins?
+Would you like to look at a specific court case—like **State of West Bengal v. Anwar Ali Sarkar**—where the judges had to decide exactly where "reasonable discrimination" ends and "arbitrariness" begins?

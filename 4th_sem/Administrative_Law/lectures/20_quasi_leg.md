@@ -6,7 +6,7 @@ Parliament/ State Legislature
 US Legislature has strict and explicit powers to make laws
 
 India is flexible in this regards. \
-because legislature is procedural and time consuming, alw making is distributed \
+because legislature is procedural and time consuming, law making is distributed \
 eg. in covid and such emergencies \
 
 Laws include government notifications and orders, to safeguard public

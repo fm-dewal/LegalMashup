@@ -51,6 +51,9 @@ test to validate transfer of property ostensible owner
 5. conduct of the party
 6. custody of the title deeds
 
+person's conduct in collecting rent and managing an estate of the landlord does not empower him to transfer the land as the landlord's agent \
+Balai Chandra Mondal **v.** Indureka Devi, AIR 1973 SC
+
 ### §43. estoppel
 eg. A transfers property to B before effect of inheritance \
 A is bound to transfer property to B

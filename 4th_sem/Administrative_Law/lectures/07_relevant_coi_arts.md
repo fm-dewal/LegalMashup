@@ -9,9 +9,9 @@ Ajay Hasia **v.** Khalid Mujib, 1981
 
 ### @13 inconsistent (1)/ derogation (2) of FR: void
 provides for judicial review
-- @13(a): law \
+- @13(3)(a): law \
 ordinance, order, bye-law, rule, regulation, notification, custom, usage
-- @13(b): laws in force: passed or made \
+- @13(3)(b): laws in force: passed or made \
 not previously repealed, wholly or selectively
 
 ### @14: equality
@@ -44,10 +44,10 @@ livlihood, equalPay, owner&control, distribution, health&dignity, workersAbuse
 ### @227: power of superintendence over all courts by the High Courts
 ### @263: coordination between States - inter-State council
 ### @280: finance commission
-### @301:
-### @311:
-### @315:
-### @324:
+### @301: freedom of trade, commerce and intercourse
+### @311: dismissal, removal or reduction in rank of persons employed in civil capacities under the Union or a State
+### @315: Public Service Commissions for the Union and for the States
+### @324: Superintendence, direction and control of elections to be vested in an Election Commission
 
 Judicial Review
 - RMDC case: doctrine of eclipse (prizes competition Act)

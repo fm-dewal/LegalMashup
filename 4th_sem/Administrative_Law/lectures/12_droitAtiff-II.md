@@ -23,7 +23,7 @@ The former favoured the exclusive jurisdiction of regular courts and the latter 
 
 ### Conseil-du-Roi
 France prior to the French revolution gave birth to Conseil-du-Roi. \
-This group served as the King's legal and administrative consellor.
+This group served as the King's legal and administrative counsellor.
 
 In addition to its executive duties, the Conseil-du-Roi carried out judicial tasks such as mediating conflicts between the country's nobility.
 

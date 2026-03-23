@@ -51,7 +51,7 @@ Separation of powers still in a **division focus**
 France before French Revolution of 1789: King has absolute powers
 
 hampered liberty of the individual and collective due to **arbitrariness** \
-cultural, political, social and economic sphered getting affected under control of some "one"
+cultural, political, social and economic spheres getting affected under control of some "one"
 
 Mary Antoine: if bread is not available, people can eat cake \
 absolute power corrupts

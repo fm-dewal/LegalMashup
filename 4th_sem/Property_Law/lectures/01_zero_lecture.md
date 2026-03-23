@@ -48,12 +48,12 @@ eg. cannot sell and has to manage till child is mature or till...: *generally po
 
 generally, **transfer must be absolute**
 
-transfer **with charge**: as created by the valid condition
+**transfer with charge**: as created by the valid condition
 - property with certain change may be sold by unscrupulous agents
 
-**contingent** interest: arises if a certain future event comes to happen
+**contingent interest**: arises if a certain future event comes to happen
 
-**vested** interest: by being
+**vested interest**: by being
 
 ## Unit II: principles
 - ostensible owner
@@ -64,7 +64,8 @@ transferable but execution stayed till judgment
 bona fide transferee is to be protected
 - unauthorized transfer
 - priority **doctrine**
-- apportionment: probability of succession
+- apportionment
+- probability of succession: doctrine of spes successionis
 
 ## Unit III: forms of transfer
 - sale

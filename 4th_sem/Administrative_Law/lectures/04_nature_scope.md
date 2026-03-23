@@ -49,7 +49,7 @@ especially against administrative decisions.
 
 It acts as a supplement to constitutional Law
 
-**Homework**: what are similarities and differences between constitutional and admistrative laws.
+**Homework**: what are similarities and differences between constitutional and administrative laws.
 
 Concepts of Constitutional Law part of Administrative Law
 1. writs
@@ -57,7 +57,7 @@ Concepts of Constitutional Law part of Administrative Law
 3. doctrines
 4. natural justice
 
-## Non-codifies
+## Not codified
 
 ## Remedial in Nature
 administrative law provides legal remedies when citizen's rights are violated by administrative actions.
