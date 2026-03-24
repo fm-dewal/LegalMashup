@@ -42,7 +42,7 @@ depends of nature of case
 
 4. qualifications \
 recruitment process, terms, conditions, salary structure \
-as per rules under Finance Act, 2017 \
+as per rules under §184, Finance Act, 2017 \
 administrative member not below rank of Joint Secretary (generally IAS)
 
 5. State industry \

@@ -24,7 +24,7 @@ entitled to lay-off compensation
 3. intermittent, eg. tenders for manufacturing, accumulation of stocks
 
 compensation of weekdays, not of weekends \
-50% of basic wage and dearness allowance \
+50% of basic pay and dearness allowance \
 eg. 8kbw + 12kda => 10kcompensation
 
 beyond 45 days: depends on such agreement \

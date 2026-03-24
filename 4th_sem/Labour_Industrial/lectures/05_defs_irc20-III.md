@@ -7,13 +7,12 @@ Exceptions
 1. defence forces /u splAct
 2. police /u spl Act
 3. persons employed in managerial capacity
-4. persons employed in administrative capacity and salary gt; ₹18,000/-
-
+4. persons employed in administrative capacity and salary gt; ₹18,000/- per month
 
 employee **v.** worker
 - worker may be daily waged
 - as per work accomplished
-- all employees are workers
+- all workers are employees
 
 ### §2(zq). Wages
 **component of wages**

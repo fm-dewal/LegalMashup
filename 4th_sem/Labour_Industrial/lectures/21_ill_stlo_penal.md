@@ -4,8 +4,7 @@
 - contravenes §62
 - dispute referred to arbitrator by appropriate government and order contravened
 
-2. ongoing strike or lock-out, generally cannot file suit in tribunal or national industrial tribunal \
-if filed, such strike or lock-out not illegal for want of pending proceedings
+2. suit filed during strike or lock-out, continuance thereof not illegal for want of pending proceedings
 
 3. lockout/strike declared against illegal strike/lockout not illegal
 

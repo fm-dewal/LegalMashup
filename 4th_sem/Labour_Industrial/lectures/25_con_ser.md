@@ -27,7 +27,7 @@ continuous service requires: \
     - else, 240 days
 
 2. In a period of **6 months**
-    - if works in a mine/ underground: 85 working days
+    - if works in a mine/ underground: 95 working days
     - else, 120 days
 
 Continuous service in relation to a worker means the uninterrupted service of such worker, including his service which may be interrupted on account of sickness or authorized leave or an accident or a strike which is not illegal or a lock-out or a cessation of work which is not due to any fault on the part of the worker.
