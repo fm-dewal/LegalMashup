@@ -52,7 +52,7 @@ causes, concepts \
 difference between socio-economic offences and white collar crimes \
 **42nd law commission report, 1972** [important]
 
-different association theory: **sutherland**
+differential association theory: **sutherland**
 
 cressey's fraud triangle
 
