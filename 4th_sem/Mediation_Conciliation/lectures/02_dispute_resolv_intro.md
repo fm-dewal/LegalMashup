@@ -41,14 +41,14 @@ negotiations
 - ombudsman/ lokpal
 - panchayat system
 - other outside court settlements \
-on advise may transit back to negotiation method
+on advise may transition back to negotiation method
 
 ### Points of Difference
 
 | Aspect | Litigation | Arbitration | Mediation |
 | -- | -- | -- | -- |
 | **System** | adversarial | adversarial | consensual |
-| **Confidentiality** | document presented as evidence and process becomes public record. Confidential if in-camera hearing | confidential documents and process, unless appealed in litigation | confidential unless held in litigation |
+| **Confidentiality** | document presented as evidence and process becomes public record. Confidential if in-camera hearing | confidential documents and process, unless appealed in litigation | confidential except mediated settlement agreement |
 | **Cost** | extremely expensive in time and money | expensive in money | cost effective |
 | **Decision Maker** | judicial authority | arbitrator | parties |
 | **Role of Lawyer** | advocacy | advocacy | advisor |

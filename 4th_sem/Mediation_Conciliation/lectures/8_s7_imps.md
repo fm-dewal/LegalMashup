@@ -21,7 +21,7 @@ if deemed appropriate
 3. parties are not obligated to settle in mediation pursuant to reference above §7(1)
 
 ## Important
-1. Mediation agreement v. Mediation settlement agreement
+1. Mediation agreement v. mediated settlement agreement
     - agreement between parties to refer disputes to mediation
     - outcome of a successful mediation, signed and binding
 
@@ -39,7 +39,7 @@ A. mediation proposals and disclosures are confidential and inadmissible in Cour
 
 5. onLine mediation §30: digitally signed mediation submissions and agreements \
 
-6. grounds for challenging mediation settlement agreement
+6. grounds for challenging mediated settlement agreement
     - impersonation
     - corruption (of mediator)
     - fraudulent agreement
@@ -51,7 +51,7 @@ A. mediation proposals and disclosures are confidential and inadmissible in Cour
     - salient features
     - new provisions
     - eg. pre-litigation, community, online mediations
-    - eg. mediation settlement agreement
+    - eg. mediated settlement agreement
 
 9. The mediation council of India: composition, role, duties and powers
 

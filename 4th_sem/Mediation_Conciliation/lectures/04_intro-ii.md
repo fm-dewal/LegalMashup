@@ -19,7 +19,7 @@ Ch IV mediators
 - appoint, terminate, qualification, replacement
 
 Ch V mediation proceedings
-- §13 to §36
+- §13 to §26
 - territorial and pecuniary jurisdiction
 - role of mediators and parties
 - confidentiality (testimonies, documents, etc)
@@ -56,7 +56,7 @@ Ch XI. miscellaneous
 ## Preamble
 promote and facilitate
 - mediation
-- industrial mediation
+- institutional mediation
 - resolution of disputes, commercial or otherwise
 
 body for registration of mediators
@@ -72,16 +72,16 @@ where mediation is conducted in India and the parties
 
 3. an international mediation (a/c to §3(g))
 
-
-## §3(g). international mediation, under this Act
-commercial dispute in legal relationship where at least one party is
-1. national/ habitat of India
-2. body corporate or LLP: place of business outside India
-3. association or body of individuals: business outside India
-4. government of a foreign country
 5. central or state government - agencies, public bodies, corps, local authorities \
     control or own by government and matter is commercial dispute
 6. dispute deemed appropriate and notified by central or State government
+
+## §3(g). international mediation, under this Act
+commercial dispute in legal relationship where at least one party is
+1. not national/ habitant of India
+2. body corporate or LLP: place of business outside India
+3. association or body of individuals: business outside India
+4. government of a foreign country
 
 ## §3(a). commercial dispute
 §2(1)(c) commercial courts Act 2015 (4 of 2016) \

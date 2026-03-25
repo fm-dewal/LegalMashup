@@ -83,7 +83,7 @@ Panchayat System
 3. short: definition
   - meaning pre-litigation mediation
 
-4. long: what is mediation settlement agreement
+4. long: what is mediated settlement agreement
   - meaning
   - registration
   - enforcement

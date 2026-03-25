@@ -4,7 +4,7 @@
 
 ### §3(h). mediation
 process, attempt to reach an amicable settlement \
-assistance of 3rd person (mediator), not authority \
+assistance of 3rd person: mediator, not authority \
 settlement not binding upon parties to the dispute
 
 mediation, pre-litigation mediation, online, community or term of similar import
@@ -55,21 +55,21 @@ i. any statement made by the parties \
 ii. document signed by the parties \
 iii. information provided (witnesses, ...)
 
-includes mediation agreement or mediation settlement agreement \
-generally inadmissible in Court, even of submissions by mediator
+includes mediation agreement or mediated settlement agreement \
+~~generally inadmissible in Court, even of submissions by mediator~~
 
 ### §3(l). mediation institute
 body or organisation \
 training/ continuous education/ certificate of mediators \
 carries out such functions under the provisions of this Act
 
-### §3(n). mediation settlement agreement
+### §3(n). mediated settlement agreement
 #### §19(1). writing
 - for some/ all parties
 - settles some/ all disputes
 - authenticated by the mediator
 
-terms of MSA may extend beyond the disputes referred to mediation
+terms of MSA may extend beyond the disputes referred to, in mediation
 
 ### §3(o). member
 part/ full time \
