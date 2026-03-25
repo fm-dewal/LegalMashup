@@ -58,7 +58,7 @@ eg. grounds of public interest (not if not specified by the Legislature)
 §4 of the Banking Regulation Act, 1949
 
 §48(1) of The Tea Act, 1953 \
-The Centra Government is empowered under certain circumstances to suspend the operation of all or any provisions of the said Act
+The Central Government is empowered under certain circumstances to suspend the operation of all or any provisions of the said Act
 
 #### 4. modification
 Henry VIII clause

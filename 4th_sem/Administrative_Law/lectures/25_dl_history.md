@@ -21,7 +21,7 @@ Mutiny Act, 1770: army recruitment regulations made by King/ Queen
 
 Henry VIII clause: "repeal, make, remake, amend" \
 executive given power to change Parent Act, added in Act \
-**COI@372**: continuance in force of existing laws nd their adaptation \
+**COI@372**: continuance in force of existing laws and their adaptation \
 by @372, laws subject to existing laws, so as to keep par with the society
 **COI@345**:
 

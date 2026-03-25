@@ -13,7 +13,7 @@ provision: delegated legislation as Act, conclusive and final
 - shall not be called into question in any Court
 - shall not be challenged in any legal proceeding whatsoever
 
-Somwanti **v.** State of Rajasthan \
+##### Somwanti v. State of Rajasthan
 In this leading case, the proceedings were initiated under The Land Acquisition Act, 1894 for acquiring the land of the petitioners for public purpose, namely for setting up a factory by a private limited company. \
 The action was challenged by the petitioner by filing a petition in the Supreme Court contending that the property was sought to be acquired for a private company which could not be said to be a public purpose. \
 §6(3) of the Act provided that the declaration made by the government that a particular land was needed for a public purpose was conclusive evidence of the fact. \
