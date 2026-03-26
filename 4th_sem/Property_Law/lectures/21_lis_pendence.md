@@ -1,10 +1,7 @@
 ## Lis pendence §52
-During pendency of suit no alteration can be made
-
-for
+to honor Court orders, during the pendency of suit no alteration can be made for
 - protection of property
 - avoid litigation
-- to honor Court orders
 
 Essentials
 1. Immovable property
@@ -32,4 +29,3 @@ types of jurisdiction:
 collusive suit: filing of suit to thwart the transfer
 
 ~ which court covers which police station under the Dehradun district court
-

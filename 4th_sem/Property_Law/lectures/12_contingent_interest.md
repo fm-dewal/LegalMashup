@@ -5,7 +5,7 @@
 2. transferable on condition precedent, happening of uncertain event
 3. interest not transferable immediately
 4. interest becomes vested on fulfillment of condition, happening of the event
-5. death of transferee affected the status of interest
+5. death of transferee affects the status of interest
 
 ### Nature
 1. future possible interest
@@ -30,6 +30,8 @@ A transfers property to B when B turns 21
 A transfers property to B 20 years after his death \
 certain in A's perspective \
 uncertain from B's perspective
+inter-vivos?
+[solved?] [class-doubt] [todo] [done]
 
 transfer is possible with attached condition enforced as such \
 eg. B sells his interest to C, transfer valid when B attains age of 21

@@ -26,7 +26,7 @@ collusive transfer by transferee so as to defraud creditor of transferor
 unless unconscionable bargain
 Mina Kumari **v.** Bijoy Singh \
 Musahar Sahi **v.** Lala Hakim Lal
-
+[faras: unless the creditor being served is later in time....]
 if fraud from point-of-view of transferee: §25
 
 Kapani Goundun **v.** Saranga Pani \

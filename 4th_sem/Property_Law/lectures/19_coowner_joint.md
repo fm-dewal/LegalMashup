@@ -17,7 +17,7 @@ transfer of only property, not of common interest
 read-with §8. operation of transfer + common interest \
 common interest => possession, enjoyment, partition
 
-affecting at the date of the trasnfer
+affecting at the date of the transfer
 
 read-with §11. share/ interest so transferred
 
@@ -31,7 +31,7 @@ read-with §11. share/ interest so transferred
 - where transferees are more than one
 - immovable property
 - transfer with consideration
-- if consideration was paid from common fund then every transferee shall pay according to his share in common fund
+- if consideration was paid from common fund then every transferee shall receive according to his share in common fund
 - if consideration paid from separate fund, then proportionally as per their holding in property
 - subject to contrary provision
 
@@ -39,10 +39,10 @@ read-with §11. share/ interest so transferred
 - immovable property
 - transfer for consideration
 - property transferred to one or more person
-- if the transferor has equal share then equal consideration
-- if the transferor has unequal share, then as per their proportional share
-- there must be joint transferor
-- subject to contrary consideration
+- if the transferees has equal share then equal consideration
+- if the transferees has unequal share, then as per their proportional share
+- there must be joint transfer
+- subject to contrary provision
 
 interest of each therein determined based on consideration by each \
 assumption of equal interest unless proven otherwise

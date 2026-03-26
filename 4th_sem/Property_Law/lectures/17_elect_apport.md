@@ -32,7 +32,7 @@ compulsory inclusions, eg. income from a PG
 
 ### §36. right to income switches on date of transfer
 subject to customary laws and contrary contract \
-income transferred to transferee by habitant, if without notice, valid
+income transferred to transferor by habitant, if without notice, valid
 
 ### §37. un-distributable property
 eg. poultry farm sold to more than 1 person \

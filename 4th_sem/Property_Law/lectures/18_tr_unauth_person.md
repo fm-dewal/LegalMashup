@@ -23,7 +23,7 @@ essentials
 not ostensible owner
 1. self proclaimed manager or agent
 2. co-sharer
-3. transferee ot manager of Idol
+3. transferee or manager of Idol
 4. mortgagee on behalf of owner
 
 in general, property transferred by ostensible owner not valid

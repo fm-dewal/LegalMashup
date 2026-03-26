@@ -17,7 +17,7 @@ must do due diligence (as part of being of good faith)
 **para 4**: representative suit
 
 Vinayan **v.** Kaniram \
-person intenting to transfer his property while in debt \
+person intending to transfer his property while in debt \
 transferee aware of debt owed \
 §53(1) applicable: transfer voidable at option of creditor
 
@@ -29,7 +29,7 @@ transferee aware of debt owed \
 creditor cannot challenge property transferred under insolvency laws
 
 Burden of Proof
-1. initially on creditor ro prove that the transfer was fraudulent or to prove that it was made to defect or delay the creditor's claim
+1. initially on creditor to prove that the transfer was fraudulent or to prove that it was made to defect or delay the creditor's claim
 
 2. shifting the burden dependent upon proving by creditor, it shifts to transferee to prove that \
 i. transfer was in good faith \
