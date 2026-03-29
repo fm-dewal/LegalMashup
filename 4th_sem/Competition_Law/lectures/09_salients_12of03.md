@@ -102,18 +102,3 @@ prison if fine not paid as directed
 Definitions \
 §2(b). agreement \
 §2(h). enterprises
-
-§2(b). agreement (differs from Act 9 of 1872) \
-arrangement (express), understanding (implied) or action (tacit) \
-such as to bring under ambit unlawful silent agreements
-1. whether or not: formal or in writing
-2. whether or not: intended to be enforceable
-
-~case law: of ambassador from Britain to Sri Lanka
-
-1976, **Delhi Automobile Pvt Ltd Re.** \
-distributor published agreement made with Manufacturer \
-MRTP Commission: even if by action, is an agreement
-
-**Re. Aluminium Phosphite Table Manufacturer**, 2012 \
-CCI: agreement not restricted to formal or in writing

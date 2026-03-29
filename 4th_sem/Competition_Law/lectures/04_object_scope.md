@@ -1,11 +1,11 @@
 ## Unit I
-1. Introduction about the Act 12 of 2023
+1. Introduction about the Act 12 of 2003
 2. Why competition policy is important?
 3. Object and Scope of Competition Law
 
 
 ### Introduction
-Enforced: Jan 13, 2023
+Enforced: Jan 13, 2003
 
 MRTP Act, 1969 repealed under advise of the Raghavan Committee \
 Act 12 of 2003 enacted to address failure of the MRTP Act, 1969

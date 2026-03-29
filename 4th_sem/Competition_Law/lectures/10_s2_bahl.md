@@ -1,15 +1,20 @@
 ## Act 12 of 2003
 
 ### §2(b). agreement
-arrangement (written) \
-or understanding (implied) \
-or action in concert (tacit)
+§2(b). agreement (differs from Act 9 of 1872) \
+arrangement (express), understanding (implied) or action (tacit) \
+such as to bring under ambit unlawful silent agreements
+1. whether or not: formal or in writing
+2. whether or not: intended to be enforceable
 
-eg. published in newspaper/ social-media
+~case law: of ambassador from Britain to Sri Lanka
 
-1. such arrangement may be written or formal
+1976, **Delhi Automobile Pvt Ltd Re.** \
+distributor published agreement made with Manufacturer \
+MRTP Commission: even if by action, is an agreement
 
-2. intention of legal enforceability not relevant
+**Re. Aluminium Phosphite Tablet Manufacturer**, 2012 \
+CCI: agreement not restricted to formal or in writing
 
 CCI not limited to probing to written or implied \
 can act on effects as well, via concerted actions \

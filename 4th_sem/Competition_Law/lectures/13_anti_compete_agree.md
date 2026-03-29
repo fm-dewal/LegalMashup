@@ -91,4 +91,4 @@ eg. Uber/Ola
 
 Proviso
 1. joint venture - to increase efficiency of \
-production, supply, distribution, storage, acquisition, control of goods, provision of shares
+production, supply, distribution, storage, acquisition, control of goods, provision of services

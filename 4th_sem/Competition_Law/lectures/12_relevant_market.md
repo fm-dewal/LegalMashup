@@ -6,6 +6,7 @@ OPEC, tikaet, jio, cement, urea
 
 §2(b) agreement. arrangement, understanding or concerted action
 
+--------------------------------------------------------------------------------
 - §2(r). relevant market
 - relevant geographical market: §2(s) r/w §19(6)
 - relevant product market: §2(t) r/w §19(7) \
@@ -71,7 +72,7 @@ eg. case of biscoff \
 (adda24 in panditwari dealing with imported chocolates)
 
 
-### §2(t) market comprising al those products and services
+### §2(t) market comprising all those products and services
 1. interchangeable/ substitutable \
 reason of characteristics||prices||intended use or product/ service
 
