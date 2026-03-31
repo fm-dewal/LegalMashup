@@ -25,7 +25,6 @@ These rules focus on the **referral stage**—the moment a judge decides a case 
 2. **Judicial Settlement:** Settlement through a Lok Adalat or a sitting judge.
 3. **Mediation:** A structured negotiation facilitated by a neutral third party.
 
-
 * **Opting Out:** If parties cannot agree on a method, the judge has the discretion to appoint the most suitable one.
 
 #### 2. The Civil Procedure Mediation Rules
@@ -55,9 +54,6 @@ This set of rules is more granular, focusing specifically on the **conduct of me
 The committee’s report effectively bridged the gap between the "Old Law" (litigation-heavy) and the "New Law" (settlement-oriented). It laid the groundwork for the **Mediation Act, 2023**, which has now elevated mediation from a set of court rules to a standalone statutory framework in India.
 
 By integrating the concepts of "party autonomy" with the oversight of the judiciary, the Rao Committee ensured that ADR wasn't just an alternative, but a primary stage of dispute resolution.
-
-**Would you like me to analyze how these rules compare to the specific provisions of the new Mediation Act of 2023?**
----
 
 ### 2. Commercial Disputes & Mandatory Pre-Institution Mediation
 
