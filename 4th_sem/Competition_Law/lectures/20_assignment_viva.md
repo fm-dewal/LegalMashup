@@ -15,7 +15,7 @@ issues
 shift
 - ex-post to ex-ante
 
-google **v.** CCI
+google v. CCI
 - mandatory billing system
 - anti-steering problems
 - bundling

@@ -27,7 +27,7 @@ Examples
     if any difficulty arises in giving effect to the provisions of this Act, the Central Government may be an order publish in the Official Gazette make such provisions not inconsistent with the provisions of this Act as appears to it as necessary or expedient for removing the difficulty. \
     This provision is not objectionable.
 
-Jaland Trading Company **v.** Mill Majdoor Sabha \
+Jaland Trading Company v. Mill Majdoor Sabha \
 The Supreme Court was called upon to decide the legality of such a clause \
 §37(1) of The Payment of Bonus Act, 1965 empowered the Central Government to make such orders not inconsistent with the purposes of the Act as might be necessary or expedient for the removal of any doubts or difficulties. \
 3:2 judgment \
@@ -38,7 +38,7 @@ held ultra-vires \
 ground level exercise of power needs to be with discretion. \
 held intra-vires
 
-Gammon India Ltd. **v.** UoI (1974) \
+Gammon India Ltd. v. UoI (1974) \
 The Supreme Court adopted a liberal approach regarding §34 of Contract Labour (Regulation and Abolition) Act, 1970 \
 held, executive's power of discretion consistent with parent Act, valid
 
@@ -82,6 +82,6 @@ Food Authority to Food Inspector \
 
 Implied conduct to be adjudged by Courts: must be held in doubt
 
-Express Sub Delegation: Central Talkies **v.** Dwarika Prasad \
+Express Sub Delegation: Central Talkies v. Dwarika Prasad \
 The UP Temporary Control of Rent and Eviction Act, 1947 provided that no suit shall be filed for the eviction of tenant without permission of either a District Magistrate or any officer authorized by him to perform the function under the Act. \
 The order granting the permission by the Additional District Magistrate, to whom the powers were delegated, was held valid

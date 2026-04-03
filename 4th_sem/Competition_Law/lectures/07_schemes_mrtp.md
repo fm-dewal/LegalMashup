@@ -120,7 +120,7 @@ perse
 rule of reason
 - vertical agreement: between manufacturer, distributor, retailer, different entity types
 - horizontal agreement: between manufacturers
-- telco **v.** Registrar of RTP, 1977 \
+- telco v. Registrar of RTP, 1977 \
 - Jharkhand, Indica model in demand not supplied \
 - MRTP commission held telco responsible \
 - SC held not responsible because no consumer harm, no monopoly, no restriction

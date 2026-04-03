@@ -18,7 +18,7 @@ God is the source of natural rights and justice \
 held King accountable in certain cases
 
 Case Law: \
-Antick **v.** Carrington \
+Antick v. Carrington \
 King ordered subordinated for search & seizure of a printing press \
 King charged penalty of 300 pounds
 

@@ -14,7 +14,7 @@ patent: visible
 plastic: compression mark, surface deformation \
   eg. wet cement
 
-State of UP **v.** Rambabu Mishra, 1980 \
+State of UP v. Rambabu Mishra, 1980 \
 foot-print/ tyre marks considered expert testimony \
 established presence: does not however prove commission of crime by itself
 

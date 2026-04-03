@@ -15,13 +15,13 @@ Doctrine of Election is to ease societal transactions
 2. in lieu of transfer certain benefit offered to owner (or remote owner)
 - benefit must be conferred to the owner of the property
 - owner includes any person having vested interest or contingent interest \
-Cooper **v.** Cooper
+Cooper v. Cooper
 - Person having revisionary or remote interest \
-Dhanvati **v.** Deviprasad
+Dhanvati v. Deviprasad
 - receiver of benefit may have vested, contingent or remote interest
 
 3. transfer and benefit offered must be part of the same transaction
-- Sardar Mohammed Afzal Khan **v.** Nawab Gulam Qazim \
+- Sardar Mohammed Afzal Khan v. Nawab Gulam Qazim \
 nawab transferred two villages to one of his son (A) \
 after death of nawab, the other son (B) approached by govt to be the ruler \
 A offered 1000 coins to \

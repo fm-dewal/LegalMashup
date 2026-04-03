@@ -25,13 +25,13 @@ eg. vertical agreements, merger
 Adverse Appreciable Effect on Competition \
 generally, penalty is 10%-15% of the average of revenue over preceding 3 years
 
-1. Telco **v.** Registrar of RTP (1977) \
+1. Telco v. Registrar of RTP (1977) \
 Tata Locomotive dealerships demand of Indica car in Jharkhand not met by manufacturer \
 MRTP Commission: rule of per-se, Telco held liable \
 SC: same judgment \
 under current Competition Act: it would be considered AAEC
 
-2. Mahindra & Mahindra **v.** UoI (1979) \
+2. Mahindra & Mahindra v. UoI (1979) \
 Shrikant Tripathi's demand for Mahindra XUV500 denied in Rajasthan \
 advised to purchase the same from Delhi \
 extra expenses would have incurred for transportation, RTO registration and such \
@@ -47,7 +47,7 @@ illustrates the vague definition in the MRTP Act, 1969
 - Prada showcased kholapuri slippers as their creation
 - Indian Tote-bags sold in Malaysia as exotic items without due credit to Indian handicraftsmen
 
-4. Ramakant Kinni **v.** Dr. LH Hiranandani Hospital, Pawai, Mumbai (2014 COMP) \
+4. Ramakant Kinni v. Dr. LH Hiranandani Hospital, Pawai, Mumbai (2014 COMP) \
 exclusive contract between hospital and Cryo Bank for new born's stem cell preservation \
 Patient Mrs. Jain personal contract with Live Stem Cell company obstructed by hospital staff \
 blood has to be collected within 10 min of birth \
@@ -81,7 +81,7 @@ sub-contracting, over-valuation, malicious investments
 #### §3(3)(a). price fixation
 sectors: transport sector
 
-1. Swastik Steeldones Pvt. Ltd **v.** Dumper Owner's Association (COMP 2015) \
+1. Swastik Steeldones Pvt. Ltd v. Dumper Owner's Association (COMP 2015) \
 case of RTP: anti-competitive price fixation \
 7-8 owners made association for sending dumpers to different manufacturers \
 association hiked freight charges almost up to 10-15% and diesel charges by 5% \
@@ -93,4 +93,3 @@ AIMTC: All India Motor Transport Congress, an apex body to regulate transport ac
 assists government bodies as well (to charge prices within transport sector) \
 IMFTRT colluding with AIMTC on increase freight and fuel charges held as price fixation \
 penalised: ₹14cr (10%-15% of 3 year average turnover) \
-

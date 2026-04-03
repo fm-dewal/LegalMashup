@@ -7,19 +7,19 @@ Central Vigilance Act: ~name of authority~
 
 ### 3. Judicial Precedents
 
-1. Maneka Gandhi **v.** UoI, 1978 \
+1. Maneka Gandhi v. UoI, 1978 \
 golden triangle, substantive due process, audi altram partum
 
-2. AK Kraipak **v.** UoI, 1969 \
+2. AK Kraipak v. UoI, 1969 \
 IFS, nemo judex in causa sua, power exercised without self interest
 
-3. L Chandra Kumar **v.** UoI, 1977 \
+3. L Chandra Kumar v. UoI, 1977 \
 @323A, @323B, substitute to supplementary
 
-4. Ridge **v.** Baldwin \
+4. Ridge v. Baldwin \
 against legitimate expectation
 
-5. Vishal Thakur **v.** \
+5. Vishal Thakur v. \
 Directions to UK judicial officer, not to appear for HP judicial exams \
 no such rule, is this arbitrary? \
 

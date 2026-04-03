@@ -74,11 +74,11 @@ ordinance: power of executive to legislate
 Powers of parliament to impeach President and Judges
 
 #### Case Laws
-1. Ram Javaiah **v.** State of Punjab \
+1. Ram Javaiah v. State of Punjab \
 The Supreme Court has held that the Indian Constitution has indeed not recognized the doctrine of separation of power in it's absolute rigidity. \
 But the functions of the different parts or branches of the government have been sufficiently differentiated and consequently it can very well be said that our Constitution does not contemplate assumption by one organ or part of the State of functions that belong to another
 
-2. Indira Gandhi **v.** Raj Narain \
+2. Indira Gandhi v. Raj Narain \
 The Separation of Powers is the basic structure of the constitution \
 every dispute involving the adjudication of legal rights must be left to the decision of the judiciary \
 election of PM cancelled - new amendment: cannot question election of PM/ President \
@@ -88,7 +88,7 @@ similar: NJAC (supremacy of one organ)
 3. Re. Delhi Laws Act case \
 Chief Justice Kania has said that although in The Constitution of India there is no express separation of powers, it is clear that a legislature is created by the constitution and detailed provisions are made to say that under the Constitution the duty to make laws, the duty to exercise its own wisdom, judgment and patriotism in making laws is primarily case on the legislature.
 
-4. State of West Bengal **v.** Committee for Protection of Democratic Rights \
+4. State of West Bengal v. Committee for Protection of Democratic Rights \
 With regards to this concept, the Supreme Court has opined that where an Act made by State Legislature is invalidated by the Courts on the ground that the State Legislature was not competent to enact it, the State Legislature cannot enact a law declaring that the judgment of the Court shall not operate, it can overrule or annul the decision of the Court. \
 But this does not mean that the other legislature which is competent to enact that law cannot enact the law. It can. \
 Similarly, it is open to the legislature to alter the basis of the judgment. While adhering to the Constitutional limitations in such a case, the decision of the Court becomes ineffective in the sense that the basis upon which it is rendered is changed. \

@@ -74,7 +74,7 @@ viii. a co-op society registered under any law relating to co-op socities
 ix. a local authority
 x. every artificial juridical
 
-Reliance Big Entertainment Ltd **v.** Karnataka Film Chamber of Commerce, 2012 \
+Reliance Big Entertainment Ltd v. Karnataka Film Chamber of Commerce, 2012 \
 KFCC: registered under The Karnataka Society Registration Act, ~500 members \
 work of society: production house, marketing, exhibition \
 members not part of any association \
@@ -82,7 +82,7 @@ CCI held: not enterprise - not part of any economic activity, assigned tasks onl
 CCI examined and held that while all the enterprises are person but not all person are enterprise. Only those persons are enterprises who carryout economic activities. KFCC are not engaged in any economic activity on their own. \
 KFCC is a society registered under the Karnataka Societies Registration Act with 500 members and they were asked to engage in production, distribution and exhibition of the film.
 
-Surender Singh **v.** BCCI \
+Surender Singh v. BCCI \
 BCCI: function to promote cricket, claims not part of economic activity \
 DG report: BCCI promotes cricket at all levels \
 CCI: BCCI not a NGO, rather an enterprise - working for profits, exhibits and promotion \

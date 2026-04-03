@@ -1,7 +1,7 @@
 ## Forensic Assessment
 
 Dual Test of admissibility \
-State of HP **v.** Jai Lal & oth \
+State of HP v. Jai Lal & oth \
 qualified expert, principled reasoning
 
 Daubert Standard
@@ -43,7 +43,7 @@ Factors
 3. ACE-V (analysis, comparison, evaluation, verification)
 
 4. Chain of custody: duty of investigation officer and others \
-(Md. Aman **v.** State of Rajasthan)
+(Md. Aman v. State of Rajasthan)
 
 5. consent or order by magistrate
 
@@ -68,7 +68,7 @@ What Courts receive?
 2. RMP (random match probability)
 
 **Supreme Court's 2025 guidelines** \
-Kattavellai @ Devakar **v.** State of Tamil Nadu
+Kattavellai @ Devakar v. State of Tamil Nadu
 
 DNA Analysis: gold standard
 
@@ -94,7 +94,7 @@ In court's opinion, forensic evidence is corroborative, not conclusive \
 Court judges based on facts and not opinions
 
 Supreme Court 2025 guidelines \
-Kattavellai @ Devakar **v.** State of Tamil Nadu
+Kattavellai @ Devakar v. State of Tamil Nadu
 1. proper documentation of chain of custody \
 there should be a formal custody register
 

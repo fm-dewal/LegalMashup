@@ -1,6 +1,6 @@
 ## Doctrine of Election §35
 3. same transaction \
-Sardar Mohammed Afzal Khan **v.** Nawab Gulam Qazim \
+Sardar Mohammed Afzal Khan v. Nawab Gulam Qazim \
 doctrine of election not applicable if second son is seeking from first son \
 and consideration has been accepted
 

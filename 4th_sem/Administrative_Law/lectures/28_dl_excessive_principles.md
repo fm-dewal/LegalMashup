@@ -1,5 +1,5 @@
 Extend => joined with condition \
-conditional legislation: permissible post Jitendra Nath Gupta **v.** Province of Bihar
+conditional legislation: permissible post Jitendra Nath Gupta v. Province of Bihar
 
 ### Re. Delhi Laws case (1951)
 1. §7 delhi laws Act, 1912: extend
@@ -32,7 +32,7 @@ The opinions delivered by the judges in the present case went on to shape the wa
 Essential functions involve laying down the policy of the law and enacting that policy into binding rules of conduct.
 
 ### Excessive Delegation
-Avinder Singh **v.** State of Punjab \
+Avinder Singh v. State of Punjab \
 The founding document of the nation, i.e. Constitution of India has created 3 great instrumentalities and entrusted then with certain basic powers: executive, legislative and judicial system. \
 Abdication of these powers by any organ would amount to do betrayal of the Constitution itself and it is intolerable in law.
 
@@ -62,5 +62,3 @@ Majority focused on 1st principle: not ultra-vires
   2. control of parliament exists, hence not excessive
 
 Minority focused on 2nd principle: legislative policy and guideline missing
-
-

@@ -27,21 +27,21 @@ US Judiciary: legislature and executive empowered by people \
 we the people
 
 legislature already follows delegated legislation and hence cannot be further delegated \
-Field **v.** Clarke
+Field v. Clarke
 
-Panama Refinery Co. **v.** Ryan (**Hot Oil Case**) \
+Panama Refinery Co. v. Ryan (**Hot Oil Case**) \
 power given to President: export-import \
 standards not set \
 delegated legislation refused
 
-Schechter Poultry Corp **v.** US \
+Schechter Poultry Corp v. US \
 §9, §3, NIA Act \
 President given powers to modify/ change stuck down by Supreme Court: ultra vires
 
 however, needs of modern administration, Delegated Legislation became a necessity \
 US Judiciary took a liberal stance
 
-National Broadcasting Company **v.** United States \
+National Broadcasting Company v. United States \
 Communications Act, 1934 \
 federal commission committee: licensing power conferred \
 criteria: in public interest, convenience, necessity \
@@ -50,7 +50,7 @@ US judiciary took liberal view for the first time
 
 ### India
 #### Pre-constitutional
-1. R **v.** Burah \
+1. R v. Burah \
 §9, XII Act, 1869 \
 Lt. Governor empowered to extend Garo Hills jurisdiction through notification in Official Gazette may extend to Khasi, Jantia and Naga \
 murder committed: power of extension challenged \
@@ -61,14 +61,14 @@ struck down: ultra vires \
 Legislature has plenary powers \
 conferring powers to Executive is delegation, not sub-delegation
 
-2. Jitendra Nath Gupta **v.** Province of Bihar \
+2. Jitendra Nath Gupta v. Province of Bihar \
 Bihar Maintenance of Public Order Act, 1948 \
 tenure set for 1 year \
 a provision: if provincial government chooses, may extend for 1 year \
 adjudged ultra-vires by majority: no standard, provincial government cannot exercise such discretion \
 minority Judgement by **Faisal Ali**: only mere extension, not change of law \
 power conferred valid - minority judgment upheld later in \
-Sardar Inder Singh **v.** State of Rajasthan
+Sardar Inder Singh v. State of Rajasthan
 
 #### Post-constitutional
 1. Re. Delhi Laws Act, 1951 \

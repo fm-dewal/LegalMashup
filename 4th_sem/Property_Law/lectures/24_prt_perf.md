@@ -22,7 +22,7 @@ concept: oral permanent lease (99 years)  \
 modifications done, pvt person cancels lease: **not** legal \
 earlier, registration was not necessary
 
-Maddison **v.** Alderson (1883) \
+Maddison v. Alderson (1883) \
 under English Law, position of Doctrine of Part Performance \
 based on Equity maxim \
 "Equity looks on that as done which ought to be done" \
@@ -34,7 +34,7 @@ heirs of A challenge life interest of M \
 life interest of M ceased by Court: no act in furtherance of contract \
 also, past consideration not of value under English Law
 
-Md. Musa **v.** Aghore Kumar Ganguly (PC 1914) \
+Md. Musa v. Aghore Kumar Ganguly (PC 1914) \
 mutual agreement : rajinama : compromise deed \
 not to interfere in each other's property \
 challenged by successors after 40 years \
@@ -44,7 +44,7 @@ parties had constructed property on territory on the back of the unregistered co
 held: although compromise deed not registered, it is a written agreement and person has changed position \
 §53-A is applicable: requirement for registration waived
 
-Arif **v.** Jadunath, 1931 \
+Arif v. Jadunath, 1931 \
 can §53-A supersede the requirement of Registration Act? \
 In this case, PC changed it's opinion and held that Doctrine of Part Performance cannot be applicable in India to override or bypass the express provisions of The Indian Registration Act, 1908 and The Transfer of Property Act, 1882 \
 A had given property on permanent lease to J \
@@ -56,7 +56,7 @@ lease was not registered \
 PC held that the decision of Md. Musa is not applicable in this case as it was only an orbiter and has no authority in India. \
 Therefore, against the express provision of law (registration and transfer of property) it cannot be claimed.
 
-Miya Pir Bux **v.** Sardar Md. Tahir \
+Miya Pir Bux v. Sardar Md. Tahir \
 possession acquired on basis of oral transfer \
 started construction \
 transferee should be allowed benefit of §53-A? \

@@ -85,8 +85,8 @@ Consumer Protection Act, §2(47)
 4. misleading hoarding pricing and ingredients
 
 Case Laws:
-1. Donoghue **v.** Stevenson
-2. HUL **v.** Amul, 2017
+1. Donoghue v. Stevenson
+2. HUL v. Amul, 2017
 
 
 ### 4. Merger and Amalgamation

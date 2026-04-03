@@ -9,7 +9,7 @@ Exceptions
 3. persons employed in managerial capacity
 4. persons employed in administrative capacity and salary gt; ₹18,000/- per month
 
-employee **v.** worker
+employee v. worker
 - worker may be daily waged
 - as per work accomplished
 - all workers are employees

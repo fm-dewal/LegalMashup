@@ -6,7 +6,7 @@ BSA §39: expert opinion, even DNA: why?
 4. opinion on lab reports
 
 
-Periyasami **v.** State, 2012 \
+Periyasami v. State, 2012 \
 person Nagaratna murdered \
 only skeletal remains found \
 age and race determined \

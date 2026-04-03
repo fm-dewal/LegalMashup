@@ -13,7 +13,7 @@
 #### Relinquishment
 giving up of interest or right
 
-President Investment Company **v.** CIT (Commissioner of Income Tax)
+President Investment Company v. CIT (Commissioner of Income Tax)
 
 Part to whom relinquished is not certain \
 Not a transfer
@@ -21,7 +21,7 @@ Not a transfer
 #### Will/ Settlement Deed
 not a transfer
 
-Kirola Venkatamma **v.** K Munuswami & oths.
+Kirola Venkatamma v. K Munuswami & oths.
 
 #### Charge
 liability on a property \
@@ -30,7 +30,7 @@ eg. maintenance claim over a property for a widow
 
 not transferable
 
-Govind **v.** Dwarka Nath \
+Govind v. Dwarka Nath \
 charge not a transfer under §5 of TPA, 1882
 
 ### Present or future transaction
@@ -57,9 +57,9 @@ probability of getting a property in the future through succession \
 | not due           | due (actionable claim)  |
 
 
-Devi Prasad **v.** Lewis
+Devi Prasad v. Lewis
 
-Soloman **v.** Official Assignee
+Soloman v. Official Assignee
 
 gratuity amount not transferable \
 because no guarantee of ownership in future
@@ -84,14 +84,14 @@ in sole, right of easement is not transferable
 
 ### §6(d). restrictive interest
 not transferable
-1. religious office of temple: Nagendra **v.** Rabindra
-2. religious office of muttawali: Walid Ali **v.** Ashraf
+1. religious office of temple: Nagendra v. Rabindra
+2. religious office of muttawali: Walid Ali v. Ashraf
 
 Karcha-e-paandaan (beetle-expenses), at time of Nikah \
 landed property transferred \
 not transferable \
-Altaf Begun **v.** Brij Narayan
+Altaf Begun v. Brij Narayan
 
 Muslim Widow's Right of Retention of Husband's property for unpaid dower \
 not transferable \
-Jabbar Ahmed **v.** Jai Narayan
+Jabbar Ahmed v. Jai Narayan

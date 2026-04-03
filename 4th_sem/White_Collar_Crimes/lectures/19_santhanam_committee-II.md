@@ -1,6 +1,6 @@
 ## The Prevention of Corruption Act, 1988
 
-Manmal **v.** State of West Bengal \
+Manmal v. State of West Bengal \
 Cal HC, 1974: retired public officer cannot be prosecuted under §5 \
 SC, 1977: retire, removal, dismissal does not wipe out the offence. Can be prosecuted
 

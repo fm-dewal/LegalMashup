@@ -44,7 +44,7 @@ Case Laws
 1. cricketer injured in swimming pool of a 5* hotel
 2. fair & lovely
 3. increase-height & wellness products
-4. donoghue **v.** stevenson
+4. donoghue v. stevenson
 
 ## Maurya and Gupta Periods
 - Barter system: price fixation and quality

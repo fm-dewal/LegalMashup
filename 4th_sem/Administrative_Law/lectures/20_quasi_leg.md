@@ -62,16 +62,16 @@ sometimes retrospectively, eg. benami, gratuity
 6. rights and obligations \
 needs Natural Justice (is recommended), however not always necessary \
 at the discretion of Court under Writ jurisdiction as well \
-UoI **v.** Cyramide Ltd
+UoI v. Cyramide Ltd
 
-Baldev Singh **v.** State of HP \
+Baldev Singh v. State of HP \
 Court held that, inclusion of an area covered by gram panchayat within the notified area is administrative in nature as it involves civil consequences. People of the said locality hence must be afforded the opportunity of being heard and principles of natural justice should be complied with before taking such actions \
 details: an area being included under Gram Panchayat \
 SC observed that the action is majorly administrative in nature \
 natural justice demands Audi Alteram Partum \
 hence, in the sphere of administrative \
 
-Essar Steel Ltd. **v.** UoI, 2017
+Essar Steel Ltd. v. UoI, 2017
 1. fixation of price
 2. declaration of a place to be a market yard
 3. imposition of tax
@@ -85,7 +85,7 @@ contention:
 why? depends on case-to-case basis ?
 self: change of nature needs legislature... not simply a matter of administration
 
-Sundajas Kanyalal Bhatija **v.** Collector \
+Sundajas Kanyalal Bhatija v. Collector \
 creation of a municipal corporation... held to be a legislative functions
 
 self: judiciary can exercise greater discretion if function is administrative in nature \

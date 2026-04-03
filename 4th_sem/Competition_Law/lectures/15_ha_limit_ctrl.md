@@ -5,7 +5,7 @@
 1. Transportation Sector
 
 #### 2. Cement Industry
-1. Builder Association of India **v.** Cement Manufacturer Association (2010) \
+1. Builder Association of India v. Cement Manufacturer Association (2010) \
 11 cement manufacturing units form an association \
 increase prices frequently and reduce production \
 In this case, CCI imposed penalty for producing less, fixing pricing, price cartelization and entry barrier, of ₹6316.59CR on the association of 11 cement manufacturers.
@@ -16,7 +16,7 @@ created a bar on pharma industry in Madhya Pradesh \
 created mandate to obtain NOC and letter of intent \
 accused of price fixing
 
-2. Vedant Bioscience **v.**Chemist and Druggist Association, Baroda \
+2. Vedant Bioscience v.Chemist and Druggist Association, Baroda \
 AIOCD (All India Origin Chemist and Druggist): regulates prices across India \
 hikes retailer prices by 20% and distributor (wholesaler) prices by 10% \
 CDA, Baroda: regulating at district level does the same \
@@ -26,7 +26,7 @@ CDA, Baroda, a district-level association, followed the norms of AIOCD \
 CCI concluded that fixing of margin is in the contravention of §3(3)(a)
 
 #### 4. Sugar Industry
-1. Indian Sugar Mill Association **v.** Indian Jute Mill Association (2014) \
+1. Indian Sugar Mill Association v. Indian Jute Mill Association (2014) \
 3 parties on each side \
 legal requirement: sugar to be packed in jute bags by sugar mills \
 3 parties, including Ministry of Textile, dual pricing of Gunny (katta, jute bags) \
@@ -44,12 +44,12 @@ case filed: limitation by law, reduced choice \
 The main allegation was on IJMA and GTA for fixing the price of jute bag, especially which is required by sugar industry under law. CCI imposed penalty on IJMA and GTA
 
 #### 5. Hindi Film production and distribution
-1. FICCI **v.** United Producer...... \
+1. FICCI v. United Producer...... \
 threat to boycott.. demand for 50% revenue
 
 ### §3(3)(b) Limit/ control case laws
 Chemical Industry \
-1. Sara Bhai Chemicals **v.** M.S. (Labour Court Proceedings 1979) \
+1. Sara Bhai Chemicals v. M.S. (Labour Court Proceedings 1979) \
 eMerick: tech agreement for 20 years: related to meds, insecticides, advanced meds, vitamins, etc \
 agreement ceased in 10 years \
 next agreement: not to sell those goods in India, only allowed to export \
@@ -59,7 +59,7 @@ Initial agreement was for 20 years, but after 10 years, parties terminated agree
 ### §3(3)(c). sharing of market
 not always anti-competitive
 
-RRTA **v.** Crampton India and Rallies India, 2003 \
+RRTA v. Crampton India and Rallies India, 2003 \
 retailers of fans \
 manufacturer of fans \
 written agreement to market sharing \

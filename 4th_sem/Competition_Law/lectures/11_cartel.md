@@ -74,7 +74,7 @@ businesses based in one country agree to cartelize the market in other country
 
 #### cases
 
-1. Reliance Jio **v.** Others telecommunication, **2019** \
+1. Reliance Jio v. Others telecommunication, **2019** \
 between 2018 - 2019: Reliance Jio entering market \
 Bharti Airtel, Reliance, Vodafone: being made to reduce prices \
 1st case: accused by jio, on above for forming a cartel \
@@ -85,14 +85,14 @@ Reliance JIO to run his market effectively, RJ not guilty \
 In 2019, Reliance Jio continued to disrupt Indian telecom sector forcing other competitors to lower down tariffs. \
 In this case, Bombay HC held that CCI does not have jurisdiction to decide statutory agreement under telecom sector and this could not be termed a cartelization.
 
-2. Express Industry Council of India **v.** Jet Airways Pvt Ltd & others, **2018** \
+2. Express Industry Council of India v. Jet Airways Pvt Ltd & others, **2018** \
 Jet Airways: cartelization with spice jet and indigo against Indian Airways \
 agreement to increase fuel surcharges, in turn to increase prices
 consumers forced to pay higher prices \
 The commission got to know about Jet Airways, Spice Jet and Indigo increase of fuel surcharge which are contradictory to the Competition Act. \
 CCI punished them with huge fines
 
-3. FICCI Multiplex Association of India **v.** United Producer-Distributor Association and others, **2010** \
+3. FICCI Multiplex Association of India v. United Producer-Distributor Association and others, **2010** \
 UPDA cartel: YashRaj films and other production houses \
 FICCI required to pay 50% profits for receiving hindi films for distribution \
 threat to boycott as well, negotiated to 40% \
@@ -100,7 +100,7 @@ Quota cartelization - decided 2012 \
 In 2009, UPDF demanded 50% revenue share from a multiplex and initiated a boycott refusing to supply new Hindi films. \
 Subsequently the assumption of AAEC was upheld and CCI imposed fine on them.
 
-4. Union of India **v.** Hindustan Development Corporation and others, **1994** \
+4. Union of India v. Hindustan Development Corporation and others, **1994** \
 case: cartel categories discussed, pre Act 12 of 2003 \
 HDC: manufacturer of steel boogies for railways \
 tenders with dual pricing policies \

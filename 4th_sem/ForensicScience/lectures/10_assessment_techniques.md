@@ -10,12 +10,12 @@ verification responsibility of lower courts
 
 Standards \
 - Indian Standard for expert evidence
-1. State of HP **v.** Jai Lal & oths, (1999) \
+1. State of HP v. Jai Lal & oths, (1999) \
 dual test: qualification test, principled reasoning test
 2. other factors
 
 - American: Daubert Standard \
-Daubert **v.** Merrell Dow Pharmaceuticals, 1993 \
+Daubert v. Merrell Dow Pharmaceuticals, 1993 \
 1. whether theory can be or has been tested
 2. whether it has been subjected to peer review
 3. known error rate
@@ -43,12 +43,12 @@ eg. murder by knife, report on ballistics
 - no relation with accused/ complainant \
 eg. psychiatric evaluation of a relative
 
-State of Himachal Pradesh **v.** Jai Lal & oths, 1999 \
+State of Himachal Pradesh v. Jai Lal & oths, 1999 \
 2 fold test to judge admissibility
 1. qualification test of expert for performing analysis/ test
 2. reasoning/ theory used by expert is scientifically proven and relevant
 
-Daubert **v.** Merell Dow Pharmaceuticals, 1993 \
+Daubert v. Merell Dow Pharmaceuticals, 1993 \
 referred in India by Courts, check of 4 scopes
 1. no speculation: justice is about proof, not speculation
 2. peer review: else charge of lack of due diligence on expert
@@ -67,17 +67,17 @@ court/ IO demands CCTV footage - delayed by the owner \
 assumption by court: vested interest in crime \
 Court has powers of adverse inference
 
-Tomaso Bruno **v.** State of UP, 2015 \
+Tomaso Bruno v. State of UP, 2015 \
 regarding adverse inference \
 Court: Hotel's CCTV footage important evidence in crime \
 deliberate denial or delay can make Courts draw adverse inference
 
-Kathi Kalu Oghad **v.** State of Bombay, 1961 \
+Kathi Kalu Oghad v. State of Bombay, 1961 \
 regarding admissibility of fingerprints \
 defence @20(3) \
 SC: not against @20(3) - not self-incrimination - physical evidence - not testimonial evidence
 
-Md. Aman **v.** State of Rajasthan, 1997 \
+Md. Aman v. State of Rajasthan, 1997 \
 regarding chain of custody \
 whole conviction set aside by SC \
 fingerprint on brass (main evidence)

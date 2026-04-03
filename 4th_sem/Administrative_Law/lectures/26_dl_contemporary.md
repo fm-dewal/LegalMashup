@@ -30,7 +30,7 @@ held, parliament to deal all functions whether supreme, essential or ancillary
 ## India
 
 ### pre-constitution
-R **v.** Burah \
+R v. Burah \
 Garo hills not under civil or criminal jurisdiction \
 §9 of Act provisions Lt. Governor with powers to extend Garo hills to Jantia Hills \
 person arrested \

@@ -29,7 +29,7 @@ The modifications made or annulment of the rule will not affect anything previou
 **Clause of non-compliance of laying down** \
 mandatory or directory?
 
-Atlas Cycles industries **v.** State of Haryana \
+Atlas Cycles industries v. State of Haryana \
 The Supreme Court considered this aspect in detail and observed that the use of the word shall is not conclusive or decisive of the matter and the Court has to ascertain the intent of the legislature which is the determining factor. \
 Two considerations according to the Court are relevant
 1. absence of a provision for contingency of a particular provision not being complied with.
@@ -39,7 +39,7 @@ Goods sold for a higher than indicated price, non-compliance by market; also pro
 shall: mandate based on legislative intent
 
 **Laying and Judicial Review** \
-Dal-lchi Karkaria Ltd. **v.** UoI \
+Dal-lchi Karkaria Ltd. v. UoI \
 The Supreme Court considering several decisions observed that the mere fact of laying the notification before the Parliament does not make substantial difference as regards the jurisdiction of Court to pronounce upon its validity.
 
 ### 3. Scrutiny committee

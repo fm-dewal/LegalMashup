@@ -43,7 +43,7 @@ vagueness leads to arbitrariness
 | general norms                 | between parties                           |
 
 Justice Holmes (past/present) \
-Prentis **v.** Atlantic Coastline Ltd. \
+Prentis v. Atlantic Coastline Ltd. \
 Justice Holmes points out the distinction between the legislative and judicial functions in the following \
 According to him, the key factor is the element of time. \
 A rule prescribes future pattern of conduct and created new rights and liabilities, whereas a decision determines rights and liabilities on the basis of present and past facts and declares the pre-exiting rights and duties.

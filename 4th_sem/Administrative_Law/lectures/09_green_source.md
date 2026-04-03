@@ -59,7 +59,7 @@ DPSP \
 1. GoI + Parliament
 2. GoS + Legislature
 3. Local and other authorities
-4. Ajay Hasia **v.** Khalid Mujib, 1981 \
+4. Ajay Hasia v. Khalid Mujib, 1981 \
 6 factors test
 
 `@13`: legisl&administr-ative actions available for judicial review \
@@ -70,7 +70,7 @@ DPSP \
 `@14`: doctrines and principles \
 Rule of law, supremacy, equality, predominance of legal spirit \
 Golden Triangle: `@14, @19, @21` \
-Maneka Gandhi **v.** UoI, 1978
+Maneka Gandhi v. UoI, 1978
 
 `Fundamental Rights`: USA \
 Part III ensures that State guarantees fundamental freedoms and rights to person and citizen \
@@ -114,7 +114,7 @@ RTO: provides licenses
 
 3. L Chandra
 
-4. Bridge **v.** Baldwin
+4. Ridge v. Baldwin
 
 ### Gemini
 #### Maneka Gandhi v. UoI, 1978

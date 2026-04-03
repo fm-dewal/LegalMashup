@@ -5,9 +5,9 @@ Syed Shamsul Huda's: Principles of Law of Crime \
 definition of crime \
 ~ Topic for assignment
 
-crime **v.** offence
+crime v. offence
 
-illegal **v.** unlawful
+illegal v. unlawful
 
 White Collar Crime: part of socio-economic offences \
 crime by authority (under Administrative Law)

@@ -15,8 +15,8 @@ demand substitution, supply substitution
 to determine abuse of dominance §4
 
 Cases:
-1. belaire apartment owner's association **v.** DLF India Ltd (2010)
-2. ashish ahuja **v.** Snapdeal (2010)
+1. belaire apartment owner's association v. DLF India Ltd (2010)
+2. ashish ahuja v. Snapdeal (2010)
 
 ### §2(r). relevant market
 market determined by commissioner
@@ -30,7 +30,7 @@ can be distinguished from conditions prevailing in the neighbouring areas
 
 eg. demand of luxurious apartments in NCR, up until 2010
 
-Belaire Apartment Owner's Association **v.** DLF India Ltd (2010) \
+Belaire Apartment Owner's Association v. DLF India Ltd (2010) \
 DLF launched belaire project - luxurious flats \
 19 floors, 359 flats announced with amenities such as swimming pool, etc \
 upon 1/2 completion, DLF demanded more payment \
@@ -78,7 +78,7 @@ reason of characteristics||prices||intended use or product/ service
 
 2.
 
-Ashish Ahuja **v.** Snapdeal, 2010 \
+Ashish Ahuja v. Snapdeal, 2010 \
 mou between snapdeal and sandisk: only authorized dealers to sell sandisk products \
 complainant: every buyer has right to compare onLine and inStore prices before purchase \
 CCI: not abuse of dominance rather to ensure genuine and brand reliability

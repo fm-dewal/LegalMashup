@@ -240,7 +240,7 @@ Courts control discretion through:
 
 ### United States
 
-Due Process Clauses ensure fairness. Judicial review established in Marbury v. Madison.
+Due Process Clauses ensure fairness. Judicial review established in Malbury v. Madison.
 
 ### Germany
 

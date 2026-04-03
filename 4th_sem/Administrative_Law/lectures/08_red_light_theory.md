@@ -43,7 +43,7 @@ The premise of this concept is that when administrative authority is not regulat
 
 Therefore, it is necessary for Courts to act as vigilant overseers in order to safeguard individual rights and uphold principles of the rule of law.
 
-Malbury **v.** Madison [1803], USA Supreme Court \
+Malbury v. Madison [1803], USA Supreme Court \
 held, that the red light theory exemplifies the judiciary's role in checking other branches of government. \
 This landmark case established the principle of judicial review empowering Courts to strike down laws and executive actions that violate the Constitutions
 

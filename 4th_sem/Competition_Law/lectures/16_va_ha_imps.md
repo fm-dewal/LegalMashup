@@ -54,7 +54,7 @@ types
 
 4. sub-contracting: who agree not to bid
 
-International Cylinder Pvt Ltd **v.** CCI, 2012 \
+International Cylinder Pvt Ltd v. CCI, 2012 \
 suo-moto, then COMPACT: stay refused and penalized \
 IOCL: tender for LPG manufacturing \
 but decided on 50 LPG manufacturers from 25 states \
@@ -63,7 +63,7 @@ appeal COMPACT: stay denied \
 In this case CCI found that an association was formed by the LPG cylinder manufacturers for price fixation \
 COMPACT refused to stay grant and fined penalty ~₹5crore
 
-Coal India Ltd **v.** Gulf Oil Corp Ltd, 2011 \
+Coal India Ltd v. Gulf Oil Corp Ltd, 2011 \
 CIL: advanced explosives for mining \
 e-reverse auction for suppliers of explosives \
 e-bidding boycotted by party with 75% share in Indian market \

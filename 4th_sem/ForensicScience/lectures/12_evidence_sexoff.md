@@ -69,7 +69,7 @@ equivalent to expert opinion, not fact
 4. error rate
 5. **Chain of custody**
 
-Mukesh & oth **v.** Delhi NCT (Nirbhaya case) \
+Mukesh & oth v. Delhi NCT (Nirbhaya case) \
 relied on forensic evidences for conviction \
 appeal on Chain of Custody, evidence tampering \
 not considered, all evidence held up under test of admissibility \

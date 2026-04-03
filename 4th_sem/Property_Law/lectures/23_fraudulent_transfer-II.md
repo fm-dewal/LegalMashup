@@ -16,7 +16,7 @@ must do due diligence (as part of being of good faith)
 
 **para 4**: representative suit
 
-Vinayan **v.** Kaniram \
+Vinayan v. Kaniram \
 person intending to transfer his property while in debt \
 transferee aware of debt owed \
 §53(1) applicable: transfer voidable at option of creditor
@@ -36,7 +36,7 @@ i. transfer was in good faith \
 ii. he was a bona fide purchaser of the property \
 iii. the transfer was not collusive
 
-Karim Daad **v.** Assistant Commissioner \
+Karim Daad v. Assistant Commissioner \
 It was held that if whole transfer is based on fraud and misrepresentation, then no valid title can be transferred to transferee
 
 
@@ -54,8 +54,8 @@ this would prevent the agreement from being void
 An exception: to precedent condition not being fulfilled
 
 Case laws
-1. Maddison **v.** Alderson (1883)
-2. Md. Musa **v.** Aghore Kumar Ganguly (1914)
+1. Maddison v. Alderson (1883)
+2. Md. Musa v. Aghore Kumar Ganguly (1914)
 
 similar to doctrine of Pith and Substance in the broad sense \
 marm aur saar ka siddhaant

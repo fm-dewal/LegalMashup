@@ -12,7 +12,7 @@ events not affecting nature of interest (vested or contingent)
 3. direction of accumulation §17
 4. conditional limitation
 
-Rajesh Kanta Roy **v.** Shanti Devi \
+Rajesh Kanta Roy v. Shanti Devi \
 held, where deed is silent about nature of interest then it would be deemed to be considered as vested interest.
 
 Lal Chand **vs** Baldev \

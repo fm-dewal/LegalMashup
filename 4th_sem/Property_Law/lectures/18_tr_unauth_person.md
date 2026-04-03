@@ -42,7 +42,7 @@ Basic Object of §41: to ensure and protect interest of transferee
 
 property gifted by ostensible owner not valid
 
-Jaya Dayal Poddar **v.** Bibi Hazara \
+Jaya Dayal Poddar v. Bibi Hazara \
 test to validate transfer of property ostensible owner
 1. to whom price was paid
 2. who had possession of the property
@@ -52,7 +52,7 @@ test to validate transfer of property ostensible owner
 6. custody of the title deeds
 
 person's conduct in collecting rent and managing an estate of the landlord does not empower him to transfer the land as the landlord's agent \
-Balai Chandra Mondal **v.** Indureka Devi, AIR 1973 SC
+Balai Chandra Mondal v. Indureka Devi, AIR 1973 SC
 
 ### §43. estoppel
 eg. A transfers property to B before effect of inheritance \
@@ -66,6 +66,6 @@ essentials
 5. immovable property
 6. transferee acted in good faith
 
-Jumma Masjid Mercara **v.** Kodi Maniandra Devi \
+Jumma Masjid Mercara v. Kodi Maniandra Devi \
 grandsons sold to predecessor of Kodi before accepting money from masjid \
 property transfer held valid for Kodi

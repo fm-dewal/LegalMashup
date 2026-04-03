@@ -40,7 +40,7 @@ Essential Commodities Act, 1955 was made applicable to certain specified commodi
 
 The Transfer of Property Act, 1882 was made applicable to the whole of India except certain areas bu the government was authorized to apply the provisions of the Act to those areas also.
 
-Md. Ali **v.** UoI (1964) \
+Md. Ali v. UoI (1964) \
 The Supreme Court held the §1(3)(b) of the Employees Provident Fund Act valid.
 
 ##### (b) exclusion
@@ -89,7 +89,7 @@ Bar Council Rules, 1975 formulated by the Executive
 - no appearance without junior advocate
 - no fees
 
-Hari Shankar Bagla **v.** State of MP, 1954 \
+Hari Shankar Bagla v. State of MP, 1954 \
 §3(1, 6) of Essential Supplied (Temporary Powers) Act, 1946 \
 was questioned on grounds of excessive delegation \
 here §3 is the example of skeleton legislation as the provision gives the power to executive to make order to fill in the details. \

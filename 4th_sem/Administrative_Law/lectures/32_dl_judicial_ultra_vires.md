@@ -56,13 +56,13 @@ eg. publish in gujrati in a gujrati newspaper
 directory: giving directions, may be omitted \
 unless causes miscarriage of justice, will be held ultra-vires
 
-#### State of Maharashtra **v.** MH George \
+#### State of Maharashtra v. MH George \
 A notification dated November 8, 1962 was published in the gazette of India on Nov 24, 1962 prohibiting import of Gold in India except on certain conditions. \
 The responded left Zurich on November 27th carrying gold with him and was arrested in Bombay on November 28th. \
 He pleaded his ignorance of the notification \
 The contention of the Supreme Court held that the notification had been published and made known in India and the ignorance pleaded by the responded was wholly irrelevant.
 
-#### Govindlal Chagganlal Patel **v.** Agricultural Produce Market Community \
+#### Govindlal Chagganlal Patel v. Agricultural Produce Market Community \
 The notification was issued under the parent Act: Gujrat Agricultural Produce Market Act, 1964 \
 and was required to be published in Gujrati newspaper circulated in that area. \
 The Supreme Court held that the requirement of publication in Gujrati was mandatory and as the same was not complied with, the notification was invalid.

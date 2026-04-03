@@ -38,7 +38,7 @@ intelligible differential and rational nexus
 #### Predominance of Legal Spirit
 not applied in India: Judge made laws
 
-Habeas Corpus Case: ADM Jabalpur **v.** Shivkant Shukla, 1976 \
+Habeas Corpus Case: ADM Jabalpur v. Shivkant Shukla, 1976 \
 at the time of emergency imposed on \
 June 25th: @19 suspended, all 7 freedoms curtailed \
 June 27th: presidential orders, @14, @21, @22 suspended \

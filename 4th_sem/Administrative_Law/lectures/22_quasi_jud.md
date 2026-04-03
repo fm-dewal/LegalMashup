@@ -70,7 +70,7 @@ other measures: student body, ombudsman (eg. RBI)
 12. registration of a political party by election commission
 
 
-#### Duty to act Judicially: R **v.** Electricity Commissioner
+#### Duty to act Judicially: R v. Electricity Commissioner
 Justice Atkins: excess power to executive to be controlled \
 only a section of the deciding powers given to affect rights and liabilities \
 natural justice, fair hearing, reasoned decision \
@@ -78,7 +78,7 @@ Lord Atkins says that whenever any body of persons having a legal authority to d
 In India, however, Constitution is supreme... \
 hence, writs instead of King's Bench division
 
-#### AK Kraipak **v.** UoI
+#### AK Kraipak v. UoI
 selection committee member also the candidate \
 administrative or quasi-judicial function? \
 against Natural Justice? \
@@ -96,9 +96,9 @@ Regard must be given to the following when deciding whether a power is quasi-jud
 5. The manner in which that power is expected to be exercised \
     modus-operandi
 
-#### Indian National Congress **v.** Institute of Social Welfare
+#### Indian National Congress v. Institute of Social Welfare
 **The** SC again outlined the characteristics of a Quasi-Judicial function in \
-Indian National Congress **v.** Institute of Social Welfare \
+Indian National Congress v. Institute of Social Welfare \
 when a political party has to go to an Election Commission for registration: quasi-judicial \
 In this instance the issue was, is the election commission's role in registering political parties administrative or quasi-judicial? \
 The Court held that the following conditions must be met for statutory authorities action to qualify as a quasi-judicial act.
