@@ -1,4 +1,4 @@
-### Limitation of Administrative Delegation
+### Limitation of Administrative Discrétion 
 Administrative Delegation
 1. edward coke: legal options: right or wrong, substance or shadow
 2. sources: by legislature through delegated legislation
@@ -8,7 +8,7 @@ Administrative Delegation
 4. scope: limited by legislative intent
 5. expectation of application of mind
 
-Need of Administrative Delegation
+Need of Administrative Discretion 
 1. unique situation, eg. covid-19
 2. expertise
 3. equity
@@ -24,7 +24,7 @@ Judicial Review
 
 
 ### Grounds for Judicial Review
-as viewed under Limitations of Administrative Delegation
+as viewed under Limitations of Administrative Discretion
 
 #### 1. mala fide, bad intention
   - signifies animosity, ranjish
