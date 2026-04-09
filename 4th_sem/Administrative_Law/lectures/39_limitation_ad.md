@@ -1,5 +1,5 @@
 ### Limitation of Administrative Discrétion 
-Administrative Delegation
+Administrative Discretion
 1. edward coke: legal options: right or wrong, substance or shadow
 2. sources: by legislature through delegated legislation
 3. power to administrative authority: unlimited
@@ -8,7 +8,7 @@ Administrative Delegation
 4. scope: limited by legislative intent
 5. expectation of application of mind
 
-Need of Administrative Discretion 
+Need of Administrative Discretion
 1. unique situation, eg. covid-19
 2. expertise
 3. equity
@@ -16,7 +16,7 @@ Need of Administrative Discretion
 
 if abuse of power, absentia of mind, excess power exercised \
 Judicial Review
-1. of administrative delegation
+1. of administrative discretion
 2. legislature
 3. executive orders
 4. judicial orders
