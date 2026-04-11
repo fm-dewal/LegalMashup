@@ -34,7 +34,7 @@ Hence unless the Court comes to the conclusion that the decision maker has not u
 
 A perverse finding is based on no evidence. In other words it is a finding which on the basis of material available can never by recorded by a reasonable and prudent man.
 
-#### 7. Collateral purpose/ improper objct
+#### 7. Collateral purpose/ improper object
 
 Bangalore Medical Trust v. Muddappa
 - land being acquired for public park later given out for a private nursing home
