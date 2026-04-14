@@ -13,7 +13,7 @@ golden triangle, substantive due process, audi altram partum
 2. AK Kraipak v. UoI, 1969 \
 IFS, nemo judex in causa sua, power exercised without self interest
 
-3. L Chandra Kumar v. UoI, 1977 \
+3. L Chandra Kumar v. UoI, 1997 \
 @323A, @323B, substitute to supplementary
 
 4. Ridge v. Baldwin \

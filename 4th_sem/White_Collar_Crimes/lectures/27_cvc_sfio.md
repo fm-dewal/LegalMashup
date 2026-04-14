@@ -118,5 +118,5 @@ Process of SFIO
 
 ## Homework ~~
 1. read CVC Act
-2. printout of Commission of Enquiry Act (9 sections)
+2. printout of Commission of Inquiry Act (9 sections)
 3. how enquiry is conducted in any department

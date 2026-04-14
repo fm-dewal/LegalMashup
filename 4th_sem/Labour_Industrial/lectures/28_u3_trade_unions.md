@@ -4,9 +4,8 @@ IR Code, 2020 Ch III Trade Unions §5 to §27
 earlier, Trade Union Act, 1926 \
 Trade Unions registered under 1926 Act
 
-now, trade unions registered under IR Code, 2020
-
-### §9. registration of trade union and cancellation thereof
+now, trade unions registered under IR Code, 2020 \
+§9. registration of trade union and cancellation thereof
 AITA: Regd. All India Teacher's Association \
 NRMU: Northern Railways Men's Union \
 Worker's Union
