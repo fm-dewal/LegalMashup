@@ -191,7 +191,7 @@ Facts of the Case
 
 Legal Significance
 1. Definition of Public Servant
-  - The Court confirmed that a Chief Minister and an MLA perform public duties and are "Public Servants" under Section 2(c) of the Precention of Corruption Act, 1988.
+  - The Court confirmed that a Chief Minister and an MLA perform public duties and are "Public Servants" under Section 2(c) of the Prevention of Corruption Act, 1988.
 
 2. The Sanctioning Authority
   - This is the most "muggable" part of the case:
@@ -564,3 +564,47 @@ In India, there is a recurring battle over "Arbitrability." Big companies often 
 The Shin-Etsu principle is often used to argue that unless an agreement is "demonstrably" void under competition law, the court should respect the arbitration clause. However, later cases (like Ayyasamy and Vidya Drolia) have carved out "Competition Law" as a "non-arbitrable" subject because it involves the "public interest," which only the CCI can protect.
 
 Since we've moved from pure competition to the jurisdictional power of the CCI vs. Courts/Arbitrators, would you like to look at Vidya Drolia v. Durga Trading Corp (2021), which finally settled which disputes can be arbitrated and which must go to a specialized regulator?
+
+## Surinder Singh v. Board of Control for Cricket in India, [2013]113CLA579(CCI)
+
+This is the definitive case that brought sports administration in India under the scanner of competition law. It proved that even if you are a "non-profit" sports body, you cannot act like a monopolist in the commercial market.
+
+### Case Facts
+The informant, Surinder Singh Mann, challenged the Board of Control for Cricket in India (BCCI) over its conduct regarding the Indian Premier League (IPL).
+
+The Monopoly Clause: The BCCI had entered into a "Media Rights Agreement" with broadcasters. Clause 11.3 of this agreement stated that the BCCI would not "organize, sanction, recognize, or support" any other professional domestic T20 cricket league for a period of 10 years.
+
+The Allegation: It was argued that this clause effectively killed any potential competition for the IPL. By using its power as the "regulator" of cricket to protect its "commercial" interest in the IPL, the BCCI was abusing its dominant position.
+
+BCCI's Defense: They argued they were a "society" promoting sports, not an "enterprise" engaged in business. They claimed the restriction was necessary to maintain the "sanctity" and "schedule" of Indian cricket.
+
+### Memorable Summary
+Think of this as the "Referees Can't Own the Teams" case. Imagine if the referee of a football match also owned one of the teams and used his whistle to make sure no other teams were allowed to play in the stadium.
+
+The CCI essentially told the BCCI: "You wear two hats. One is the 'Regulator' hat (governing the game), and the other is the 'Commercial' hat (selling IPL tickets/rights). You cannot use your Regulator hat to bulldoze everyone else out of the stadium so your Commercial hat makes all the money."
+
+### Key Takeaways & Legal Principles
+The CCI’s ruling (which was later upheld with some modifications to the penalty) established several critical points:
+
+1. Sports Bodies are "Enterprises"
+The most significant takeaway is that under Section 2(h) of the Competition Act, the BCCI is an "Enterprise." Even if it is a non-profit society, because it engages in commercial activities (selling media rights, tickets, and sponsorships), it must follow the same rules as any corporation.
+
+2. Market Definition
+The CCI defined the relevant market as the "Market for Organization of Professional Domestic T20 Cricket Leagues in India." By defining it this narrowly, it was undeniable that the BCCI held 100% market share and was therefore "Dominant."
+
+3. Abuse of Dominance (Section 4)
+The CCI found that Clause 11.3 was:
+
+Denial of Market Access: It prevented any other entrepreneur from starting a cricket league.
+
+Limiting/Restricting Services: It restricted the number of leagues available to viewers and players.
+
+Conflict of Interest: Using regulatory power to protect commercial interests is a "per se" abuse.
+
+4. The Penalty
+The CCI imposed a penalty of ₹52.24 Crore (which was 6% of the BCCI’s average turnover from the previous three years). It also ordered the BCCI to delete the restrictive clause from its agreements.
+
+### Why it matters for your studies
+For a law student, this case is the bridge between Administrative Law (how bodies exercise power) and Competition Law (how bodies behave in the market). It shows that "Public Interest" or "Promotion of Sport" is not a valid excuse to create a commercial monopoly.
+
+Follow-up Question: This case shares a lot of DNA with the European Super League controversy in football. Would you like to see how international courts handled similar "closed-league" attempts by UEFA and FIFA?
