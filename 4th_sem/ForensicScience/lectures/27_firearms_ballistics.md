@@ -93,10 +93,10 @@ branch of science that deals with motion, behavior and effect of projective (bom
   - trajectory, spin
 
 3. terminal ballistics
-
-4. wound ballistics
   - impact after hit by bullet
   - determination of force, pressure, penetration
+
+4. wound ballistics
 
 ### Importance
 1. determination of weapon used

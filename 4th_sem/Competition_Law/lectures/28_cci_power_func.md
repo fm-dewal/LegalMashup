@@ -18,6 +18,8 @@ powers and functions of CCI:
 - §26, §27
 - §29, §29-A
 - §31
+- §33
+- §36
 
 ## §18. duties and functions of CCI
 1. to eliminate practices having adverse effect
