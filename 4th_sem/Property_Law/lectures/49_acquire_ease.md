@@ -55,3 +55,5 @@ nothing is an interruption unless where cessation of enjoyment by reason of an o
 
 ### Exp III.
 suspension of enjoyment by mutual agreement is not an interruption
+
+~ continued in next lecture as well
