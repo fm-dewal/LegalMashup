@@ -156,7 +156,7 @@ Devised a three-tier syllabus for various ranks of the police personnel ranging 
 || 1978 | MH Hoskot v. State of Maharashtra |
 |>> 1981_1_scc_627_635| 1981 | Khatri v. State of Bihar |
 || AIR 2018 SC 1498 | Subhash Kashinath Mahajan v. State of Maharashtra |
-|| 1981 | Center for Legal Research v. State of Kerala | (why leak pan card number in judgement?)
+|| 1981 | Center for Legal Research v. State of Kerala | (why leak pan card number in judgment?)
 || 1981 | Gopalanchari v. State of Kerala |
 || <b>PLEA BARGAINING UNCONSTITUTIONAL |
 | >> 1999_8_scc_638_644 | 2000 | State of UP v. Chandrika |

@@ -255,7 +255,7 @@ AIR 1949 Bom 215
 12. sound mind for the purposes of contracting
   (a) at the time when he makes it he is capable of
       i  understanding it
-      ii forming a rational judgement
+      ii forming a rational judgment
     as to its effect upon his interests
   (b) may make a contract when he is of sound mind,
     even if he is usually of unsound mind
@@ -268,7 +268,7 @@ AIR 1949 Bom 215
   (b) A sane man, who is delirious from fever, or
     who is so drunk that he cannot understand the
     terms of a contract, or form a rational
-    judgement as to its effect on his interests,
+    judgment as to its effect on his interests,
     cannot contract whilst such delirium or
     drunkenness lasts
 

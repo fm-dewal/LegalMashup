@@ -86,7 +86,7 @@ The decisions of the International Court of Justice are binding upon the parties
 
 Article 49 of the UN Charter provides that each member of the UN undertakes to comply with the decision of the ICJ.
 
-It further provides that if any party to a case failes to perform the obligations incumbent upon it under a judgment rendered by the Court, the other party may have recourse to the Security Council, which may, if it deems necessary, make recommendations or decide upon measures to be taken to give effect to the judgement.
+It further provides that if any party to a case failes to perform the obligations incumbent upon it under a judgment rendered by the Court, the other party may have recourse to the Security Council, which may, if it deems necessary, make recommendations or decide upon measures to be taken to give effect to the judgment.
 
 One of the main reasons for the difference between theory and reality in International Law is the concept of sovereignty. Each State is sovereign and equal in the eye of the law. There is no power over and above the State.
 

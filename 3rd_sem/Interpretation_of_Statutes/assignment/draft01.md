@@ -171,7 +171,7 @@ The Supreme Court gave a narrow, literal meaning to the phrase "procedure establ
 3. Supreme Court applied the Golden Rule to read “all” as “only such of the candidates as were affected.”
 
 ### Re: Vinay Chandra Mishra, (1955) 2 SCC 584
-In the case of criminal contempt of Court, the Supreme Court judgement imbibed that the Rule of Law reigns supreme and not the Rule of Man. The Court held that, Power under CoI.129 is not subject to the Advocates Act, 1961 and the Constitutional power to do complete justice in a matter could no be limited by ordinary Acts. The Court interpreted that the apology letter not a "free and frank admission of the misdemeanor" but was "couched in a sophisticated and garbed language exhibiting more an attempt to justify his conduct"
+In the case of criminal contempt of Court, the Supreme Court judgment imbibed that the Rule of Law reigns supreme and not the Rule of Man. The Court held that, Power under CoI.129 is not subject to the Advocates Act, 1961 and the Constitutional power to do complete justice in a matter could no be limited by ordinary Acts. The Court interpreted that the apology letter not a "free and frank admission of the misdemeanor" but was "couched in a sophisticated and garbed language exhibiting more an attempt to justify his conduct"
 
 ### Adler v. George [1964] 2 QB 7
 1. The Official Secrets Act made it an offence to obstruct Her Majesty’s Forces “in the vicinity of” a prohibited place.
@@ -183,7 +183,7 @@ In the case of criminal contempt of Court, the Supreme Court judgement imbibed t
 related: whatsapp message not proper form of delivery of summons
   court proceedings - summons under Civil Procedure Code - to person - delivered by-hand
 Case: Land issue - summon sent/ not sent - Qaisar Jehan Begum not knowing of proceeding
-- judgement passed - lekhpal informs of land transferred
+- judgment passed - lekhpal informs of land transferred
 Qaisar Jehan Begum goes to Court
 - judge had written: issue summons
 - no merely writing enough - delivery and information of delivery by Court

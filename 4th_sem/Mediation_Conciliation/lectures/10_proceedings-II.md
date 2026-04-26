@@ -16,7 +16,7 @@ beyond that, additional fees has to be paid
 - MSA authenticated bt mediator shall be final and binding
 - MSA may be challenged under §28 of Act 32 of 2023
 - enforcement shall be done as given under the rules of CPC1908, \
-like a judgement or decree
+like a judgment or decree
 
 ## Challenge to Mediated Settlement Agreement (§28)
 - by filing an application before Court|Tribunal of competent jurisdiction

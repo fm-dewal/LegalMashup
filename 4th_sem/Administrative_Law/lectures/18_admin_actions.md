@@ -67,7 +67,7 @@ However, writs are applicable differently \
 purely executive
 
 2. A specific factory in accused of releasing untreated waste. The Pollution Control Board issues a show-cause notice, holds a heading, examines evidence and finally cancels the factory's license \
-Quasi-judicial: trial, evidence, judgement: rights and liabilities affected
+Quasi-judicial: trial, evidence, judgment: rights and liabilities affected
 
 3. The ministry of environment issues a rule under Environment Protection Act, 1986 stating that industries must install air filters of minimum X efficiency for 2026 \
 Quasi-Legislative (rule making)

@@ -43,7 +43,7 @@ As per CPC, urgent interim relief can be granted under
 - Order XXXIX rule 1 and rule 2
 - temporary injunctions
 
-In the case of arrest before judgement
+In the case of arrest before judgment
 - Order XXXVIII Rule 1
 
 and attachment before judgment under

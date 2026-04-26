@@ -30,7 +30,7 @@ forensic report
 trial court, HC: death penalty to husband, murder by poison
 
 SC: acquittal on grounds of poor evidence, laid down 5 criterion for admissibility of circumstantial/ corroborative evidence
-- no judgement merely on the basis of circumstantial evidences
+- no judgment merely on the basis of circumstantial evidences
 1. circumstances from which the conclusion of guilt is to be drawn must be fully established
 
 2. facts established should be consistent with the hypothesis of the guilt of the accused

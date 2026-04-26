@@ -55,7 +55,7 @@ Fali S. Nariman, Seekri
 
 Case Study: Hussainara Khatoon v. UoI: Air India case study
 
-evolution of judgements from P&H High Court on HMA, §9
+evolution of judgments from P&H High Court on HMA, §9
 1. duty to maintain home
 2. weekend marriage
 3. place of residence

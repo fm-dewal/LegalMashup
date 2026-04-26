@@ -272,7 +272,7 @@ Act XII of 1891, sec. 2 and Sch. II, Pt.I substitution 'composition' for 'compen
 
 
 #### §74: Compensation for breach of contract where penalty is stipulated for
-The four illustrations added by Act VI of 1899 provide for the law on stipulation by way of penalty which allows for increased interest, amount payable or quantity deliverable from the date of default under the judgement of the Courts. As an explanation of stipulated penalty, illustration (f) provides that mere change in terms on mode of payment due to default does not effect enforceability of the contract.
+The four illustrations added by Act VI of 1899 provide for the law on stipulation by way of penalty which allows for increased interest, amount payable or quantity deliverable from the date of default under the judgment of the Courts. As an explanation of stipulated penalty, illustration (f) provides that mere change in terms on mode of payment due to default does not effect enforceability of the contract.
 
 
 

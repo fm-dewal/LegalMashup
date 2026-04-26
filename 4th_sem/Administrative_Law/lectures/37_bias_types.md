@@ -57,7 +57,7 @@ The Court held the proceeding were not vitiated as the secretary was part of the
 emotionally attachment to issue at hand
 
 #### 4. Judicial obstinacy (dheet)
-trial Court - judgement \
+trial Court - judgment \
 appeal to district court: reversed judgment \
 trial Court judge: ignores reversal by district Court \
 even if by HC, SC \
@@ -80,7 +80,7 @@ The appeal was allowed and certain reliefs were granted. \
 The State approached SC, allowing the appeal and setting aside the order.
 
 The SC described the case as new form of biasness (judicial obstinacy) \
-It said that if a judgement of a judge is set aside by a superior court, the judge must submit to that judgment. He cannot rewrite overruled judgment in the same or collateral proceedings. The judgment of the higher courts bind not only to the parties to the proceedings but also to the judge who had rendered the judgment.
+It said that if a judgment of a judge is set aside by a superior court, the judge must submit to that judgment. He cannot rewrite overruled judgment in the same or collateral proceedings. The judgment of the higher courts bind not only to the parties to the proceedings but also to the judge who had rendered the judgment.
 
 ### 9. Speaking order/ Reasoned Decision
 India and US \
@@ -90,7 +90,7 @@ Elsewhere, reasoned order is part of Audi Alteram Partum
 
 adjudicatory matter: mandate to provide reason
 - whose jurisdiction
-- raison d'etre of judgement
+- raison d'etre of judgment
 - justification of reason
 
 A speaking order provides for

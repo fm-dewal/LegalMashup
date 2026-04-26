@@ -7,12 +7,12 @@ Unit III
 of authority: power to decide \
 handling of emergency|unique: as it thinks fit \
 granted by legislature to administrative authority \
-under defined limits of low on power granted \
+under defined limits of law on power granted \
 remedy from misuse of power by administrative authority: Judicial Review
 - Intelligible differentia
 - rational nexus
 
-Administrative Discretion in India as in administrative law refers to the authority vested in administrative agencies or officials to make decisions within the scope of their delegated powers where the law provides them with flexibility and autonomy to exercise judgement based on the circumstances of individual cases.
+Administrative Discretion in India as in administrative law refers to the authority vested in administrative agencies or officials to make decisions within the scope of their delegated powers where the law provides them with flexibility and autonomy to exercise judgment based on the circumstances of individual cases.
 
 It essentially means that administrative authorities have the power to make choices and decisions in area where the law is either silent or ambiguous.
 
