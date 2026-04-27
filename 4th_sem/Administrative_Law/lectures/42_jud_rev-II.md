@@ -36,9 +36,12 @@ A perverse finding is based on no evidence. In other words it is a finding which
 
 #### 7. Collateral purpose/ improper object
 
-Bangalore Medical Trust v. Muddappa
+#### Bangalore Medical Trust v. Muddappa
 - land being acquired for public park later given out for a private nursing home
-- a piece of land earmarked for a public park was alloted at the instance of the then CM to a private trust for the construction of a nursing home. It was contended that the action was taken in public interest and the local authority would get the income.
+- a piece of land earmarked for a public park was alloted at the instance of the then CM to a private trust for the construction of a nursing home.
+
+It was contended that the action was taken in public interest and the local authority would get the income.
+
 The SC held that the exercise of power was contrary to the purpose for which it was conferred under the statute.
 
 #### 8. Colourable exercise of power

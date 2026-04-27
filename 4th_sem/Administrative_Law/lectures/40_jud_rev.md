@@ -27,7 +27,7 @@ eg. pecuniary jurisdiction
 
 #### Noida Entrepreneurs' Association v. Noida
 A contractor was allocated certain work.
-Thereafter he was awarded additional work more than the original work without inviting fresh tenders and without following the prescribed procedure under the garp of extension of contract.
+Thereafter he was awarded additional work more than the original work without inviting fresh tenders and without following the prescribed procedure under the garb of extension of contract.
 
 It was held that no action could have been taken.
 

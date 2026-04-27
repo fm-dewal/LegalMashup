@@ -39,7 +39,7 @@ even a rampant parliament cannot alter the Basic Structure of the Constitution
   - held null and void
 
 
-### subject matter of Judicial Review: Justice Quadri
+### subject matter of Judicial Review: Justice Qadri
 - legislative
 - administrative
 - judicial decisions

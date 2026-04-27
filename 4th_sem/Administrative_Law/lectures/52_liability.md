@@ -38,7 +38,7 @@ The owner of the cane farm and government entered into an agreement for supply o
 
 there was not formal contract signed between them
 
-prima-face a simple agreement is not enforceable
+prima-facie a simple agreement is not enforceable
 
 #### Principles followed
 1. reasonableness
@@ -56,7 +56,7 @@ prima-face a simple agreement is not enforceable
 
 4. exemption from arrest and personal appearance
 
-5. execution of decree .... ???
+5. execution of decree issued by the court
 
 ### Tortious Liability
 
