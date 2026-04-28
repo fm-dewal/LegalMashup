@@ -39,8 +39,10 @@
     - (b) injury to servient owner so slight that no reasonable person would complain
     - easement is from necessity
 - Sardar Sahib v. Ralla Ram (Radha Ram)
-  - the petitioner, easement on right to window, location of window changed
-  - check maadi ~
+  - the petitioner, easement on right to window,
+  - earlier, at 19ft, 4ft x 2ft window
+  - now, at 116 ft, 25ft x 46ft window
+  - easement held extinct
 
 **§44**. on permanent alteration of servient heritage by superior forces
   - dominant owner can no longer enjoy
@@ -81,6 +83,12 @@
 ... single easement ...
 
 **§48**. by extinction of accessory right
+  - [day 52]
+  - when easement is extinct, any easementary right to accessory thereof is also extinct
+  - Illustration
+    - easementary right to draw water
+    - ceases due to §47: unutilized for 20 years
+    - easementary right to path to the well extinct
 
 **§49**. by suspension of easement
 
