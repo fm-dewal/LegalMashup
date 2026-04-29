@@ -18,7 +18,7 @@ Natural Justice: (move from ici)
 4. bure ka fal bura                                 - ex turpi causa non oritor action
 5. ant bhala to sab bhala                           - Commodum ex injuria so memo labere debet
 6. thhannn thhannn gopal                            - Nemo dat quod non habet
-7. jo hona hai hoga                                 - res ipsa loquitar
+7. jo hona hai hoga                                 - res ipsa loquitur
 8. ek baar mai bolo                                 - bonafide non-patitur ut bisi demescigateur
 9. dimaag to kharab nai hua tera                    - actus non facit reum nisi mens sit rea
 10. sach nai chupa sakte                            - res ipsa loquitur
