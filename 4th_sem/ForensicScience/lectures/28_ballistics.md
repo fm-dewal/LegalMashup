@@ -50,7 +50,7 @@ report: by forensic expert to investigation officer to Court
   - max wear-tear
   - heavy fouling around wound
   - burning of hair
-  - power residue confirms contact/ close range
+  - powder residue confirms contact/ close range
   - star-shape wound
   - body part unrecognizable
   - not a complete burn of residue

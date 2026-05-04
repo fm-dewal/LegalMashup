@@ -1,11 +1,11 @@
 ## Questioned Document
 
 ### State of Maharashtra v. Praful B. Desai (2003)
-- use of video conferencing ro record witness testimony in criminal trials
+- use of video conferencing to record witness testimony in criminal trials
 - surgery to remove cancer resulted in death
 - American Dr. Greene has opined condition inoperable
 - accusation: operation was needless, negligence caused death
-- evidence: oral and documentary under §3 of IEA includes electronic
+- evidence: oral and documentary under §3 of IEA includes electronic testimony
 
 Forensic Document Examination Precedent
 1. **State v. SJ Choudhary**, 1974
@@ -43,7 +43,7 @@ further,
 
 case centers on evidentiary examination of critical documents \
 
-document: used to establish 'subjectiv satisfaction" of the detaining authority
+document: used to establish 'subjective satisfaction" of the detaining authority
 
 Ex. R/1: a seizure memo
 - bore signatures of both petitioners

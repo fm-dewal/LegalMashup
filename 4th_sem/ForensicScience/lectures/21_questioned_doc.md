@@ -6,7 +6,7 @@ author unknown, authenticity unknown, is forged?
 2. same author cannot make identical duplicate
 
 **Legislative uses**
-1. Prevention of Corruption Act, 1955
+1. Prevention of Corruption Act, 1988
 2. IPC/ BNS
 3. Negotiable Instruments Act
 

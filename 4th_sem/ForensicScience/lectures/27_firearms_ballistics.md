@@ -80,7 +80,7 @@ Defined under Arms Act of 1959
 2. sniping: causes minimal skin damage, pieces through the skin with minimal external damage
 
 ## Forensic Ballistics
-branch of science that deals with motion, behavior and effect of projective (bomb, rocket, bullet)
+branch of science that deals with motion, behavior and effect of projectile (bomb, rocket, bullet)
 
 ### Types
 1. Internal Ballistics

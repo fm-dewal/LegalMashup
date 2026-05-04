@@ -58,7 +58,7 @@ cause of accident: tyre burst, malfunction of onboard engineering parts, loss of
 
 legislative provisions: BNS, BSA, MV Act
 
-#### Puttama v. KS Narayan Reddy, 2013
+#### Puttamma v. KS Narayan Reddy, 2013
 Even if pedestrian at mistake, does not eliminate compensation... may vary
 
 pedestrians at highways could cause mass casualty for heavy high speed traffic
