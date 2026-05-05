@@ -11,6 +11,8 @@ Symbols used and their unicodes
 ₹ 20b9
 § 00a7
 
+lectures to pdf: /usr/share/doc/pandoc/README.Debian
+
 Natural Justice: (move from ici)
 1. Latin ke bhoot baaton se nahi maante             - Audi Alteram Partum
 2. Sab apna-apna khol kar rakho, mai sabka dekhungi - Nemo judex in causa sua

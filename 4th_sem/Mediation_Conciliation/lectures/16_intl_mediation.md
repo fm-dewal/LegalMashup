@@ -30,8 +30,8 @@ the mediation proceedings start when one of the parties sends an invitation to m
 ### @7, @10, @11, @12: mediation proceedings and termination
 - the mediation proceedings will be conducted in the manner as agreed upon by the parties
 - if the manner of proceedings failed, then the mediator will conduct mediation as he deems fit
-- keeping in mind that the speedy settlement is done, at any stage of the proceedings, if mediator deems fir, he may make proposals for the settlement of the dispute
-- the mediator must ensure under @10 that the principle of confidentiality if always maintained throughout the proceedings for the implementation or enforcement of settlement agreement
+- keeping in mind that the speedy settlement is done, at any stage of the proceedings, if mediator deems fit, he may make proposals for the settlement of the dispute
+- the mediator must ensure under @10 that the principle of confidentiality is always maintained throughout the proceedings and the implementation or enforcement of settlement agreement
 - @11 bars the introduction of mediation communication as evidences in any arbitral and judicial proceedings
 - the mediator, parties and any 3rd person involved in mediation proceedings shall not give his testimony in any arbitral or judicial proceedings
 - in case such evidence or testimony are provided before the court, that evidence shall be treated as inadmissible

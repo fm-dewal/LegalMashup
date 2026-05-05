@@ -19,7 +19,7 @@ PIMS: rules by CG, mediation procedure, jurisdiction \
 - as per Legal Services Authority Act, 1987
   - DLSA (district legal services authority)
   - SLSA (state legal services authority)
-- civil court under Order VII Rule 11 to reject plaint if no pre-institution mediation report
+- civil court under Order VII Rule 11 clause (d) to reject plaint if no pre-institution mediation report
 
 ### Introduction
 The term commercial dispute is defined under §2(1)(c)
@@ -32,7 +32,7 @@ Commercial dispute means
 - any other kind of commercial dispute as notified by the Central Government
 
 ### §12-A. pre-institution mediation
-by commercial courts amendment Act, 2018, Chapter III was included, i.e. pre-institution mediation and settlement
+by commercial courts amendment Act, 2018, Chapter III-A: pre-institution mediation and settlement was included
 
 In this chapter §12-A(1) gives the rules and exception regarding mediation.
 - **Rule**: it is mandatory under §12-A that the plaintiff should exhaust the remedy of pre-institution mediation in accordance with such a manner and procedure as prescribed by the rules mentioned by the Central Government.
@@ -58,9 +58,10 @@ The exception of urgent relief must be strictly construed.
 
 Plaintiffs cannot bypass mediation on mere assertion of urgency.
 
-If §12-A is not complied with, the Civil Court can reject the plaintiff under
+If §12-A is not complied with, the Civil Court can reject the plaint under
 - Order VII Rule 11
 - reasons or grounds for rejection by Court
+- clause  (d) where the suit appears from the statement in the plaint to be barred by any law;
 
 ### PIMS Rule, 2018
 The commercial court's rule 2018 gives the power to Central Government to make the rules.
