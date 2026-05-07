@@ -9,7 +9,18 @@ Below are the landmark case laws categorized by the legal principles they establ
 These cases established the framework for integrating mediation into the standard civil litigation process.
 
 * **Afcons Infrastructure Ltd. v. Cherian Varkey Construction Co. (P) Ltd. (2010):**
-This is perhaps the most significant case regarding **Section 89 of the CPC**. The Supreme Court clarified the procedure for referring cases to Alternative Dispute Resolution (ADR). It distinguished between cases suitable for mediation (e.g., family disputes, commercial contracts) and those that are not (e.g., criminal offenses, representative suits). It famously held that for ADR, the "consent of parties" is generally required, but the court can refer parties even without consent if it deems it fit for the interest of justice.
+This is perhaps the most significant case regarding **Section 89 of the CPC**. The Supreme Court clarified the procedure for referring cases to Alternative Dispute Resolution (ADR). It distinguished between cases suitable for mediation (e.g., family disputes, commercial contracts) and those that are not (e.g., criminal offenses, representative suits). It famously held that for ADR, the "consent of parties" is generally required, but the court can refer parties even without consent if it deems it fit for the interest of justice.Afcons Infrastructure Ltd. v. Cherian Varkey
+Construction Co. Pvt. Ltd. (2010)
+Facts: A dispute arose between two construction
+companies over contractual obligations. The case was
+referred to ADR under Section 89 of the CPC.
+Issue: Whether Section 89 of the CPC mandates
+mediation for all types of disputes.
+Decision: The Supreme Court clarified that certain
+disputes (like those involving contracts and consumer
+issues) are more suited for mediation. The court
+highlighted the need to encourage ADR mechanisms
+like mediation to reduce court burdens.
 * **Salem Advocate Bar Association v. Union of India (2005):**
 The Supreme Court upheld the constitutional validity of the amendments to Section 89 of the CPC. The court directed the formation of the **Jagannadha Rao Committee** to draft rules for mediation and ADR, which led to the creation of "Civil Procedure-Mediation Rules" now adopted by various High Courts. The **Justice M. Jagannadha Rao Committee** (2003) remains a foundational pillar in the Indian legal landscape, specifically for its role in operationalizing **Section 89 of the Code of Civil Procedure (CPC)**. While Section 89 was reintroduced in 1999 to mandate court-annexed Alternative Dispute Resolution (ADR), it lacked the procedural "how-to" until this committee stepped in.
 
@@ -74,9 +85,25 @@ The Indian judiciary has consistently prioritized mediation in family matters to
 
 * **K. Srinivas Rao v. D.A. Deepa (2013):**
 The Supreme Court mandated that in all matrimonial disputes, particularly those involving Section 498-A of the IPC, the courts must refer parties to mediation at the very first instance. It observed that many such cases arise from "temperamental differences" that can be resolved through dialogue rather than litigation.
+Facts: A husband and wife were embroiled in a bitter
+divorce involving allegations of cruelty under Section
+498A of the IPC.
+Issue: Whether mediation could resolve matrimonial
+disputes and reduce litigation stress.
+Decision: The Supreme Court emphasized mediation
+as an effective tool for resolving matrimonial disputes.
+It directed courts to encourage mediation in family
+matters.
 * **B.S. Krishnamurthy v. B.S. Nagaraj (2011):**
 The Court directed that even in property disputes involving family members, the trial courts should actively encourage mediation as a first step to avoid prolonged bitterness and litigation costs.
-
+Facts: A long-standing family dispute over
+matrimonial issues particularly divorce matters,
+property was brought before the court.
+Issue: Whether mediation could be an effective
+alternative to prolonged litigation in family disputes.
+Decision: The Supreme Court encouraged the parties
+to resolve their issues through mediation, emphasizing
+its potential to preserve relationships and save time.
 ---
 
 ### 4. Principles of Confidentiality & Binding Nature
@@ -88,13 +115,91 @@ The Supreme Court emphasized the **sanctity of confidentiality** in mediation. I
 
 * **Shailesh Dhairyawan v. Mohan Balkrishna Lulla (2016):**
 The Court underscored the binding nature of a mediated settlement agreement. Once a settlement is signed and a decree is passed based on it, it has the same force and effect as any other court decree and cannot be easily challenged unless there is fraud or coercion.
-
+Facts: A dispute arose between family members over
+property, and they reached a settlement through
+mediation. One party later challenged the settlement’s validity.
+Issue: Are mediated settlement agreements legally
+binding and enforceable?
+Decision: The Supreme Court held that mediated
+settlement agreements are enforceable as contracts,
+reinforcing the validity of mediation as a dispute
+resolution tool. The Supreme Court ultimately upheld
+the High Court's decision, affirming that substitute
+arbitrators can be appointed under Section 15(2) of
+ACA 1996 unless the arbitration agreement explicitly
+prohibits such substitution.
 ---
 
 ### 5. Paving the way for the Mediation Act, 2023
 
 * **M.R. Krishna Murthi v. New India Assurance Co. Ltd. (2019):**
 Recognizing the lack of a standalone law for mediation, the Supreme Court highlighted the urgent need for a **comprehensive Indian Mediation Act**. This judicial nudge was a primary catalyst for the enactment of the **Mediation Act, 2023**, which now governs the practice and enforcement of mediated settlements in India.
+FACTS OF THE CASE
+The petitioner, M.R. Krishna Murthi, filed a writ petition
+under Article 32 of the Constitution of India. The petitioner
+sought a writ of mandamus directing insurance companies
+to establish a system for grievance redressal and to adopt
+mediation as an alternative dispute resolution mechanism.
+The case arose in the context of motor vehicle insurance
+disputes, where delays in claim settlement caused hardship
+to policyholders. This case is a landmark in promoting
+mediation as an essential component of the dispute
+resolution system in India, particularly in consumer-
+centric sectors like insurance.
+ISSUES INVOLVED IN THE CASE
+There was a lack of an effective grievance redressal
+mechanism within the insurance industry. Policyholders
+faced significant delays and costs in resolving disputes
+through the formal judicial system. The respondents
+included New India Assurance Co. Ltd. and other insurance
+companies. The Insurance Regulatory and Development
+Authority of India (IRDAI) was also a key stakeholder.
+The question that arose in the given case was (i) whether
+insurance companies should establish a system for
+grievance redressal.
+(ii) Whether mediation should be mandated as an
+alternative dispute resolution mechanism for motor
+insurance disputes.
+DECISION OF THE SUPREME COURT
+The Supreme Court emphasized the importance of
+mediation as an alternative dispute resolution mechanism.
+The Court observed that mediation could significantly
+reduce the pendency of cases in courts and provide quicker
+resolution for policyholders. Further, the Court directed
+the IRDAI to explore the feasibility of institutionalizing
+mediation for resolving insurance disputes. The Court
+stressed the need for a robust grievance redressal
+framework within the insurance industry. It directed
+IRDAI to evaluate and strengthen existing mechanisms
+to ensure policyholders’ grievances are addressed
+effectively. The Court encouraged insurance companies
+and stakeholders to adopt institutional mediation and
+pre-litigation mediation. It pointed out the need for public
+awareness campaigns to educate policyholders about
+alternative dispute resolution options.
+Implications of judgment given in M.R. Krishna
+Murthi v. New India Assurance Co. Ltd The judgment
+was a significant move towards integrating mediation into
+the dispute resolution process for the insurance sector.
+It reinforced the need for alternative dispute resolution
+mechanisms to alleviate the burden on courts.
+1.Following the judgment, the IRDAI and insurance
+companies were prompted to explore frameworks for
+mediation and grievance redressal.
+2.The judgment paved the way for legislative
+reforms, such as the Mediation Act, 2023, which
+institutionalized mediation in civil and commercial
+disputes.
+3.For the Judiciary, it helped reduce the backlog of cases
+by promoting mediation as a viable alternative to
+litigation.
+4.For Policyholders, it provided a roadmap for faster and
+cost-effective resolution of disputes with insurance
+companies. It enhanced the accessibility and efficiency
+of grievance redressal mechanisms.
+5.For the Insurance Industry, it provided a way for the
+adoption of best practices for grievance redressal and
+dispute resolution.
 
 | Key Aspect | Case Law |
 | --- | --- |
@@ -105,3 +210,27 @@ Recognizing the lack of a standalone law for mediation, the Supreme Court highli
 | **Matrimonial Mandate** | *K. Srinivas Rao* |
 
 Would you like me to draft a summary of the **Mediation Act, 2023**, specifically how it codifies these judicial principles for your research?
+
+Ruby Sales v. Bharat Petroleum Corporation Ltd.
+(2010)
+Facts: A contractual dispute arose between Ruby Sales
+and Bharat Petroleum Corporation Limited, leading
+to litigation.
+Issue: Should mediation be promoted in disputes
+involving public sector undertakings?
+Decision: The court directed the parties to explore
+mediation and urged public sector entities to adopt
+ADR mechanisms to resolve disputes efficiently.
+
+
+Vikram Bakshi v. Connaught Plaza Restaurants
+Ltd. (2019)
+Facts: A shareholder dispute between Vikram Bakshi
+and McDonald’s India arose, leading to multiple
+litigations.
+Issue: Could mediation resolve high-profile corporate
+disputes efficiently?
+Decision: The court referred the matter to mediation,
+and the dispute was successfully resolved, showcasing
+the efficacy of mediation in complex commercial
+matters.
