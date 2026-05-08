@@ -21,10 +21,25 @@ disputes (like those involving contracts and consumer
 issues) are more suited for mediation. The court
 highlighted the need to encourage ADR mechanisms
 like mediation to reduce court burdens.
+Resolved significant ambiguities in Section 89\.21 The Court identified a major drafting flaw where the section required the judge to "formulate terms of settlement" before referring the matter to ADR—a task that essentially made the subsequent ADR process redundant and increased the judge's workload.15 The *Afcons* judgment clarified that the court should only identify the suitability of a case for ADR and refer it, leaving the formulation of terms to the ADR neutral.24
+The *Afcons* ruling also categorized cases into those suitable for ADR (such as commercial disputes, family matters, and consumer grievances) and those unsuitable (such as representative suits involving public interest, election disputes, and cases involving serious allegations of fraud or criminal offenses).22 This taxonomy ensures that matters requiring public adjudication remain in the court system, while private disputes are diverted to more efficient forums.
+| Category of Suit | Suitability for ADR (Afcons) | Rationale |
+| :---- | :---- | :---- |
+| **Representative Suits** | Unsuitable | Affects interests of public/non-parties |
+| **Matrimonial/Family** | Highly Suitable | Focus on relationship preservation |
+| **Commercial/Contract** | Highly Suitable | Efficiency and speed are paramount |
+| **Election Disputes** | Unsuitable | Involves public democratic rights |
+| **Serious Fraud/Forgery** | Unsuitable | Requires formal judicial investigation |
+| **Tortious Liability** | Suitable | Often reducible to monetary compensation |
+
 * **Salem Advocate Bar Association v. Union of India (2005):**
 The Supreme Court upheld the constitutional validity of the amendments to Section 89 of the CPC. The court directed the formation of the **Jagannadha Rao Committee** to draft rules for mediation and ADR, which led to the creation of "Civil Procedure-Mediation Rules" now adopted by various High Courts. The **Justice M. Jagannadha Rao Committee** (2003) remains a foundational pillar in the Indian legal landscape, specifically for its role in operationalizing **Section 89 of the Code of Civil Procedure (CPC)**. While Section 89 was reintroduced in 1999 to mandate court-annexed Alternative Dispute Resolution (ADR), it lacked the procedural "how-to" until this committee stepped in.
-
+The Supreme Court recognized that while Section 89 was imperfectly drafted, a purposive construction was necessary to make it workable.23 The Court constituted a committee headed by Justice M. Jagannadha Rao to draft "Model Rules" for mediation and ADR to guide the implementation of Section 89 across different High Courts.22
 The committee’s work resulted in two landmark sets of draft rules that most High Courts in India have since adopted.
+The Jagannadha Rao Committee's report was divided into three seminal parts:
+    1. **Report 1:** Addressed grievances relating to the 1999/2002 CPC amendments and provided specific recommendations for procedural efficiency.22
+    2. **Report 2:** Focused on the **Draft Rules for ADR and Mediation** as envisaged by Section 89, read with Order X Rules 1A, 1B, and 1C.22 These rules provide the procedural backbone for court-annexed mediation centers today.
+    3. **Report 3:** Developed a conceptual framework for **Case Management**, introducing the idea of "Case Flow Management" to ensure trials proceed on a predictable and efficient timeline.21
 
 #### 1. The Civil Procedure ADR Rules
 
