@@ -9,7 +9,7 @@ essentials
 2. all property belongs to same owner
 3. sells one of his mortgaged property
 4. marshalling to be exercised by buyer over property(s) not bought by the buyer
-5. marshalling is applicable over the unsold property in the hand of the seller
+5. marshalling is applicable over the unsold mortgaged property in the hand of the seller
 6. unless contract to contrary
 
 Illustration:
@@ -35,10 +35,10 @@ An equitable principle \
 -- reasonable restriction of right to auction of X1
 
 ### Mangi Ram v. Mehdi Hassan
-If the mortgager has more than 2 properties and the 2 properties have been sold to 2 different buyers, then marshalling cannot be exercised by one buyer over the other buyer.
+If the mortgagor has more than 2 properties and the 2 properties have been sold to 2 different buyers, then marshalling cannot be exercised by one buyer over the other buyer.
 
 ### Deen Dayal v. Gurusharan Lal
-It was held that, in this situation, if both property sold without charge, then as per their price, both the purchaser would be liable to pay off the mortgaged money proportionately.
+It was held that, in this situation, if both property sold with charge, then as per their price, both the purchaser would be liable to pay off the mortgaged money proportionately.
 eg. C paid ₹20L and D paid ₹80L... while after the sale of P2 in auction, B is still owned ₹10L. \
 C would need to pay ₹1.5L and D would pay ₹6L to B.
 

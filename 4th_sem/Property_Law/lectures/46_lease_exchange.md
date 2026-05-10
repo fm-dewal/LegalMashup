@@ -62,9 +62,9 @@ rights of disappointed transferee under exchange
 subject to the disappointed transferee shall have following rights
 1. any loss caused by this transaction is to be compensated
 2. return of the transferred property if it is still
-  - (a) under the possession of the transferee, or
-  - (b) under the possession of a representative of transferee (eg. succession), of
-  - (c) under the possession of any subsequent transferee without consideration
+    - (a) under the possession of the transferee, or
+    - (b) under the possession of a representative of transferee (eg. succession), of
+    - (c) under the possession of any subsequent transferee without consideration
 
 ### §120. rights and liabilities of parties: as in sale
 

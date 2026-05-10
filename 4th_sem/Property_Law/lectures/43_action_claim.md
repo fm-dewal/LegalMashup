@@ -62,7 +62,7 @@ actionable claim may be
 3. movable property's interest which is already in possession
 
 ### §130. transferability of actionable claim
-Ch VII §130 - §137
+Ch VIII §130 - §137
 
 - transfer with or without consideration
 - shall be affected by instrument in writing

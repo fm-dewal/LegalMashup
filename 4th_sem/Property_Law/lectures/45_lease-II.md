@@ -17,15 +17,15 @@ Basic purpose of lease \
 obligation on lessee to maintain status quo of the property
 
 ## §112. waiver of forfeiture
-in following situations the right of forfeiture shall be waived
+in following situations the right of forfeiture arises
 1. due to breach of express condition
 2. denial of owner's title
 3. due to insolvency
 
-eg. 1. collection/ enjoyment of rent beyond stipulated period: akin to waiver of forfeiture
+waiver of forfeiture: collection/ enjoyment of rent beyond stipulated period
 
-rent accepted by lessee after institution of suit to eject the lessee
-- such acceptance not a waiver
+not a waiver: rent accepted by lessee after institution of suit to eject the lessee
+
 
 ## §113. waiver of notice to quit
 §111(h). notice to lessee
@@ -59,5 +59,5 @@ under-leases
 - it is a lease renewable year-to-year, month-to-month
 
 ### §117. exemption of leases for agricultural purposes
-- non of the provisions of this chapter to apply to lease for agricultural purposes
+- none of the provisions of this chapter to apply to lease for agricultural purposes
 - unless notified by Government or as per the local laws

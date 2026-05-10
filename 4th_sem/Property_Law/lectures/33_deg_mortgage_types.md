@@ -61,11 +61,16 @@ deposit of title deed: delegatus non potest delegare \
 title deed submitted may not be used for furthering such interest
 
 #### Syndicate Bank v. M Shiva Rudrappa
+the Karnataka High Court deliberated on the procedural and evidentiary requirements for proving an equitable mortgage and a registered memorandum of deposit of title deeds.
+Upon failure of bank to prove authenticity of memorandum, suit dismissed
+denial to sale of property for recovery of debt
+
 title deed not deposited along with signature of mortgagor \
-not deposited by owner of property
+signature of memorandum challenged by party for want of registration
 
 
 Day 34
+
 #### C Assiamma v. State Bank of Mysore
 it was held that deposition of registration copy of title deed and other relevant documents like tax receipt is sufficient for the purpose of this section (§58(f))
 
@@ -73,7 +78,7 @@ it was held that deposition of registration copy of title deed and other relevan
 it was held by the Kerala High Court that registration copy of gift deed is sufficient to establish the title of the mortgagor and if it has been submitted to the mortgagee then it is sufficient to show the intention of the mortgagor to create a mortgage by deposit of title deed.
 
 #### Sulochana v. Pandian Bank Ltd
-Delivery of title deed may either by actual or by constructive delivery
+Delivery of title deed either by actual or by constructive delivery
 
 §58(f) does not require that the debtor himself should produce the document and deposit them to the mortgagee. \
 If the intention of the mortgagor to deposit the title deed is clear, then deposition through the agent is sufficient for this purpose.
@@ -90,6 +95,7 @@ Therefore, the bona fide intention of the mortgagor shall have an important role
 Therefore, the custody of the title deed with creditor or mere the existence of debt is not sufficient to presume that it is a case of mortgage by deposit of title deed.
 
 #### Territorial restrictions on Intention to create security: 58(f)
+in Calcutta, Madras, Bombay and any other town which the State Government concerned may, by notification in the Official Gazette specify in this behalf
 
 ### §58(g). anomalous mortgage
 not any of the above specifically

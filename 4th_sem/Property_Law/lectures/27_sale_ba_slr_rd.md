@@ -26,7 +26,7 @@ as the nature of the property admits
 2. covenants of the title §55(2)
     - any document that ensures that the title is free from any flaws
     - all documents related to the property such as
-    - discharge certificate from mortgage; order/decree from litigation
+        - discharge certificate from mortgage; order/decree from litigation
     - all such covenants of title: must be delivered to buyer \
 buhlekh (uttarakhand property website): khata, khasra, ghata
 

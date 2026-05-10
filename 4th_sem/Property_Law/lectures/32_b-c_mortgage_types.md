@@ -22,7 +22,7 @@ essentials:
 6. registration of transaction document
 
 rights of disappointed mortgagee
-1. mortgagor can be sued by mortgage for money decree
+1. mortgagor can be sued by mortgagee for money decree
 2. mortgagee may go to Court for selling of mortgaged property to recover his money
 
 judgment : \

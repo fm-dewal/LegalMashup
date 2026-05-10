@@ -225,7 +225,7 @@ AIR 2000 SC 1005
   from its terms.
 AIR 2006 SC 871
 
-11. who are competent to contract
+### 11. who are competent to contract
   i   majority of age
   ii  of sound mind
   iii not disqualified from contracting by any law
@@ -252,7 +252,7 @@ AIR 2006 SC 871
   is void for want of consideration
 AIR 1949 Bom 215
 
-12. sound mind for the purposes of contracting
+### 12. sound mind for the purposes of contracting
   (a) at the time when he makes it he is capable of
       i  understanding it
       ii forming a rational judgment
@@ -272,11 +272,11 @@ AIR 1949 Bom 215
     cannot contract whilst such delirium or
     drunkenness lasts
 
-13. consent: consensus ad idem
+### 13. consent: consensus ad idem
   two or more persons are said to consent when they
   agree upon the same thing in the same sense
 
-14. consent is said to be caused when it would not
+### 14. consent is said to be caused when it would not
   have been given but for the existence of any of
     (1) coercion
     (2) undue influence
@@ -284,7 +284,7 @@ AIR 1949 Bom 215
     (4) misrepresentation
     (5) mistake
 
-15. Coercion is the
+### 15. Coercion is the
   i  committing or threatening to commit, any act
     forbidden by the BNS
   ii unlawful detaining or threatening to detain,
@@ -311,7 +311,7 @@ AIR 1949 Bom 215
   §15
 (1912) 16 IC 344
 
-16. Undue influence
+### 16. Undue influence
   (1) one party in a position to dominate the will
       of the other and uses that position to obtain
       an unfair advantage over the other
@@ -372,7 +372,7 @@ AIR 1964 Raj 250
   of the other.
 AIR 1998 Bom 122
 
-17. Fraud means and includes any of the following
+### 17. Fraud means and includes any of the following
   acts
   committed by a party to the contract
     or with his connivance
@@ -425,7 +425,7 @@ AIR 1962 SC 814
   Court shall not grant any discretionary relief.
 AIR 1990 All 47
 
-18. Misrepresentation
+### 18. Misrepresentation
   (1) positive assertion,
     in a manner not warranted by the the information
       of the person making it,
@@ -444,7 +444,7 @@ AIR 1990 All 47
       thing
     which is the subject matter of the agreement
 
-19. Contract is voidable at the option of the party
+### 19. Contract is voidable at the option of the party
   whose consent was caused by coercion, fraud or
   misrepresentation
 
@@ -489,7 +489,7 @@ AIR 1990 All 47
     sell him his interest in the estate. The sale is
     voidable at the option of A.
 
-19A. Set aside contracts caused by undue influence
+### 19A. Set aside contracts caused by undue influence
   at the option of the party whose consent is caused
 
   The contract may be set aside completely, or if
@@ -510,7 +510,7 @@ AIR 1990 All 47
     pay the original amount with such interest as
     may seem just.
 
-20. where both parties to an agreement are under a
+### 20. where both parties to an agreement are under a
   mistake as to a matter of fact essential to the
   agreement the agreement is void.
 * Explanation
@@ -534,7 +534,7 @@ AIR 1990 All 47
     of agreement, but both parties were ignorant of
     the fact. The agreement is void.
 
-21. A mistake as to any law in force in India does
+### 21. A mistake as to any law in force in India does
   not render a contract voidable
 
   A mistake as to any law not in force in India has
@@ -545,11 +545,11 @@ AIR 1990 All 47
   Indian Law of Limitation; the contract is not
   voidable.
 
-22. A contact is not voidable merely because one it
+### 22. A contact is not voidable merely because one it
   was caused by one of the parties to it being under
   a mistake as to a matter of fact
 
-23. Contract with unlawful object or consideration
+### 23. Contract with unlawful object or consideration
   is void
 
   Consideration or object is unlawful if
@@ -636,7 +636,7 @@ AIR 1965 Cal 252
   latter only void.
 AIR 1994 All 298
 
-24. Agreement void, if consideration and objects
+### 24. Agreement void, if consideration and objects
   unlawful in part.
 * Illustration
   A promises to superintend, on behalf of B, a legal
@@ -659,7 +659,7 @@ AIR 1994 All 298
       ??is divorce an offence of public nature? s13B
 AIR 1992 SC 248
 
-25. Agreement without consideration is void, unless
+### 25. Agreement without consideration is void, unless
   (1) expressed in writing and registered under law
   for the time in force
     and is made on account of natural love and
@@ -716,7 +716,7 @@ Valid contract
     considering whether or not A's consent was
     freely given.
 
-26. Every agreement in restrain of the marriage of
+### 26. Every agreement in restrain of the marriage of
   any person, other than a minor, is void.
 * A Suryanarayan Murthy v. P Krishna Murthy
   An agreement between co-widows that if any of them
@@ -725,7 +725,7 @@ Valid contract
   restraint of marriage
 AIR 1957 Ori 125
 
-27. Every agreement by which any one is restrained
+### 27. Every agreement by which any one is restrained
   from exercising a lawful profession, trade or
   business of any kind, is to that extent void.
 * Exception
@@ -751,7 +751,7 @@ AIR 1957 Ori 125
       ?? and similar business?
 (1874) XIV Bengal Law Reports 76
 
-28. void agreement
+### 28. void agreement
   (a) by which any party is thereto restricted
       absolutely from enforcing his rights under or
         in respect of any contract,
@@ -788,7 +788,7 @@ AIR 1957 Ori 125
   §20 of Code of Civil Procedure
 AIR 1992 SC 1514
 
-29. Agreement void, the meaning of which is neither
+### 29. Agreement void, the meaning of which is neither
   certain nor capable of being made certain
 * Illustration: uncertainty
   (a) A agrees to sell to B "oil". There is nothing
@@ -809,7 +809,7 @@ AIR 1992 SC 1514
     rice at a price to be fixed by C". The price is
     capable of being made certain
 
-30. Agreements by way of wager are void
+### 30. Agreements by way of wager are void
   no suit shall be brought for recovering anything
     alleged to be won on any wager,
   or entrusted to any person to abide the result of
@@ -839,15 +839,16 @@ AIR 1992 SC 1514
   themselves, their family and the society
 AIR 2000 MP 109
 ----------------------------------------------------
-Chapter III: contingent contracts
-31. Contingent contract
+
+## Chapter III: contingent contracts
+### 31. Contingent contract
       to do or not to do something
       if some event, collateral to such contact,
         does or does not happen
 * Illustration
   (1) A contracts to pay to B if B's house is burnt
 
-32. Contract: to do or not to do anything if an
+### 32. Contract: to do or not to do anything if an
   uncertain future event happens
 
   Cannot be enforced unless and until that event has
@@ -872,7 +873,7 @@ Chapter III: contingent contracts
   impossibility of performance of contract.
 AIR 1954 SC 47
 
-33. Contract: to do or not to do anything if an
+### 33. Contract: to do or not to do anything if an
   uncertain future event does not happen
 
   Enforced when the happening of that event becomes
@@ -883,7 +884,7 @@ AIR 1954 SC 47
   The ship is sunk.
   The contract can be enforced when the ship is sunk
 
-34. Contract contingent on future event of how a
+### 34. Contract contingent on future event of how a
   person will act at an unspecified time
 
   event shall be considered to become impossible
@@ -899,7 +900,7 @@ AIR 1954 SC 47
   Although, possible that D may die and that C may
     afterwards marry B
 
-35. Contingent contract withing a fixed time
+### 35. Contingent contract withing a fixed time
   i  Contract: to do or not to do anything, if a
       specified uncertain event happens within a
       fixed time
@@ -924,7 +925,7 @@ AIR 1954 SC 47
     return within the year, or is burnt within the
     year.
 
-36. Contingent agreements to do or not do anything,
+### 36. Contingent agreements to do or not do anything,
   if an impossible event happens - are void
 
   Whether the impossibility of the event is known or
@@ -938,9 +939,10 @@ AIR 1954 SC 47
     Agreement is void
 
 ----------------------------------------------------
-Chapter IV: Performance
-> Contracts which must be performed
-37. Obligation
+
+## Chapter IV: Performance
+### > Contracts which must be performed
+### 37. Obligation
   parties to contract must
     either perform or offer to perform
     their respective promises
@@ -986,7 +988,7 @@ AIR 2000 HP 108
   rate on the basis of the agreement.
 (2003) 2 SCC 15
 
-38. promisor made an offer of performance to the
+### 38. promisor made an offer of performance to the
   promisee
     the offer has not been accepted
   Promisor is not responsible for non-performance,
@@ -1021,7 +1023,7 @@ AIR 2000 HP 108
           quality contracted for
       (b) that there are 100 bales
 
-39. Party to a contract has refused to perform, or
+### 39. Party to a contract has refused to perform, or
   disabled himself from performing, his promise in
   its entirety
   Promisee may put an end to the contract, unless he
@@ -1045,8 +1047,8 @@ AIR 2000 HP 108
       sustained by him through A's failure to sing
       on the sixth night
 
-> By whom contracts must be performed
-40. If intention of parties to any contract that
+### > By whom contracts must be performed
+### 40. If intention of parties to any contract that
     any promise contained in it should be performed
     by the promisor himself,
   such promise must be performed by the promisor
@@ -1064,12 +1066,12 @@ AIR 2000 HP 108
   (b) A promises to paint some picture for B.
     A must perform this promise personally.
 
-41. Promisee accepts performance of a promise from a
+### 41. Promisee accepts performance of a promise from a
     third person
   Promisee cannot afterwards enforce it against the
     promisor
 
-42. two or more persons have made a joint promise
+### 42. two or more persons have made a joint promise
   unless, contrary intention appears from the
     contract
   all such person, during their joint lives, and,
@@ -1080,7 +1082,7 @@ AIR 2000 HP 108
     representatives of all jointly,
   must fulfill the promise
 
-43. two or more persons make a joint promise,
+### 43. two or more persons make a joint promise,
   promisee may, in absence of express agreement to
     the contrary
   compel any one or more of such joint promisee to
@@ -1106,7 +1108,7 @@ AIR 2000 HP 108
       the surety on account of payment made by the
       principal
 
-44. where two or more persons have made a joint
+### 44. where two or more persons have made a joint
   promise,
     release of one of such joint promisor by the
     promisee does not discharge the other joint
@@ -1115,7 +1117,7 @@ AIR 2000 HP 108
     released from responsibility to other joint
     promisor or joint promisors
 
-45. when a person has made a promise to two or more
+### 45. when a person has made a promise to two or more
   persons jointly, then, unless a contrary intention
   appears from the contract,
   the right to claim performance rests, as between
@@ -1138,8 +1140,8 @@ AIR 2000 HP 108
   and after the death of C, with the representatives
   of B & C jointly
 
-> Time and place for performance
-46. where, by a contract, a promisor is to perform
+### > Time and place for performance
+### 46. where, by a contract, a promisor is to perform
   his promise without application by the promisee,
   and no time for performance is specified, the
   engagement must be performed within a reasonable
@@ -1148,7 +1150,7 @@ AIR 2000 HP 108
   'reasonable time' is a case-by-case question of
   fact based on the merits
 
-47. When a promise is to be performed on a certain
+### 47. When a promise is to be performed on a certain
   day, and the promisor has undertaken to perform it
   without application by the promisee,
   the promisor may perform it at any time during the
@@ -1162,7 +1164,7 @@ AIR 2000 HP 108
     they are not received
   A has not performed his promise
 
-48. when a promise is to be performed on a certain
+### 48. when a promise is to be performed on a certain
   day, and the promisor has not undertaken to
   perform it without application by the promisee, it
   is the duty of the promisee to apply for
@@ -1172,7 +1174,7 @@ AIR 2000 HP 108
   proper time and place, a question of fact, is
   based on the merits of each case
 
-49. when a promise is to be performed without
+### 49. when a promise is to be performed without
   application by the promisee, without application
   of the promisor, and no place is fixed for the
   performance of it,
@@ -1188,7 +1190,7 @@ AIR 2000 HP 108
     for the purpose of receiving it, and must
     deliver it to him at such place
 
-50. The performance of any promise may be made in
+### 50. The performance of any promise may be made in
   any manner, or at any time which the promisee
   prescribes or sanctions
 * Illustration
@@ -1226,8 +1228,8 @@ AIR 2000 HP 108
     his part of contract
 AIR 1990 All 70
 
-> Performance of reciprocal promises
-51. contract consisting of reciprocal promises to be
+### > Performance of reciprocal promises
+### 51. contract consisting of reciprocal promises to be
   performed simultaneously
   promisor need not perform his promise unless
     promisee is ready and willing to perform his
@@ -1251,7 +1253,7 @@ AIR 1990 All 70
         to deliver the goods on payment of the first
           instalment
 
-52. The order in which reciprocal promises are to be
+### 52. The order in which reciprocal promises are to be
   performed, is either expressly fixed in the
   contract
   or in that order which the nature of the
@@ -1270,7 +1272,7 @@ AIR 1990 All 70
         transaction requires that A should have
         security before he delivers up his stock
 
-53. When a contract contains reciprocal promises,
+### 53. When a contract contains reciprocal promises,
   and one party to the contract prevents the other
   from performing his promise
 
@@ -1292,7 +1294,7 @@ AIR 1990 All 70
    recover from A compensation for any loss which
    he has incurred by its non-performance
 
-54. Contract with reciprocal promises
+### 54. Contract with reciprocal promises
   such that one of them cannot be performed
   or, its performance cannot be claimed till the
     other has been performed <dead-lock>
@@ -1341,7 +1343,7 @@ AIR 1990 All 70
   B's promise to pay need not be performed,
     and A must make compensation.
 
-55. When a party to a contract promises to do a
+### 55. When a party to a contract promises to do a
   certain thing(s) at or before a specified time(s)
   and fails to do any such thing,
   the contract, or so much of it as has not been
@@ -1380,7 +1382,7 @@ AIR 1990 All 70
   the essence of the contract
 AIR 1967 SC 868
 
-56. An agreement to do an impossible task in itself
+### 56. An agreement to do an impossible task in itself
   is void
 
   a contract to do an act which,
@@ -1442,7 +1444,7 @@ AIR 1967 SC 868
   purview of §56
 AIR 1954 SC 44
 
-57. where persons reciprocally promise, firstly to
+### 57. where persons reciprocally promise, firstly to
   do certain things which are legal, and secondly,
   under specified circumstances, to do certain other
   things which are illegal, the first set of
@@ -1459,7 +1461,7 @@ AIR 1954 SC 44
   that B may use the house as a gambling house, and
   is a void agreement.
 
-58. In the case of an alternative promise, one
+### 58. In the case of an alternative promise, one
   branch of which is legal and the other illegal,
   the legal branch alone can be enforced.
 * Illustration
@@ -1469,8 +1471,8 @@ AIR 1954 SC 44
   This is a valid contract to deliver rice, and a
   void agreement as to the opium
 
-> Appropriation of payments
-59. Where a debtor, owing several distinct debts to
+### > Appropriation of payments
+### 59. Where a debtor, owing several distinct debts to
   one person, makes a payment to him,
   either with express intimation,
   or under circumstances implying, that
@@ -1492,7 +1494,7 @@ AIR 1954 SC 44
       This payment is to be applied to the discharge
       of the debt of which B had demanded payment.
 
-60. When the debtor has omitted to intimate, and
+### 60. When the debtor has omitted to intimate, and
   there are no other circumstances indicating to
   which debt the payment is to be applied, the
   creditor may apply it at his discretion to any
@@ -1501,7 +1503,7 @@ AIR 1954 SC 44
   barred by the law in force for the time being as
   to the limitation of suit.
 
-61. Where neither party makes any appropriation, the
+### 61. Where neither party makes any appropriation, the
   payment shall be applied in discharge of the debts
   in order of time, whether they are or are not
   barred by the law in force for the time being as
@@ -1511,8 +1513,8 @@ AIR 1954 SC 44
   shall be applied in discharge of each
   proportionally.
 
-> Contracts which need not be performed
-62. novation, rescission and alternation
+### > Contracts which need not be performed
+### 62. novation, rescission and alternation
   If the parties to a contract agree
   to substitute a new contract for it,
   or to rescind
@@ -1544,7 +1546,7 @@ AIR 1954 SC 44
   constitute a novation
 AIR 2016 SC 3974
 
-63. Every promisee may dispense with or remit
+### 63. Every promisee may dispense with or remit
     wholly or in part,
     the performance of the promise made to him,
     or extend the time for such performance (s 135)
@@ -1609,7 +1611,7 @@ AIR 1992 Mad 139
   insist upon the right.
 (1969) 2 SCC 455
 
-64. When a person at whose option a contract is
+### 64. When a person at whose option a contract is
   voidable rescinds it, the other party thereto need
   not perform any promise therein contained in
   which he is the promisor.
@@ -1620,7 +1622,7 @@ AIR 1992 Mad 139
   benefit, as far as may be, to the person from whom
   it was received. (s 75)
 
-65. When an agreement is discovered to be void, or
+### 65. When an agreement is discovered to be void, or
   when a contract becomes void, any person who has
   received any advantage under such agreement or
   contract is bound to restore it, or to make
@@ -1675,13 +1677,13 @@ AIR 1992 Mad 139
   entitled to get the money back.
 AIR 2001 SC 1197
 
-66. The recision of a voidable contract may be
+### 66. The recision of a voidable contract may be
   communicated or revoked in the same manner, and
   subject to same rules, as apply to the
   communication or revocation of the proposal
   ss 3,5
 
-67. If any promisee neglects or refuses to afford
+### 67. If any promisee neglects or refuses to afford
   the promisor reasonable facilities for the
   performance of his promise, the promisor is
   excused by such neglect or refusal as to any
@@ -1695,8 +1697,9 @@ AIR 2001 SC 1197
     refusal.
 
 ----------------------------------------------------
-Chapter V: Quasi-contracts
-68. If a person,
+
+## Chapter V: Quasi-contracts
+### 68. If a person,
     incapable of
       entering into a contract, or
       any one whom he is legally bound to support,
@@ -1719,7 +1722,7 @@ Chapter V: Quasi-contracts
     condition in life.
     A is entitled to be reimbursed from B's property
 
-69. A person who is interested in the payment of
+### 69. A person who is interested in the payment of
   money which another is bound by law to pay, and
   therefore pays it, is entitled to be reimbursed by
   the other
@@ -1741,7 +1744,7 @@ Chapter V: Quasi-contracts
   give him a right of recovery under §69
 AIR 1916 Mad 980
 
-70. Where a person lawfully does anything for
+### 70. Where a person lawfully does anything for
   another person,
   or delivers anything to him,
   not intending to do so gratuitously,
@@ -1778,11 +1781,11 @@ AIR 1916 Mad 980
     other party.
 AIR 1962 SC 779
 
-71. A person who finds goods belonging to another,
+### 71. A person who finds goods belonging to another,
   and takes them into his custody, is subject to the
   same responsibility as a bailee (ss 151, 152)
 
-72. A person to whom money has been paid,
+### 72. A person to whom money has been paid,
   or anything delivered,
   by mistake or by coercion,
   must repay or return it
@@ -1809,8 +1812,9 @@ AIR 1962 SC 779
 AIR 2001 SC 1725
 
 ----------------------------------------------------
-Chapter VI: Consequences for breach of contract
-73. When a contract has been broken,
+
+## Chapter VI: Consequences for breach of contract
+### 73. When a contract has been broken,
   the party who suffers by such breach
   is entitled to receive,
   from the party who has broken the contract,
@@ -2137,7 +2141,7 @@ AIR 1962 SC 366
   party to determine the damages.
 AIR 2000 Ket 268
 
-74. Stipulated penalty
+### 74. Stipulated penalty
   When a contract has been broken, if
   a sum is named in the contract as the
   amount to be paid in case of such breach, or
@@ -2251,7 +2255,7 @@ AIR 2000 Ket 268
   waives his right to the balance amount.
 AIR 1993 SC 1934
 
-75. A person who rightfully rescinds a contract is
+### 75. A person who rightfully rescinds a contract is
   entitled to compensation for any damage
   he has sustained through the
   non-fulfilment of the contract.
@@ -2269,8 +2273,8 @@ AIR 1993 SC 1934
     damage which he has sustained through the
     non-fulfilment of the contract.
 
--------Referenced sections
-135. A contract between the creditor and
+## Referenced sections
+### 135. A contract between the creditor and
     the principal debtor,
     by which the creditor makes a composition with,
       or promises to give to time to,
@@ -2278,7 +2282,7 @@ AIR 1993 SC 1934
     discharges the surety,
     unless the surety assents to such contract.
 
-151. In all cases of bailment,
+### 151. In all cases of bailment,
   the bailee is bound to take as much care of
       the goods bailed to him
   as a man of ordinary prudence would,
@@ -2289,7 +2293,7 @@ AIR 1993 SC 1934
     value
   as the goods bailed.
 
-152. The bailee,
+### 152. The bailee,
       in the absence of any special contract,
     is not responsible for the loss,
       destruction or

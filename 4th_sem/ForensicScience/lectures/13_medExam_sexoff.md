@@ -9,7 +9,7 @@ civil or criminal \
 forensic evidence and forensic science \
 min 8 pages \
 SCC case \
-important of Forensic Science
+importance of Forensic Science
 
 ## Medical Examination in case of Sexual Offence
 consideration for both genders

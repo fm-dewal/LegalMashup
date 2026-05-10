@@ -44,7 +44,7 @@ generally may give directions respecting the application or distribution of the 
 
 ### §57(d). declaration, order or direction - a decree if appeal filed
 
-### §57(e). court means High Court, District Court, notified by Govt in OG
+### §57(e). court means High Court, District Court, notified by State Govt in OG
 
 ## indexes
 

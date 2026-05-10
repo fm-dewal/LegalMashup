@@ -10,7 +10,7 @@
 
 §69. right to sell
 
-§69. right to appoint a receiver
+§69-A. right to appoint a receiver
 
 §63, §70. right of accession \
 of mortgagor, mortgagee
@@ -18,7 +18,7 @@ of mortgagor, mortgagee
 
 §72. right to spend money
 
-§73. right to proceed for revenue sale
+§73. right to proceeds of revenue sale
 
 ## Liabilities of Mortgagee §76
 1. to manage property
@@ -42,7 +42,7 @@ termination of contract upon default of payment: right to foreclose/ sale
   - may institute suite to foreclose
   - usufructuary: cannot institute suite for sale
 
-~(b) mortgagor not authorized to institute suite of foreclose
+(b) mortgagor not authorized to institute suite of foreclose
 
 (c) mortgagee of work of public interest cannot foreclose or sale
 

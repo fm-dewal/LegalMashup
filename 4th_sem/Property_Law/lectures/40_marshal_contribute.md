@@ -24,7 +24,7 @@ generally, A can recover the mortgage-money across any and all of p1, p2 and p3
 
 Essentials
 1. common mortgagor
-2. not prejudiced to prior mortgagor
+2. not prejudiced to prior mortgagee
 3. not prejudiced to any 3rd party, eg. pending bills, taxes, etc
 
 Notes
@@ -38,7 +38,7 @@ Marshalling means orderly arrangement of securities and assets. It is provided u
 It gives a right to subsequent mortgagee to make such an arrangement that as far as possible, the prior mortgage debt is satisfied out of the properties not mortgaged to him.
 
 ## §82. Contribution
-meaning: providing a common fund for mortgagor
+meaning: providing a common fund for mortgage-money
 
 this doctrine is applicable where any property belongs to 2 different persons having different shares and have been mortgaged.
 
@@ -66,7 +66,7 @@ i.e 8% of the value of the property to each of A and B
   - meaning, he cannot be compelled to pay off the full mortgage money
   - this rule is applicable even in those situations where the mortgaged property has been divided after mortgage
 
-2. where the property belong to same owner and \
+2. where two properties belong to same owner and \
     one is to secure one mortgage and \
-    another is to secure the other mortgage \
+    both are to secure another mortgage \
     contribution will be applicable.

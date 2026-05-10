@@ -144,20 +144,20 @@ C has right to redeem
 
 (2) encumbrances
 
-### §60-B: right to inspection
+## §60-B: right to inspection
 and production of document \
 on payment of the mortgagee's costs and expenses in this behalf
 
-### §61. right to redeem separately or simultaneously
+## §61. right to redeem separately or simultaneously
 
-### §62. right of usufructuary mortgagor to recover possession
+## §62. right of usufructuary mortgagor to recover possession
 
-### §63. right of accession
+## §63. right of accession
 
-### §63-A. improvements to mortgaged property
+## §63-A. improvements to mortgaged property
 
-### §64. renewal of mortgaged lease
+## §64. renewal of mortgaged lease
 
-### §65. implied contracts by mortgagor
+## §65. implied contracts by mortgagor
 
-### §65-A. mortgagors power to lease
+## §65-A. mortgagors power to lease

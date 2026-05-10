@@ -12,9 +12,9 @@ Illustration:
 1. A sells to B
 2. B before complete payment, sells to C
 3. on B §43(unauthorized_owner: by feeding the grant by estoppel) would be applicable
-4. §55(4)(c) would cause
-- charge on the property of C
-- right of lien if property still in A's possession
+4. §55(4)(b) would cause
+    - charge on the property of C
+    - right of lien if property still in A's possession
 
 ##### Nazma Khatoon v. Basant Singh
 it was held that unpaid amount shall be treated as charge over the sold property
@@ -34,7 +34,7 @@ it was held that unpaid amount shall be treated as charge over the sold property
 - nature or extent of seller's interest in property
 - which the buyer is aware and seller is not
 - which materially increases the value of such interest
-<case of coal mine sold where buyer was aware of it's nature>
+§19, Act 9 of 1872, Illustration (d)
 
 §55(5)(b). buyer is bound to pay/ tender
 - purchase-money to seller/ representative
@@ -43,7 +43,7 @@ it was held that unpaid amount shall be treated as charge over the sold property
 
 **general rule**: if not expressly provided, buyer to pay encumbrances
 
-#### Duty of buyer before sale
+#### Duty of buyer after sale
 1. §55(5)(c). duty to bear loss to property
 2. §55(5)(d). duty to pay the outgoings
 

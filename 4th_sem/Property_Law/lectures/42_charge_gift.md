@@ -4,7 +4,7 @@
 3. order becomes A to D to C to D
 4. D cannot be demanded to tack his two Ds
 
-## §94. rights of mense mortgagee
+## §94. rights of mesne mortgagee
 
 ## §100. charge
 in general, liability over a property
@@ -75,7 +75,7 @@ more than one donnee refuse : rejected separable part of gift void
 
 !! §123, §124 and other such sections are subject to **nature of property**
 
-### §126. when may th gift be revoked, withdrawn
+### §126. when may the gift be revoked, withdrawn
 in general, not revocable
 
 except
