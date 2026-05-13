@@ -69,7 +69,7 @@ such 1 or more entity: group
 
 ### Modes of creation
 **Amalgamation**
-- two or mor merge and create a new entity
+- two or more merge and create a new entity
 - it tends to be created by voluntary agreement
 - when 2 or more enterprise combine and cease to exist as the old entities
 

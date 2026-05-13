@@ -20,11 +20,11 @@ proviso
 1. reasonable delay acceptable
 2. if appeal by party liable to pay, to deposit 25% of the compensation amount
 
-#### Adani Gas Ltd v. CCI
-- Industrial commercial customers, interest charged
-- adjudged to abuse of dominance
-- penalized 4% of turnover of part 3 yeras
-- appeal to tribunal: penalty reduced to 1%
+**#### Adani Gas Ltd v. CCI**
+**- Industrial commercial customers, interest charged**
+**- adjudged to abuse of dominance**
+**- penalized 4% of turnover of part 3 years**
+**- appeal to tribunal: penalty reduced to 1%**
 
 #### §53-B(3). order of appellate tribunal
 must observe principles of natural justice, especially rule of hearing, before pass/modify/set-aside of order

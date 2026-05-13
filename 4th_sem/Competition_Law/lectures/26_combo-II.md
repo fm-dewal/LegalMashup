@@ -82,7 +82,7 @@ in 2013, etihad sought to acquire 24% stage in Jet Airways and also certain righ
 
 This acquisition was crossing the threshold in terms of value of deal as prescribed under the Act.
 
-The issue involved in this case: combination is creating AAEC but CI has approved the combination \
+The issue involved in this case: combination is creating AAEC but CCI has approved the combination \
 alleged money lobbying by Etihad
 
 #### Goldman Sachs and Biocon Biologies Ltd, 2025

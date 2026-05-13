@@ -43,7 +43,7 @@
 
 8. changes post amendment of 2023 prospective, not retrospective
 
-## §9. §6 not applicable to two
+## §6(9) not applicable to two
 1. shares and subscription
 2. financial assistance
 

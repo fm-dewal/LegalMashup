@@ -95,7 +95,7 @@ CoI @226: consolidated fund of India: used in emergency situations
 enterprise may provide commitment: no appeal, natural justice to be followed
 
 ### §48-C. revocation of the settlement or commitment order on penalty
-cci ma restore and reinitiate inquiry
+cci may restore and reinitiate inquiry
 
 ## Ch VII. competition advocacy [important]
 ### §49. competition advocacy
