@@ -12,15 +12,11 @@ GOS: goods or services
 meaning of dominant position §4(2)(a)Explanation
 
 abuse of dominant position §4(2)
-(a) unfair or discriminatory practices
-
-(b) limitation on production
-
-(c) denial of market access
-
-(d) supplementary obligations
-
-(e) use of DP from one to another relevant market
+- (a) unfair or discriminatory practices
+- (b) limitation on production
+- (c) denial of market access
+- (d) supplementary obligations
+- (e) use of DP in one on another relevant market
 
 Determination of Dominant position
 1. market condition
@@ -29,7 +25,7 @@ Determination of Dominant position
 §19(4). inquiry into dominant position \
 **§19. inquiry commission** ~ important
 
-**§4(2)(a). unfair**: §2(47). Consumer Protection Act, 2011
+**§4(2)(a). unfair**: §2(47). Consumer Protection Act, 2019
 - mislead consumer
 - misinformation
 - advertisement, hoardings, ...

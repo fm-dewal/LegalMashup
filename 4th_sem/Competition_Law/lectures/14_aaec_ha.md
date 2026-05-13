@@ -32,16 +32,23 @@ SC: same judgment \
 under current Competition Act: it would be considered AAEC
 
 2. Mahindra & Mahindra v. UoI (1979) \
-Shrikant Tripathi's demand for Mahindra XUV500 denied in Rajasthan \
-advised to purchase the same from Delhi \
-extra expenses would have incurred for transportation, RTO registration and such \
-Held, RTP: refusal, boycott, price fixation \
-ceasing of dealership agreement on account of production not adequate held as RTP \
-Case redefined RTP and increased ambit of it, overruled Telco case \
-In this case MRTP Commission redefined interpretation of RTP \
-every type of restriction of trade does not constitute RTP \
-any business practice to improve efficiency of production not RTP \
-illustrates the vague definition in the MRTP Act, 1969
+    - Shrikant Tripathi's demand for Mahindra XUV500 denied in Rajasthan \
+      - advised to purchase the same from Delhi \
+      - extra expenses would have incurred for transportation, RTO registration and such \
+      - Held, RTP: refusal, boycott, price fixation \
+      - ceasing of dealership agreement on account of production not adequate held as RTP \
+      - Case redefined RTP and increased ambit of it, overruled Telco case \
+      - In this case MRTP Commission redefined interpretation of RTP \
+      - every type of restriction of trade does not constitute RTP \
+      - any business practice to improve efficiency of production not RTP \
+      - illustrates the vague definition in the MRTP Act, 1969
+
+    - Mahindra & Mahindra Ltd. v. Union of India (1979) 2 SCC 529 is a
+      - landmark Supreme Court of India case regarding
+      - the Monopolies and Restrictive Trade Practices (MRTP) Act, 1969.
+      - Delivered on January 24, 1979, the ruling clarified the
+      - scope of Section 13(2) (reconsideration of orders) and emphasized that
+      - the MRTP Commission must give reasons for its decisions.
 
 3. uncredited use of tribal handicraft practices such as
 - Prada showcased kholapuri slippers as their creation

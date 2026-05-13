@@ -4,7 +4,7 @@
 
 issues
 1. platform neutrality
-2. self preferencing
+2. self preferring
 3. algorithm transparency
 
 2026 key concepts
