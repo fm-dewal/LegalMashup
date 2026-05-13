@@ -24,6 +24,7 @@ Natural Justice:
 9. dimaag to kharab nai hua tera                    - actus non facit reum nisi mens sit rea
 10. sach nai chupa sakte                            - res ipsa loquitur
 
+tips:
 1. to be too good is very expensive for the self
 2. aapko ache hone ki keemat to chukani padegi
 3. being is a habit
