@@ -25,7 +25,7 @@ most effective independent body working on regulation of administrative bodies
 
 works on mal practices of administration and corruption
 
-~~Pinka Banerjee~~ first lokpal
+Justice Pinaki Chandra Ghosh first lokpal
 
 Lokpal: national level body dealing with grievances caused by public servants \
 protector of lok

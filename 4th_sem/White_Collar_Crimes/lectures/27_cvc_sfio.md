@@ -57,7 +57,7 @@ Case Laws
 4. Tenure and extension of chairperson was challenged in
   - Dr. Jaya Thakur v. UoI
 
-5. Infamous Taj Corridor Scan case
+5. Infamous Taj Corridor Scam case
   - MC Mehta v. UoI, 2006
   - SC confirmed that CVC's authority to exercise authority over the CBI
   - under §8(1)(a) of the CVC Act, 1973
@@ -94,7 +94,7 @@ Need of SFIO/ back-drop of SFIO
   - based upon recommendation of Naresh Chandra Committee on Corporate Government
 
 Powers of SFIO \
-as per the resolution of JUly 02, 2003
+as per the resolution of July 02, 2003
 1. SFIO will work in investigation of fraud cases
 2. it will also deal with monetary malpractices
 

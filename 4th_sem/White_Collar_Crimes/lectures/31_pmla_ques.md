@@ -18,7 +18,7 @@ This case exposed illegal money transfer channels and led the Supreme Court to i
 A securities fraud case, it exposed massive banking system contributing to the eventual legislative push for modern regulatory frameworks like PMLA.
 
 ### Origins
-Watergate Scandan, 1973
+Watergate Scandal, 1973
   - reported by The Guardian describing the illegal movement of campaign funds into Mexican bank accounts and back into the US
 
 Money Laundering: obfuscation of sources of funds obtained through illicit means \
