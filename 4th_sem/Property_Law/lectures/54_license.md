@@ -12,7 +12,7 @@ Essentials of License
 5. unlawful without permission
 
 ### §53. who may grant license
-any person authorizes in a particular circumstances and to the extent and to the extent of the interest may grant the license
+any person authorizes in a particular circumstances and to the extent of the interest may grant the license
 
 ### §54. grant may be express or implied
 
@@ -41,7 +41,7 @@ defects which are likely to be dangerous to person or property
 
 ### §60. license when revocable, unless
 - (a) coupled with transfer and transfer is in force
-- (b) licensee, acting on the icense
+- (b) licensee, acting on the license
   - has executed work of a permanent character
   - and incurred expenses in the execution
 
@@ -59,10 +59,10 @@ grounds:
 - (b) when the licensee releases it expressly or impliedly
 - (c) expiry of time: where it is granted for limited period of time
 - (d) upon fulfilment of purpose where it is granted for specific purpose
-- (e) abandonment: where it ha not been used by the license holder
+- (e) abandonment: where it has not been used by the license holder
 - (f) where it is granted for operation of any office and the office has ceased to exist
 - (g) in case of accessory license, on ceasing of interest or right under actual license
-- (h) death of the licensee or grantor, unless contrary condition is mentiond
+- (h) death of the licensee or grantor, unless contrary condition is mentioned
 
 ### §63. right of licensee on revocation
 to get reasonable time to leave the property and to remove any goods which have been allowed

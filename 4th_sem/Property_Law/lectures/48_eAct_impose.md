@@ -27,7 +27,7 @@ on which the liability is to be imposed
   - A may impose easement
   - till lease exists or for a shorter period
 
-2. A is tent for his life of certain land, with remainder to B absolutely
+2. A is tenant for his life of certain land, with remainder to B absolutely
   - A cannot, unless B consents
   - impose easement on land that continues beyond determination of his life interest
 

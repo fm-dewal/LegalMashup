@@ -11,7 +11,7 @@
 - §45: extinction because of destruction of heritage
   - if reconstructed within 20 years
   - alluvion
-  - dominant (not to impose extra burder)
+  - dominant (not to impose extra burden)
   - servient
 
 - §46: unity of ownership

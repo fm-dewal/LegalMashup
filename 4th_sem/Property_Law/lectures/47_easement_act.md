@@ -6,7 +6,7 @@ mid-tem marks sec B - out of present today
 ## Indian Easement Act
 
 meaning and definition
-- an easement is a right that is enjoyed by the owner of a piece of land over another's land for a specific purpose without owning to the other land
+- an easement is a right that is enjoyed by the owner of a piece of land over another's land for a specific purpose without owing to the other land
 
 
 keywords:
@@ -14,9 +14,21 @@ keywords:
 - servient heritage, servient owner: property that bears the burden of easement
 
 features of easement
-1. right in realena (right over other's property)
-2. beneficial to dominant owner
-3. profits pendre (benefits arising from soil)
+1. Right in re aliena (Right over another's property)
+    - Two Separate Properties
+      - a dominant heritage (the land that benefits)
+      - a servient heritage (the land that bears the burden)
+    - Different Ownership
+2. beneficial to dominant owner (not just for the personal convenience of the owner)
+    - Connected to the Land
+    - No Exclusive Possession
+3. Profit à Prendre (Benefits arising from soil)
+    - Removal of Produce: right to take natural produce, minerals, or resources from another person's soil.
+    - Examples: take earth for making earthenware, grazing cattle on a neighbor's field, or taking timber or fish
+4. Right in Rem (Available against the whole world)
+    - An easement is a proprietary right, meaning it binds the land itself.
+    - If the servient owner sells their property, the new owner is bound to respect the easement,
+    - a right enforceable against anyone who interferes with it.
 
 §4. meaning and definition
 
