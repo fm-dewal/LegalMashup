@@ -1,8 +1,8 @@
-## §3. prohibition of discrimination of ground of gender
+## §3. prohibition of discrimination on ground of gender
 1. all employees, work of same/similar nature, to get same pay \
   eg. male or female cashier
 
-2. no employee shall
+2. no employer shall
   1. for equality, reduce wages
   2. no discrimination based on sex at the time of recruitment, conditions of employment
     - except where restriction by law

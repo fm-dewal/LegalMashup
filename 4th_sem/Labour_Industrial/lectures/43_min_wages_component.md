@@ -44,7 +44,7 @@ The government decides how frequently and in what manner this adjustment will ta
 eg. if a worker has a min wage rate of 300rs per day and a COLA of 50rs making the basic pay 350rs \
 If inflation increases, the allowance may be revised to 80rs increase the basic pay to 380rs to maintain purchasing power
 
-**§7(1)(b)**. minimum wage may consist of basic rate of wages with or without COLA and along with case value of transactions provided to workers for essential goods. \
+**§7(1)(b)**. minimum wage may consist of basic rate of wages with or without COLA and along with cash value of transactions provided to workers for essential goods. \
 These concessions could include subsidized food grains, fuel or other necessities supplied at lower rates. \
 concession not to be beyond 15% of basic pay \
 eg. a worker may receive a basic wage of 320rs per day and also be entitled to subsidized wheat worth 40rs in cash value. \

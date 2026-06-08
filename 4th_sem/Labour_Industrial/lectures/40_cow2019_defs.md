@@ -46,7 +46,7 @@ these are industry/ establishment, but not factory
 ### §2(r). inspector-cum-facilitator
 appointed by Central Government by notification in Official Gazette
 
-powers to enter premises/factor and inspect/question documents, records
+powers to enter premises/factory and inspect/question documents, records
 
 ### §51
 §51(1).
