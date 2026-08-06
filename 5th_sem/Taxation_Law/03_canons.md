@@ -71,6 +71,7 @@ Bastable
 9. expediency: any income assessed for social and political impacts
   - eg. agricultural income is 100% tax free
 
+### By Adam Smith
 As per Adam Smith, equality means equity in the burden of taxation as per the ability of the tax payer.
 
 certainty: the tax which each individual is bound to pay must be certain
