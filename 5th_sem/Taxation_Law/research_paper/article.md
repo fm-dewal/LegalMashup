@@ -7,6 +7,17 @@ The good and simple Goods and Services Tax (GST) framework in India demands rigo
 Goods and Sales Tax Network (GSTN), National Blockchain Framework, Indirect Taxes, Compliance Audit
 
 ## INTRODUCTION
+Section 35 of the Central GST Act, 2017 and Rules 56 and 57 of the Central GST Rules, 2017 provide for the legal evidentiary liabilities of taxpayers. GST being a consumption tax where each stage is taxed only on the value added by using input tax credit analysis; for the smooth processing of transactions, each taxable transaction be available for audit to determine the taxable additions of an entity correctly. The GST framework assigns every person a unique GST-Identification-Number which references the proposers and the acceptors of a transaction and such a transaction/ invoice is a block added to the block chain, that is to say, an entry made in the Distributed Ledger in the electronic form. The block/entry is owned as per the consensus protocol assigned to append the block/entry in the blockchain/ledger.
+
+The consensus protocol engaged by an entry proposal provides for the nature of the ledger as depicted in Table 1. Distributed Ledger Technology, commonly known as Blockchain, ensures tamper-evident audit trails in electronic form and caught mainstream attention as the underlying technology of BitCoin: providing for asset transfers in a peer-to-peer using the proof-of-work consensus protocol. The state-led initiatives for GST
+
+
+Table 1. Nature of consensus protocols
+| Protocol               | Strengths                                    | Vulnerabilities                                                |
+| --                     | --                                           | --                                                             |
+| **proof-of-work**      | Decentralized, proven resilience             | 51% majority attack, massive computational energy requirement  |
+| **proof-of-authority** | throughput, finality, legally verified nodes | data localization and concentration, small authority pool      |
+| **proof-of-stake**     | energy efficient, faster                     | wealth concentration, nothing-at-stake                         |
 
 
 ### TABLE 1. Statutory Laws
