@@ -452,7 +452,13 @@ Response:
 ________________
 
 
-User prompt:
+User prompt:please create a table for the electronic governance provisions under The Information Technology Act, 2000 and The Digital Personal Data Protection Act, 2023 and, the evidence and compliance provisions under GST Acts of 2017 and the Bharatiya Sakshaya Adhiniyam, 2023
+
+please include the rules prescribed for these statutes as well.
+
+as applicable to GSTN, Blockchain, crptography, digital signatures, GSTIN, Indirect Taxes and Compliance Audit
+
+Thank you 
 Response:
 ________________
 
