@@ -35,13 +35,35 @@ The GST Network, National Blockchain Framework by MeitY and The GST Chain by NIC
 
 [ti_ref_3]
 
-'''
-    Audit observed 1,334
-    compliance deficiencies involving ₹ 401.42 crore out of which, the Department
-    accepted audit observations in respect of 903 cases with money value of
-    ₹ 268.36 crore and reported recovery of ₹ 15.88 crore in 399 cases at the
-    instance of audit.
-'''
+```
+- Audit observed 1,334 compliance deficiencies involving ₹ 401.42 crore out of which, the Department accepted audit observations in respect of 903 cases with money value of ₹ 268.36 crore and reported recovery of ₹ 15.88 crore in 399 cases at the
+instance of audit.
+
+- Audit observed 1,334 compliance deviations with monetary impact of ` 401.42 crore.
+
+
+- the Ministry accepted audit observations in 903 cases with money value of ₹268.36 crore and reported recovery of ₹15.88 crore crore in 339 cases at the instance of audit.
+
+- Audit observed 1,334 compliance deviations with monetary impact of ` 401.42 crore.
+
+- CIBC: administration of indirect tax laws
+    - 49 GST Appeal Commissionerates, 48 GST Audit Commissionerates and, divisions and ranges under 107 GST executive commissionerates
+
+- Recommendation 5: GSTN may develop validations for enforcing eligibility for quarterly filing, discharging additional liability in GSTR 9, auto compute interest for delayed return filings, ensure timely filing of ITC -03 and rectify validation weakness in the invoice furnishing facility.
+
+
+GST technology system developed by GSTN: a common and shared IT infrastructure between the Centre and States
+
+National Institute of Standards and Technology (NIST) had stated that it would stop using SHA-1 in its last remaining specified protocols
+
+GSTN leverages two data stores - Big Data Store for keeping large amount of
+invoice data and RDBMS for keeping payment/ledger/registration meta data.
+
+3.6.1 Deficiencies in mapping business rules and not implementing
+ii. Validation weakness in respect of Invoice Furnishing Facility: As per
+
+
+```
 
 The consensus protocol engaged by an entry proposal provides for the nature of the ledger as depicted in Table 1.2.1. Distributed Ledger Technology, commonly known as Blockchain, ensures tamper-evident audit trails in electronic form and caught mainstream attention as the underlying technology of BitCoin: providing for asset transfers in a peer-to-peer using the proof-of-work consensus protocol.
 
@@ -55,7 +77,9 @@ The consensus protocol engaged by an entry proposal provides for the nature of t
 
 [ti_ref_2]. virtCurrnc2019
 - also provides for the drawbacks of proof-of-work consensus protocol as faced by Bitcoin
-`The underlying algorithms incorporated in these currencies control the supply of currency, without the need of a central bank controlling the money supply. For instance, the limit for the number of coins in the Bitcoin system is approaching 21 million. This is achieved by the gradual reduction in the rewards for mining the Bitcoins, giving it a deflationary feature. Compared to a central bank which uses subjective measures to control the money supply, the supremacy of programmatic rules in cryptocurrencies keeps the money supply rule fixed.`
+```
+The underlying algorithms incorporated in these currencies control the supply of currency, without the need of a central bank controlling the money supply. For instance, the limit for the number of coins in the Bitcoin system is approaching 21 million. This is achieved by the gradual reduction in the rewards for mining the Bitcoins, giving it a deflationary feature. Compared to a central bank which uses subjective measures to control the money supply, the supremacy of programmatic rules in cryptocurrencies keeps the money supply rule fixed.
+```
 
 
 
@@ -73,6 +97,22 @@ The consensus protocol engaged by an entry proposal provides for the nature of t
 ## 3. Distributed Ledger
 
 ## 4. Machine Analysis and Tax Assessment
+Out of the 1,334 deficiencies, 123 cases specifically related with the works
+contract services, with a revenue implication of ₹190.98 crore, which were
+caused due to incorrect availment of concessional rate of tax/exemptions on
+works contracts relating to construction of road, bridges, railways and
+earthwork, short discharge of liability on works contract services provided to
+Government authority/entity, short discharge of liability by builder/
+developer under RCM, irregularities in residential real estate/real estate
+projects and irregular availing of ITC on ongoing/completed project, not
+discharging GST on unaccounted ‘on-money’ income discovered by Income
+Tax authorities short discharge of tax liability in execution of metro projects.
+The general compliance deficiencies in filing GST returns, utilisation of ITC and
+discharge of tax liability were seen in 1,057 cases, involving 522 taxpayers,
+out of the 1,334 compliance deficiencies, which were mainly caused due to
+not declaring service codes and additional places of business in GST
+registration, mismatch in availment of ITC and short levy of tax and interest,
+involving an amount of ₹188.98 crore.[mata_ref_1]
 
 ## 5. Audit Compliance under Rules 56 and 57 of The GST Rules, 2017
 Section 35 of the Central GST Act, 2017 and Rules 56 and 57 of the Central GST Rules, 2017 provide for the legal evidentiary liabilities of taxpayers. GST being a consumption tax where each stage is taxed only on the value added by using input tax credit analysis; for the smooth processing of transactions, each taxable transaction be available for audit to determine the taxable additions of an entity correctly. The GST framework assigns every person a unique GST-Identification-Number which references the proposers and the acceptors of a transaction and such a transaction/ invoice is a block added to the block chain, that is to say, an entry made in the Distributed Ledger in the electronic form. The block/entry is owned as per the consensus protocol assigned to append the block/entry in the blockchain/ledger.
@@ -96,6 +136,6 @@ Section 35 of the Central GST Act, 2017 and Rules 56 and 57 of the Central GST R
 
 [lr_ref_1]. 73rprt_stand_commi_finance
 
-[ti_ref_3]. cag_report_2026
+[ti_ref_3], [mata_ref_1]. cag_report_2026
 
 [ti_ref_4]. gemini_blockchainArticle_link, bare Acts
