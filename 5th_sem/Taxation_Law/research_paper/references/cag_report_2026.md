@@ -247,7 +247,7 @@ iii. Inconsistencies in auto population: GSTN has implemented a system
 
 3.7.1 Not generating some IGST settlement reports
 Audit observed that that out of 31 IGST settlement reports envisaged for
-generation, GSTN was only generating 14 reports and 17 reports were not
+generation, GSTN was only generating 1439 reports and 17 reports were not
 being generated.
 Table 3.7: Details of settlement reports not being generated
 

@@ -31,40 +31,18 @@ The value chain in the cyberspace requires an extremely complex regulatory frame
 | Bharatiya Sakshaya Adhiniyam, 2023 | Section 61, 62 & 63 | Admissibility of electronic evidence |	Regular use of computer resource to create, store and process information for the purpose of the book-keeping |	Maintain usage and communication traces of computer resource used to produce and store the records |
 
 ### 1.2. Technological Implementations
-The GST Network, National Blockchain Framework by MeitY and The GST Chain by NIC are implementations of DLT and AI-based value chain systems in the cyberspace.
+The GST Network[ti_ref_gstn], National Blockchain Framework[ti_ref_nbf] by MeitY and The GST Chain[ti_ref_tgc] by NIC are implementations of DLT and AI-based value chain systems in the cyberspace. The 2026 audit report on GST-2024 by The CAG of India provided for total of 204 executive, GST appeal and GST audit commissionerates across 21 zones for the audit. The report observed that the Department/ Ministry accepted 903 out-of 1,334 compliance deviations and reported a recovery of ₹15.66 crore in 339 cases at the instance of the audit. The GST technology system developed by GSTN is a common and shared IT system between the Centre and States and keeps the ledger metadata in relational database management system while the invoice data in stored in a Big Data Store. In the fifth recommendation, the Hon'ble CAG of India highlights rectification of the invoice furnishing facility. As a deficiency, the invoice furnishing facility has been referred as a validation weakness under section 3.6.1 of the report. Additional compliance issues have been observed with regards to "mismatches in availing ITC" under section 7.4.4.[ti_ref_3] The DLT's proof-of-work protocol is a significant technological innovation poised to address such existing validation weaknesses by using cryptography algorithms to digitally sign documents, hashing to create compressed version of a digitally signed document, legislative mandate of retention to ensure availability of any hashed document on a distributed ledger which is guaranteed to immutably store the compressed version only. The retrieval mechanism for furnishing the invoices enforces the taxpayer to secure all registered digital data (original and hashed versions) for at least 6 years and, in any case of appeal, revision, proceedings or investigation for at least 1 year after the final disposal of the case. [ref_sec36_cgstAct2017]
 
-[ti_ref_3]
+## 3. Distributed Ledger Technology
+requirements from DLT: privacy and immutability
 
-```
-- Audit observed 1,334 compliance deficiencies involving ₹ 401.42 crore out of which, the Department accepted audit observations in respect of 903 cases with money value of ₹ 268.36 crore and reported recovery of ₹ 15.88 crore in 399 cases at the
-instance of audit.
-
-- Audit observed 1,334 compliance deviations with monetary impact of ` 401.42 crore.
-
-
-- the Ministry accepted audit observations in 903 cases with money value of ₹268.36 crore and reported recovery of ₹15.88 crore crore in 339 cases at the instance of audit.
-
-- Audit observed 1,334 compliance deviations with monetary impact of ` 401.42 crore.
-
-- CIBC: administration of indirect tax laws
-    - 49 GST Appeal Commissionerates, 48 GST Audit Commissionerates and, divisions and ranges under 107 GST executive commissionerates
-
-- Recommendation 5: GSTN may develop validations for enforcing eligibility for quarterly filing, discharging additional liability in GSTR 9, auto compute interest for delayed return filings, ensure timely filing of ITC -03 and rectify validation weakness in the invoice furnishing facility.
+one of the biggest weaknesses of the implementation of DLT by Bitcoin is the privacy.. all is on a public ledger for all to see
+Hawk fixes this
+hash it and keep it on the public ledger
 
 
-GST technology system developed by GSTN: a common and shared IT infrastructure between the Centre and States
-
-National Institute of Standards and Technology (NIST) had stated that it would stop using SHA-1 in its last remaining specified protocols
-
-GSTN leverages two data stores - Big Data Store for keeping large amount of
-invoice data and RDBMS for keeping payment/ledger/registration meta data.
-
-3.6.1 Deficiencies in mapping business rules and not implementing
-ii. Validation weakness in respect of Invoice Furnishing Facility: As per
-
-
-```
-
+Further, immutability? what is this?
+This is driven by the consensus protocol which is engaged by an entry proposal and provides for the nature of the distributed ledger.
 The consensus protocol engaged by an entry proposal provides for the nature of the ledger as depicted in Table 1.2.1. Distributed Ledger Technology, commonly known as Blockchain, ensures tamper-evident audit trails in electronic form and caught mainstream attention as the underlying technology of BitCoin: providing for asset transfers in a peer-to-peer using the proof-of-work consensus protocol.
 
 #### Table 1.2.1. Nature of consensus protocols
@@ -90,11 +68,6 @@ The underlying algorithms incorporated in these currencies control the supply of
 | 1/09/2021  | Implementation  of  Rule  59(6)  on  GST  Portal  from  Sept,  1;  GSTN  advises  tax payers to file their pending GSTR 3B at the earliest |
 | 1/09/2021 | Taxpayers  are  therefore  advised  not  to  create  6-digit  HSN  code  by  truncating/removing  the last two digits (including “00”) of a valid 8-digit HSN code. |
 | 03/08/2022 | the Goods and Service Tax Network has introduced a Single click Nil filing of GSTR-1|
-
-## 2. Centralized, Replicated and Distributed Systems
-
-
-## 3. Distributed Ledger
 
 ## 4. Machine Analysis and Tax Assessment
 Out of the 1,334 deficiencies, 123 cases specifically related with the works
