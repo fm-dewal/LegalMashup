@@ -7,16 +7,13 @@ The good and simple Goods and Services Tax (GST) framework in India demands rigo
 Goods and Sales Tax Network (GSTN), National Blockchain Framework, Indirect Taxes, Compliance Audit
 
 ## 1. INTRODUCTION
-For long humans have written of the existence of karma, an absolute ledger of cause and effect with severe penalty in cases of discrepancy. In the contemporary legal landscape, the introduction of Distributed Ledger Technology has gained world-wide attention on claims of being a distributed and "immutable" ledger.
+For long humans have written of the existence of karma, an absolute ledger of cause and effect with severe penalty in cases of discrepancy. In the contemporary legal landscape, the introduction of Distributed Ledger Technology has gained world-wide attention on claims of being a distributed and immutable ledger. The 2008 publication by Satoshi Nakamoto, "Bitcoin: A Peer-to-Peer Electronic Cash System"[int_ref_2] is built to store and organize transactions. The system utilized the proof-of-work protocol, a consensus-based update mechanism, that provided for the reliability and immutability of the transactions recorded in the system. Although India has observed a ban on digital peer-to-peer currency, the implementation of distributed ledgers are revolutionizing data identity management (e-KYC), ownership registries (including land), e-stamping and internal systems of financial service providers (including banking and taxation establishments).[int_ref_3]
 
-Curated datasets when fed into algorithms can readily reveal movements and actions of individuals while 2.5 quintillion bytes of data are being added per day to such datasets. However, such insights are restricted by principles of data localization, proliferation of bots and fake accounts, national security and incident of data breaches such as the leak of passwords of 137 million accounts in Canva, the leak credit card details of 500 million Marriot customers and, the complete access to 145 million accounts for 229 days on eBay. The principles of data localization provide for law enforcement, privacy and, growth of economy by creating employment and providing bargaining power.[int_ref_1] The Personal Data Protection Bill, 2019 aimed to regulate the symbiotic relationship between the data principal: The personal data provider; and, the data fiduciary: Collects and processes the data.
-
-In this article we discuss the contemporary legislative regulations and algorithms in the e-governance of GST framework and it's components, namely *list the taxes which have been subsumed into gst from the 73rd report of the standing committee of finance*
-
-data principal, fiduciaries
+Curated datasets when fed into algorithms can readily reveal movements and actions of individuals and are to be restricted by principles of data localization, proliferation of bots and fake accounts, national security and incident of data breaches such as the leak of passwords of 137 million accounts in Canva, the leak credit card details of 500 million Marriott customers and, the complete access to 145 million accounts for 229 days on eBay. The principles of data localization provide for law enforcement, privacy and, growth of economy by creating employment and providing bargaining power.[int_ref_1] The 2001 Bhoomi project in Karnataka is a notable development in e-governance enhanced transparency, efficiency and accessibility. However, institutional resistance, bureaucratic resistance and hesitancy to work with unregulated technology are significant challenges in the roll-outs of e-governance initiatives.[int_ref_4] The Personal Data Protection Bill, 2019 aimed to regulate the symbiotic relationship between The Data Principal: provides personal data; and, The Data Fiduciary: collects & processes data. [ti_ref_1]
 
 ### 1.1. Legislative Regulations
-Section 35 of the Central GST Act, 2017 and Rules 56 and 57 of the Central GST Rules, 2017 provide for the legal evidentiary liabilities of taxpayers. GST being a consumption tax where each stage is taxed only on the value added by using input tax credit analysis; for the smooth processing of transactions, each taxable transaction be available for audit to determine the taxable additions of an entity correctly. The GST framework assigns every person a unique GST-Identification-Number which references the proposers and the acceptors of a transaction and such a transaction/ invoice is a block added to the block chain, that is to say, an entry made in the Distributed Ledger in the electronic form. The block/entry is owned as per the consensus protocol assigned to append the block/entry in the blockchain/ledger.
+In 2013, The 73rd Report by The Parliament's Standing Committee on Finance on the 115th Amendment Bill, 2011 for The Constitution of India recommends GST for removing cascading of taxes under the indirect tax system and discusses the term "value chain" of goods and services which could allow for the input tax credit regulation leading to a "reduced cost of goods and services".[lr_ref_1]
+The value chain in the cyberspace requires an extremely complex regulatory framework. Table 1.1.1 provides some of the contemporary Indian statues for the regulatory framework of a value chain in the cyberspace. [ti_ref_4]
 
 #### Table 1.1.1. Statutory Provisions and Rules
 | Act/ Rule	| Section/Rule	| Legislative Focus	| Impact on Taxpayer	| Impact on Technology |
@@ -33,8 +30,19 @@ Section 35 of the Central GST Act, 2017 and Rules 56 and 57 of the Central GST R
 | CGST Rules, 2017 |	Rule 85, 86 & 87 |	Electronic liability register, electronic credit ledger, electronic cash ledger |	Detailed reconciliation of digital books with GST portal data | Integration between Accounting software and GST portal using APIs |
 | Bharatiya Sakshaya Adhiniyam, 2023 | Section 61, 62 & 63 | Admissibility of electronic evidence |	Regular use of computer resource to create, store and process information for the purpose of the book-keeping |	Maintain usage and communication traces of computer resource used to produce and store the records |
 
-
 ### 1.2. Technological Implementations
+The GST Network, National Blockchain Framework by MeitY and The GST Chain by NIC are implementations of DLT and AI-based value chain systems in the cyberspace.
+
+[ti_ref_3]
+
+'''
+    Audit observed 1,334
+    compliance deficiencies involving ₹ 401.42 crore out of which, the Department
+    accepted audit observations in respect of 903 cases with money value of
+    ₹ 268.36 crore and reported recovery of ₹ 15.88 crore in 399 cases at the
+    instance of audit.
+'''
+
 The consensus protocol engaged by an entry proposal provides for the nature of the ledger as depicted in Table 1.2.1. Distributed Ledger Technology, commonly known as Blockchain, ensures tamper-evident audit trails in electronic form and caught mainstream attention as the underlying technology of BitCoin: providing for asset transfers in a peer-to-peer using the proof-of-work consensus protocol.
 
 #### Table 1.2.1. Nature of consensus protocols
@@ -43,6 +51,13 @@ The consensus protocol engaged by an entry proposal provides for the nature of t
 | **proof-of-work**      | Decentralized, proven resilience             | 51% majority attack, massive computational energy requirement  |
 | **proof-of-authority** | throughput, finality, legally verified nodes | data localization and concentration, small authority pool      |
 | **proof-of-stake**     | energy efficient, faster                     | wealth concentration, nothing-at-stake                         |
+
+
+[ti_ref_2]. virtCurrnc2019
+- also provides for the drawbacks of proof-of-work consensus protocol as faced by Bitcoin
+`The underlying algorithms incorporated in these currencies control the supply of currency, without the need of a central bank controlling the money supply. For instance, the limit for the number of coins in the Bitcoin system is approaching 21 million. This is achieved by the gradual reduction in the rewards for mining the Bitcoins, giving it a deflationary feature. Compared to a central bank which uses subjective measures to control the money supply, the supremacy of programmatic rules in cryptocurrencies keeps the money supply rule fixed.`
+
+
 
 ### Table 1.1. Legal mandates for removal of difficulties
 | Date of decision | Order |
@@ -60,6 +75,7 @@ The consensus protocol engaged by an entry proposal provides for the nature of t
 ## 4. Machine Analysis and Tax Assessment
 
 ## 5. Audit Compliance under Rules 56 and 57 of The GST Rules, 2017
+Section 35 of the Central GST Act, 2017 and Rules 56 and 57 of the Central GST Rules, 2017 provide for the legal evidentiary liabilities of taxpayers. GST being a consumption tax where each stage is taxed only on the value added by using input tax credit analysis; for the smooth processing of transactions, each taxable transaction be available for audit to determine the taxable additions of an entity correctly. The GST framework assigns every person a unique GST-Identification-Number which references the proposers and the acceptors of a transaction and such a transaction/ invoice is a block added to the block chain, that is to say, an entry made in the Distributed Ledger in the electronic form. The block/entry is owned as per the consensus protocol assigned to append the block/entry in the blockchain/ledger.
 
 1. network logs of authorized nodes: malice-assessment of peers based on of APIs accessed and data provided
 2. erroneous entries and front-end validations: prevention of frequent data-entry errors and adequate override mechanisms
@@ -70,4 +86,16 @@ The consensus protocol engaged by an entry proposal provides for the nature of t
 ## References
 - Shweta Desai and Kumkum Shah: Gst As A Tool To Curb Black Money, 9 CPJLJ (2019) 288
 
-[int_ref_1]. Jt. Comm. on the Personal Data Protection Bill, 2019, Report on the Personal Data Protection Bill, 2019, 17th Lok Sabha (2021) (Chairperson: P. P. Chaudhary).
+[int_ref_1], [ti_ref_1]. Jt. Comm. on the Personal Data Protection Bill, 2019, Report on the Personal Data Protection Bill, 2019, 17th Lok Sabha (2021) (Chairperson: P. P. Chaudhary).
+
+[int_ref_2]. reference to bitcoin paper by Satoshi Nakamoto
+
+[int_ref_3], [ti_ref_2]. virtCurrnc2019
+
+[int_ref_4]. art_egov
+
+[lr_ref_1]. 73rprt_stand_commi_finance
+
+[ti_ref_3]. cag_report_2026
+
+[ti_ref_4]. gemini_blockchainArticle_link, bare Acts
