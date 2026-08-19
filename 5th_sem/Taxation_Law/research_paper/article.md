@@ -45,7 +45,7 @@ Further, immutability? what is this?
 This is driven by the consensus protocol which is engaged by an entry proposal and provides for the nature of the distributed ledger.
 The consensus protocol engaged by an entry proposal provides for the nature of the ledger as depicted in Table 1.2.1. Distributed Ledger Technology, commonly known as Blockchain, ensures tamper-evident audit trails in electronic form and caught mainstream attention as the underlying technology of BitCoin: providing for asset transfers in a peer-to-peer using the proof-of-work consensus protocol.
 
-#### Table 1.2.1. Nature of consensus protocols
+#### Table 2.1. Nature of consensus protocols
 | Protocol               | Strengths                                    | Vulnerabilities                                                |
 | --                     | --                                           | --                                                             |
 | **proof-of-work**      | Decentralized, proven resilience             | 51% majority attack, massive computational energy requirement  |
@@ -61,7 +61,29 @@ The underlying algorithms incorporated in these currencies control the supply of
 
 
 
-### Table 1.1. Legal mandates for removal of difficulties
+## 3. Machine Analysis and Tax Assessment
+The general compliance deficiencies in filing GST returns,
+utilisation of ITC and
+discharge of tax liability were seen in 1,057 cases,
+involving 522 taxpayers,
+out of the 1,334 compliance deficiencies,
+which were mainly caused due to
+
+GST registration: not declaring service codes and additional places of business in ,
+ITC: mismatch in availment  and
+short levy of tax and interest,
+involving an amount of
+₹188.98 crore.[mata_ref_1]
+
+## 4. Conclusion
+### 4.1 Audit Compliance under Rules 56 and 57 of The GST Rules, 2017
+Section 35 of the Central GST Act, 2017 and Rules 56 and 57 of the Central GST Rules, 2017 provide for the legal evidentiary liabilities of taxpayers. GST being a consumption tax where each stage is taxed only on the value added by using input tax credit analysis; for the smooth processing of transactions, each taxable transaction be available for audit to determine the taxable additions of an entity correctly. The GST framework assigns every person a unique GST-Identification-Number which references the proposers and the acceptors of a transaction and such a transaction/ invoice is a block added to the block chain, that is to say, an entry made in the Distributed Ledger in the electronic form. The block/entry is owned as per the consensus protocol assigned to append the block/entry in the blockchain/ledger.
+
+1. network logs of authorized nodes: malice-assessment of peers based on of APIs accessed and data provided
+2. erroneous entries and front-end validations: prevention of frequent data-entry errors and adequate override mechanisms
+3. thinking logs, prompts and output of AI models: intelligence assessment of AI models based on thinking approach for AI-led features such as input tax credit match, refund notifications, tax evasion, invoice mismatch, compromised cryptography mechanism and others.
+
+### Table 4.1. Legal mandates for removal of difficulties
 | Date of decision | Order |
 | -- | -- |
 | 20/01/2026 | GSTAT Allows Leniency in Appeal Scrutiny Until July 2026 |
@@ -69,32 +91,6 @@ The underlying algorithms incorporated in these currencies control the supply of
 | 1/09/2021 | Taxpayers  are  therefore  advised  not  to  create  6-digit  HSN  code  by  truncating/removing  the last two digits (including “00”) of a valid 8-digit HSN code. |
 | 03/08/2022 | the Goods and Service Tax Network has introduced a Single click Nil filing of GSTR-1|
 
-## 3. Machine Analysis and Tax Assessment
-Out of the 1,334 deficiencies, 123 cases specifically related with the works
-contract services, with a revenue implication of ₹190.98 crore, which were
-caused due to incorrect availment of concessional rate of tax/exemptions on
-works contracts relating to construction of road, bridges, railways and
-earthwork, short discharge of liability on works contract services provided to
-Government authority/entity, short discharge of liability by builder/
-developer under RCM, irregularities in residential real estate/real estate
-projects and irregular availing of ITC on ongoing/completed project, not
-discharging GST on unaccounted ‘on-money’ income discovered by Income
-Tax authorities short discharge of tax liability in execution of metro projects.
-The general compliance deficiencies in filing GST returns, utilisation of ITC and
-discharge of tax liability were seen in 1,057 cases, involving 522 taxpayers,
-out of the 1,334 compliance deficiencies, which were mainly caused due to
-not declaring service codes and additional places of business in GST
-registration, mismatch in availment of ITC and short levy of tax and interest,
-involving an amount of ₹188.98 crore.[mata_ref_1]
-
-## 4. Audit Compliance under Rules 56 and 57 of The GST Rules, 2017
-Section 35 of the Central GST Act, 2017 and Rules 56 and 57 of the Central GST Rules, 2017 provide for the legal evidentiary liabilities of taxpayers. GST being a consumption tax where each stage is taxed only on the value added by using input tax credit analysis; for the smooth processing of transactions, each taxable transaction be available for audit to determine the taxable additions of an entity correctly. The GST framework assigns every person a unique GST-Identification-Number which references the proposers and the acceptors of a transaction and such a transaction/ invoice is a block added to the block chain, that is to say, an entry made in the Distributed Ledger in the electronic form. The block/entry is owned as per the consensus protocol assigned to append the block/entry in the blockchain/ledger.
-
-1. network logs of authorized nodes: malice-assessment of peers based on of APIs accessed and data provided
-2. erroneous entries and front-end validations: prevention of frequent data-entry errors and adequate override mechanisms
-3. thinking logs, prompts and output of AI models: intelligence assessment of AI models based on thinking approach for AI-led features such as input tax credit match, refund notifications, tax evasion, invoice mismatch, compromised cryptography mechanism and others.
-
-## 5. Conclusion
 
 ## References
 - Shweta Desai and Kumkum Shah: Gst As A Tool To Curb Black Money, 9 CPJLJ (2019) 288
