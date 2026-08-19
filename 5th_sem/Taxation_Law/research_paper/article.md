@@ -11,7 +11,7 @@ For long humans have written of the existence of karma, an absolute ledger of ca
 
 Curated datasets when fed into algorithms can readily reveal movements and actions of individuals while 2.5 quintillion bytes of data are being added per day to such datasets. However, such insights are restricted by principles of data localization, proliferation of bots and fake accounts, national security and incident of data breaches such as the leak of passwords of 137 million accounts in Canva, the leak credit card details of 500 million Marriot customers and, the complete access to 145 million accounts for 229 days on eBay. The principles of data localization provide for law enforcement, privacy and, growth of economy by creating employment and providing bargaining power.[int_ref_1] The Personal Data Protection Bill, 2019 aimed to regulate the symbiotic relationship between the data principal: The personal data provider; and, the data fiduciary: Collects and processes the data.
 
-In this article we discuss the contemporary legislative regulations and algorithms in the e-governance of GST framework and it's components, namely 
+In this article we discuss the contemporary legislative regulations and algorithms in the e-governance of GST framework and it's components, namely *list the taxes which have been subsumed into gst from the 73rd report of the standing committee of finance*
 
 data principal, fiduciaries
 
