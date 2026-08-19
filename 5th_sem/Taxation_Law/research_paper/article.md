@@ -6,7 +6,7 @@ The good and simple Goods and Services Tax (GST) framework in India demands rigo
 ## KEYWORDS:
 Goods and Sales Tax Network (GSTN), National Blockchain Framework, Indirect Taxes, Compliance Audit
 
-## 1. INTRODUCTION
+## 1. Introduction
 For long humans have written of the existence of karma, an absolute ledger of cause and effect with severe penalty in cases of discrepancy. In the contemporary legal landscape, the introduction of Distributed Ledger Technology has gained world-wide attention on claims of being a distributed and immutable ledger. The 2008 publication by Satoshi Nakamoto, "Bitcoin: A Peer-to-Peer Electronic Cash System"[int_ref_2] is built to store and organize transactions. The system utilized the proof-of-work protocol, a consensus-based update mechanism, that provided for the reliability and immutability of the transactions recorded in the system. Although India has observed a ban on digital peer-to-peer currency, the implementation of distributed ledgers are revolutionizing data identity management (e-KYC), ownership registries (including land), e-stamping and internal systems of financial service providers (including banking and taxation establishments).[int_ref_3]
 
 Curated datasets when fed into algorithms can readily reveal movements and actions of individuals and are to be restricted by principles of data localization, proliferation of bots and fake accounts, national security and incident of data breaches such as the leak of passwords of 137 million accounts in Canva, the leak credit card details of 500 million Marriott customers and, the complete access to 145 million accounts for 229 days on eBay. The principles of data localization provide for law enforcement, privacy and, growth of economy by creating employment and providing bargaining power.[int_ref_1] The 2001 Bhoomi project in Karnataka is a notable development in e-governance enhanced transparency, efficiency and accessibility. However, institutional resistance, bureaucratic resistance and hesitancy to work with unregulated technology are significant challenges in the roll-outs of e-governance initiatives.[int_ref_4] The Personal Data Protection Bill, 2019 aimed to regulate the symbiotic relationship between The Data Principal: provides personal data; and, The Data Fiduciary: collects & processes data. [ti_ref_1]
@@ -31,9 +31,9 @@ The value chain in the cyberspace requires an extremely complex regulatory frame
 | Bharatiya Sakshaya Adhiniyam, 2023 | Section 61, 62 & 63 | Admissibility of electronic evidence |	Regular use of computer resource to create, store and process information for the purpose of the book-keeping |	Maintain usage and communication traces of computer resource used to produce and store the records |
 
 ### 1.2. Technological Implementations
-The GST Network[ti_ref_gstn], National Blockchain Framework[ti_ref_nbf] by MeitY and The GST Chain[ti_ref_tgc] by NIC are implementations of DLT and AI-based value chain systems in the cyberspace. The 2026 audit report on GST-2024 by The CAG of India provided for total of 204 executive, GST appeal and GST audit commissionerates across 21 zones for the audit. The report observed that the Department/ Ministry accepted 903 out-of 1,334 compliance deviations and reported a recovery of ₹15.66 crore in 339 cases at the instance of the audit. The GST technology system developed by GSTN is a common and shared IT system between the Centre and States and keeps the ledger metadata in relational database management system while the invoice data in stored in a Big Data Store. In the fifth recommendation, the Hon'ble CAG of India highlights rectification of the invoice furnishing facility. As a deficiency, the invoice furnishing facility has been referred as a validation weakness under section 3.6.1 of the report. Additional compliance issues have been observed with regards to "mismatches in availing ITC" under section 7.4.4.[ti_ref_3] The DLT's proof-of-work protocol is a significant technological innovation poised to address such existing validation weaknesses by using cryptography algorithms to digitally sign documents, hashing to create compressed version of a digitally signed document, legislative mandate of retention to ensure availability of any hashed document on a distributed ledger which is guaranteed to immutably store the compressed version only. The retrieval mechanism for furnishing the invoices enforces the taxpayer to secure all registered digital data (original and hashed versions) for at least 6 years and, in any case of appeal, revision, proceedings or investigation for at least 1 year after the final disposal of the case. [ref_sec36_cgstAct2017]
+The GST Network[ti_ref_gstn], National Blockchain Framework[ti_ref_nbf] by MeitY and The GST Chain[ti_ref_tgc] by NIC are implementations of DLT and AI-based value chain systems in the cyberspace. The 2026 audit report on GST-2024 by The CAG of India provides for a total of 204 GST appeal, GST audit and executive commissionerates across 21 zones. The report observed that the Department/ Ministry accepted 903 out-of 1,334 compliance deviations and reported a recovery of ₹15.66 crore in 339 cases at the instance of the audit. The GST technology system developed by GSTN is a common and shared IT system between the Centre and States and keeps the ledger metadata in relational database management system while the invoice data in stored in a Big Data Store. In the fifth recommendation, the Hon'ble CAG of India highlights rectification of the invoice furnishing facility. As a deficiency, the invoice furnishing facility has been referred as a validation weakness under section 3.6.1 of the report. Additional compliance issues have been observed with regards to "mismatches in availing ITC" under section 7.4.4.[ti_ref_3] The DLT's proof-of-work protocol is a significant technological innovation poised to address such existing validation weaknesses by using cryptography algorithms to digitally sign documents, hashing to create compressed version of a digitally signed document, legislative mandate of retention to ensure availability of any hashed document on a distributed ledger which is guaranteed to immutably store the compressed version only. The retrieval mechanism for furnishing the invoices enforces the taxpayer to secure all registered digital data (original and hashed versions) for at least six years and, in any case of appeal, revision, proceedings or investigation for at least one year after the final disposal of the case. [ref_sec36_cgstAct2017]
 
-## 3. Distributed Ledger Technology
+## 2. Distributed Ledger Technology
 requirements from DLT: privacy and immutability
 
 one of the biggest weaknesses of the implementation of DLT by Bitcoin is the privacy.. all is on a public ledger for all to see
@@ -69,7 +69,7 @@ The underlying algorithms incorporated in these currencies control the supply of
 | 1/09/2021 | Taxpayers  are  therefore  advised  not  to  create  6-digit  HSN  code  by  truncating/removing  the last two digits (including “00”) of a valid 8-digit HSN code. |
 | 03/08/2022 | the Goods and Service Tax Network has introduced a Single click Nil filing of GSTR-1|
 
-## 4. Machine Analysis and Tax Assessment
+## 3. Machine Analysis and Tax Assessment
 Out of the 1,334 deficiencies, 123 cases specifically related with the works
 contract services, with a revenue implication of ₹190.98 crore, which were
 caused due to incorrect availment of concessional rate of tax/exemptions on
@@ -87,14 +87,14 @@ not declaring service codes and additional places of business in GST
 registration, mismatch in availment of ITC and short levy of tax and interest,
 involving an amount of ₹188.98 crore.[mata_ref_1]
 
-## 5. Audit Compliance under Rules 56 and 57 of The GST Rules, 2017
+## 4. Audit Compliance under Rules 56 and 57 of The GST Rules, 2017
 Section 35 of the Central GST Act, 2017 and Rules 56 and 57 of the Central GST Rules, 2017 provide for the legal evidentiary liabilities of taxpayers. GST being a consumption tax where each stage is taxed only on the value added by using input tax credit analysis; for the smooth processing of transactions, each taxable transaction be available for audit to determine the taxable additions of an entity correctly. The GST framework assigns every person a unique GST-Identification-Number which references the proposers and the acceptors of a transaction and such a transaction/ invoice is a block added to the block chain, that is to say, an entry made in the Distributed Ledger in the electronic form. The block/entry is owned as per the consensus protocol assigned to append the block/entry in the blockchain/ledger.
 
 1. network logs of authorized nodes: malice-assessment of peers based on of APIs accessed and data provided
 2. erroneous entries and front-end validations: prevention of frequent data-entry errors and adequate override mechanisms
 3. thinking logs, prompts and output of AI models: intelligence assessment of AI models based on thinking approach for AI-led features such as input tax credit match, refund notifications, tax evasion, invoice mismatch, compromised cryptography mechanism and others.
 
-## 6. Conclusion
+## 5. Conclusion
 
 ## References
 - Shweta Desai and Kumkum Shah: Gst As A Tool To Curb Black Money, 9 CPJLJ (2019) 288
