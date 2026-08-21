@@ -33,9 +33,17 @@ The implementation of value chain in the cyberspace requires an extremely comple
 ## 3. Technological Implementations
 In early 2021, The National Strategy on Blockchain by MeitY recommended advanced research in building a trusted public digital platform with key benefits such as "interoperability, scalability & performance, consensus mechanisms, security & privacy, key management, secure smart contracts and detection of vulnerabilities". The strategy calls upon MeitY and other ministries of The Government of India for regulatory frameworks, The National Informatics Centre (NIC) and NICSI to hoist the national level blockchain and The Standardisation Testing and Quality Certification (STQC) Directorate under MeitY to perform the testing and certification.
 
-The GST Network[ref_gstn], National Blockchain Framework[ref_nbf] by MeitY and The GST Chain[ti_ref_tgc] by NIC utilize implementations of DLT and AI-based value chain systems in the cyberspace. The GST Chain [dlt_ref_gstchain] has been launched by NIC's Centre of Excellence in Block Chain Technology allowing for private & secure storage of tax documents. The GST chain is piloted to remedy challenges of fake invoices, loss or damage, verification of input tax credit (ITC) claims and fly-by operators while providing a running ledger for tax liabilities. The GST technology system developed by GSTN is a common and shared IT system between the Centre and States and keeps the ledger metadata in relational database management system while the invoice data in stored in a Big Data Store.
+The National Blockchain Framework[ref_NationalStrategyBCT_Jan2021_final_0] by MeitY and The GST Chain by NIC utilize implementations of DLT and AI-based value chain systems in the cyberspace. The GST Chain launched by NIC's Centre of Excellence in Block Chain Technology allows for private & secure storage of tax documents. The GST chain is piloted to remedy challenges of fake invoices, loss or damage, verification of input tax credit (ITC) claims and fly-by operators while providing a running ledger for tax liabilities.[ref_Concept_Note_GST_Chain]
 
-The 2026 audit report on GST-2024 by The CAG of India provides for a total of 204 GST appeal, GST audit and executive commissionerates across 21 zones. The report observed that the Department/ Ministry accepted 903 out-of 1,334 compliance deviations and reported a recovery of ₹15.66 crore in 339 cases at the instance of the audit. In the fifth recommendation, the Hon'ble CAG of India highlights rectification of the invoice furnishing facility. As a deficiency, the invoice furnishing facility has been referred as a validation weakness under section 3.6.1 of the report. Additional compliance issues have been observed with regards to "mismatches in availing ITC" under section 7.4.4.[ti_ref_3]
+The 2026 audit report on GST-2024 by The CAG of India provides for a total of 204 GST appeal, GST audit and executive commissionerates across 21 zones. The report observed that the Department/ Ministry accepted 903 out-of 1,334 compliance deviations and reported a recovery of ₹15.66 crore in 339 cases at the instance of the audit. In the fifth recommendation, the Hon'ble CAG of India highlights rectification of the invoice furnishing facility. As a deficiency, the invoice furnishing facility has been referred as a validation weakness under section 3.6.1 of the report. Additional compliance issues have been observed with regards to "mismatches in availing ITC" under section 7.4.4. The GST technology system developed by GSTN is a common and shared IT system between the Centre and States and keeps the ledger metadata in relational database management system while the invoice data in stored in a Big Data Store.[ref_cag_report_2026]
+
+### Table 4.1. Recent Legal mandates with regards to GST
+| Date of decision | Order |
+| -- | -- |
+| 20/01/2026 | GSTAT Allows Leniency in Appeal Scrutiny Until July 2026 |
+| 1/09/2021  | Implementation  of  Rule  59(6)  on  GST  Portal  from  Sept,  1;  GSTN  advises  tax payers to file their pending GSTR 3B at the earliest |
+| 1/09/2021 | Taxpayers  are  therefore  advised  not  to  create  6-digit  HSN  code  by  truncating/removing  the last two digits (including “00”) of a valid 8-digit HSN code. |
+| 03/08/2022 | the Goods and Service Tax Network has introduced a Single click Nil filing of GSTR-1|
 
 
 ## 4. Distributed Ledger Technology
@@ -44,36 +52,23 @@ DLT, such as blockchain, directed acyclic graph, hashgraph, holochain and other,
 DLT's proof-of-work protocol is a significant technological innovation poised to address such existing validation weaknesses by using cryptography algorithms to digitally sign documents, hashing to create compressed version of a digitally signed document and legislative mandate of retention to ensure availability of any hashed document on a distributed ledger which is guaranteed to immutably store the compressed version only. The retrieval mechanism for furnishing the invoices enforces the taxpayer to secure all registered digital data (original and hashed versions) for at least six years and, in any case of appeal, revision, proceedings or investigation for at least one year after the final disposal of the case.[ref_sec36_cgstAct2017]
 
 The consensus-based validation mechanism of transactions [ref_steeringComm], [ref_virtCurrnc2019] provides legitimacy to a distributed ledger.
-The ledger is updated by the consensus protocol which is engaged by the entry proposal and provides for the nature of the ledger as depicted in Table 2.
+The ledger is updated by an entry proposal which engages the consensus protocol and provides for the nature of the ledger as depicted in Table 2.
 
-### Table 2. Consensus protocols in DLT
+### Table 2. Primitive Consensus protocols in DLT
 | Protocol               | Strengths                                    | Vulnerabilities                                                |
 | --                     | --                                           | --                                                             |
 | **Proof of Work**      | Decentralized, proven resilience             | 51% majority attack, massive computational energy requirement  |
 | **Proof of Authority** | Throughput, finality, legally verified nodes | Data localization and concentration, small authority pool      |
 | **Proof of Stake**     | Energy efficient, faster                     | Wealth concentration, nothing-at-stake                         |
 
-While the Proof of Work (PoW) secures the network through raw computational effort, Proof of Stake (PoS) replaces computational power with economic participation and Proof of Authority (PoA) assigns creation rights exclusively to pre-approved nodes known as "validators" whose identities are verified and publicly known. As a PoW, miners compete in a cryptographic race of trial-and-error to find a specific nonce (number once used) that produces a block hash below a target difficulty threshold to ensure deep and pervasive computation on document data. PoW security is maintained by the immense capital and energy investment required to execute the hardware computations. The first miner to solve the puzzle broadcasts the block, which is instantly verified by the broader network. PoW allows for highly decentralized  and immutable ledgers.
+While the Proof of Work (PoW) secures the network through raw computational effort, Proof of Stake (PoS) replaces computational power with economic participation and Proof of Authority (PoA) assigns creation rights exclusively to pre-approved nodes known as "validators" whose identities are verified and publicly known. Under the PoA regime, the validator instead of staking tokens or burning computing power rather stake their reputation, legal identity, or corporate credentials. If a validator acts maliciously, their identity is compromised, subjecting them to professional, contractual, or legal liability.
 
-Validators in PoS protocols lock up (stake) a native digital asset within the protocol to earn the right to propose and validate new blocks. Selection is typically pseudo-random, weighted heavily by the size of the stake. Under the PoA regime, the validator instead of staking tokens or burning computing power rather stake their reputation, legal identity, or corporate credentials. If a validator acts maliciously, their identity is compromised, subjecting them to professional, contractual, or legal liability.
+Validators in PoS protocols lock up (stake) a native digital asset within the protocol to earn the right to propose and validate new blocks. Selection is typically pseudo-random, weighted heavily by the size of the stake. As a PoW, miners compete in a cryptographic race of trial-and-error to find a specific nonce (number once used) that produces a block hash below a target difficulty threshold to ensure deep and pervasive computation on document data. PoW security is maintained by the immense capital and energy investment required to execute the hardware computations. The first miner to solve the puzzle broadcasts the block, which is instantly verified by the broader network. PoW allows for highly decentralized  and immutable ledgers.
 
 ## 5. Conclusion
 Section 35 of the Central GST Act, 2017 and Rules 56 and 57 of the Central GST Rules, 2017 provide for the legal evidentiary liabilities of taxpayers. GST being a consumption tax where each stage is taxed only on the value added by using input tax credit analysis.[ref_gst_chain] For the smooth processing of transactions, each taxable transaction is required for audit to determine the tax assessments of an entity correctly. The GST framework assigns every person a unique GST-Identification-Number which references the proposers and the acceptors of a transaction and such a transaction/ invoice is a block added to the block chain, that is to say, an entry made in the Distributed Ledger in the electronic form. The block/entry is owned as per the consensus protocol assigned to append the block/entry in the blockchain/ledger.
 
-
-1. network logs of authorized nodes: malice-assessment of peers based on of APIs accessed and data provided
-2. erroneous entries and front-end validations: prevention of frequent data-entry errors and adequate override mechanisms
-3. thinking logs, prompts and output of AI models
-4. intelligence assessment of AI models based on thinking approach for AI-led features such as input tax credit match, refunds and compliance deviations.
-
-### Table 4.1. Legal mandates for removal of difficulties
-| Date of decision | Order |
-| -- | -- |
-| 20/01/2026 | GSTAT Allows Leniency in Appeal Scrutiny Until July 2026 |
-| 1/09/2021  | Implementation  of  Rule  59(6)  on  GST  Portal  from  Sept,  1;  GSTN  advises  tax payers to file their pending GSTR 3B at the earliest |
-| 1/09/2021 | Taxpayers  are  therefore  advised  not  to  create  6-digit  HSN  code  by  truncating/removing  the last two digits (including “00”) of a valid 8-digit HSN code. |
-| 03/08/2022 | the Goods and Service Tax Network has introduced a Single click Nil filing of GSTR-1|
-
+To better comply with security and personal privacy together with assessment accuracy a legally grounded Distributed Ledger System needs to be available for public audit by government and private organisations. A taxpayer is expected to furnish all tax-related registered digital data (original and hashed versions) when sought for such an audit. Additionally, to ensure efficacy of the system, regular security compliance and accuracy compliance audits must be conducted on the subject matter of: 1. *The Network Logs of Authorized Nodes*: malice-assessment of peers based on of APIs accessed and data provided; 2. *Erroneous Entries and Front-End Validations*: prevention of frequent data-entry errors and adequate override mechanisms for tax officers; 3. *Thinking Logs, Prompts and Output of AI models*: human oversight of AI model to reduce instances of AI hallucinations and ensure consistent positive training; 4. *Intelligence Assessment of AI Models*: assess the thinking approach for AI-led features such as input tax credit match, refunds and compliance deviations.
 
 ## References
 [int_ref_iks||]
