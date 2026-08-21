@@ -37,15 +37,6 @@ The National Blockchain Framework[ref_NationalStrategyBCT_Jan2021_final_0] by Me
 
 The 2026 audit report on GST-2024 by The CAG of India provides for a total of 204 GST appeal, GST audit and executive commissionerates across 21 zones. The report observed that the Department/ Ministry accepted 903 out-of 1,334 compliance deviations and reported a recovery of ₹15.66 crore in 339 cases at the instance of the audit. In the fifth recommendation, the Hon'ble CAG of India highlights rectification of the invoice furnishing facility. As a deficiency, the invoice furnishing facility has been referred as a validation weakness under section 3.6.1 of the report. Additional compliance issues have been observed with regards to "mismatches in availing ITC" under section 7.4.4. The GST technology system developed by GSTN is a common and shared IT system between the Centre and States and keeps the ledger metadata in relational database management system while the invoice data in stored in a Big Data Store.[ref_cag_report_2026]
 
-### Table 4.1. Recent Legal mandates with regards to GST
-| Date of decision | Order |
-| -- | -- |
-| 20/01/2026 | GSTAT Allows Leniency in Appeal Scrutiny Until July 2026 |
-| 1/09/2021  | Implementation  of  Rule  59(6)  on  GST  Portal  from  Sept,  1;  GSTN  advises  tax payers to file their pending GSTR 3B at the earliest |
-| 1/09/2021 | Taxpayers  are  therefore  advised  not  to  create  6-digit  HSN  code  by  truncating/removing  the last two digits (including “00”) of a valid 8-digit HSN code. |
-| 03/08/2022 | the Goods and Service Tax Network has introduced a Single click Nil filing of GSTR-1|
-
-
 ## 4. Distributed Ledger Technology
 DLT, such as blockchain, directed acyclic graph, hashgraph, holochain and other, can facilitate tamper-proof, privacy-protecting decentralized record-keeping. In 2019, the Steering Committee Report on Fintech Related Issues observed that "digitising the supply chain can remove the inefficiencies and lower risks in trade finance in India, by solving the issues of authentication of identity of companies, authorisation of signatories, validation of documents, ownership validation and payments."[dlt_ref_steeringComm]
 
