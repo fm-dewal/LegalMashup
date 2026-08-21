@@ -7,7 +7,7 @@ The good and simple Goods and Services Tax (GST) framework in India demands rigo
 Goods and Sales Tax Network (GSTN), National Blockchain Framework, Indirect Taxes, Compliance Audit
 
 ## 1. Introduction
-Under the Vedic traditions, the karma patha of linking words in overlapping pairs forms a basic transaction chain to enable error detection in oral renditions. Similarly, under the jata patha technique, words were braided like hair in prescribed repetitive pattern in reverse and forward order providing a robust localized cryptographic sequence and self-correcting rendition.[ref_gem_iks] In the contemporary legal landscape, the introduction of Distributed Ledger Technology has gained world-wide attention on claims of being an immutable ledger. The 2008 publication by Satoshi Nakamoto, "Bitcoin: A Peer-to-Peer Electronic Cash System"[ref_2008_bitcoin] is built to store and organize transactions. The system utilized the proof-of-work protocol, a consensus-based update mechanism, that provided for the reliability and immutability of the transactions recorded in the system. Although India has observed a ban on digital peer-to-peer currency, other applications of distributed ledgers are revolutionizing data identity management (e-KYC), ownership registries (including land), e-stamping and internal systems of financial service providers (including banking and taxation establishments).[ref_virtCurrnc2019]
+Under the Vedic traditions, the karma patha of linking words in overlapping pairs forms a basic transaction chain to enable error detection in oral renditions. Similarly, under the jata patha technique, words were braided like hair in prescribed repetitive pattern in reverse and forward order providing a robust localized cryptographic sequence and self-correcting rendition.[ref_gemini_iks] In the contemporary legal landscape, the introduction of Distributed Ledger Technology has gained world-wide attention on claims of being an immutable ledger. The 2008 publication by Satoshi Nakamoto, "Bitcoin: A Peer-to-Peer Electronic Cash System"[ref_2008_bitcoin] is built to store and organize transactions. The system utilized the proof-of-work protocol, a consensus-based update mechanism, that provided for the reliability and immutability of the transactions recorded in the system. Although India has observed a ban on digital peer-to-peer currency, other applications of distributed ledgers are revolutionizing data identity management (e-KYC), ownership registries (including land), e-stamping and internal systems of financial service providers (including banking and taxation establishments).[ref_virtCurrnc2019]
 
 Curated datasets when fed into algorithms can readily reveal movements and actions of individuals and are to be restricted by principles of data localization, proliferation of bots and fake accounts, national security and incident of data breaches such as the leak of passwords of 137 million accounts in Canva, the leak credit card details of 500 million Marriott customers and, the complete access to 145 million accounts for 229 days on eBay. The principles of data localization enable law enforcement, privacy and, growth of economy by creating employment and providing bargaining power.[ref_jpc_personalDataBill] The 2001 Bhoomi project in Karnataka is a notable development in e-governance enhanced transparency, efficiency and accessibility. However, institutional resistance, bureaucratic resistance and hesitancy to work with unregulated technology are significant challenges in the roll-out of e-governance initiatives.[ref_art_egov] The Personal Data Protection Bill, 2019 aimed to regulate the symbiotic relationship between The Data Principal: provides personal data; and, The Data Fiduciary: collects & processes data.[ref_jpc_personalDataBill]
 
@@ -38,7 +38,7 @@ The National Blockchain Framework[ref_NationalStrategyBCT_Jan2021_final_0] by Me
 The 2026 audit report on GST-2024 by The CAG of India provides for a total of 204 GST appeal, GST audit and executive commissionerates across 21 zones. The report observed that the Department/ Ministry accepted 903 out-of 1,334 compliance deviations and reported a recovery of ₹15.66 crore in 339 cases at the instance of the audit. In the fifth recommendation, the Hon'ble CAG of India highlights rectification of the invoice furnishing facility. As a deficiency, the invoice furnishing facility has been referred as a validation weakness under section 3.6.1 of the report. Additional compliance issues have been observed with regards to "mismatches in availing ITC" under section 7.4.4. The GST technology system developed by GSTN is a common and shared IT system between the Centre and States and keeps the ledger metadata in relational database management system while the invoice data in stored in a Big Data Store.[ref_cag_report_2026]
 
 ## 4. Distributed Ledger Technology
-DLT, such as blockchain, directed acyclic graph, hashgraph, holochain and other, can facilitate tamper-proof, privacy-protecting decentralized record-keeping. In 2019, the Steering Committee Report on Fintech Related Issues observed that "digitising the supply chain can remove the inefficiencies and lower risks in trade finance in India, by solving the issues of authentication of identity of companies, authorisation of signatories, validation of documents, ownership validation and payments."[dlt_ref_steeringComm]
+DLT, such as blockchain, directed acyclic graph, hashgraph, holochain and other, can facilitate tamper-proof, privacy-protecting decentralized record-keeping. In 2019, the Steering Committee Report on Fintech Related Issues observed that "digitising the supply chain can remove the inefficiencies and lower risks in trade finance in India, by solving the issues of authentication of identity of companies, authorisation of signatories, validation of documents, ownership validation and payments."[ref_steeringComm]
 
 DLT's proof-of-work protocol is a significant technological innovation poised to address such existing validation weaknesses by using cryptography algorithms to digitally sign documents, hashing to create compressed version of a digitally signed document and legislative mandate of retention to ensure availability of any hashed document on a distributed ledger which is guaranteed to immutably store the compressed version only. The retrieval mechanism for furnishing the invoices enforces the taxpayer to secure all registered digital data (original and hashed versions) for at least six years and, in any case of appeal, revision, proceedings or investigation for at least one year after the final disposal of the case.[ref_sec36_cgstAct2017]
 
@@ -54,30 +54,32 @@ The ledger is updated by an entry proposal which engages the consensus protocol 
 
 While the Proof of Work (PoW) secures the network through raw computational effort, Proof of Stake (PoS) replaces computational power with economic participation and Proof of Authority (PoA) assigns creation rights exclusively to pre-approved nodes known as "validators" whose identities are verified and publicly known. Under the PoA regime, the validator instead of staking tokens or burning computing power rather stake their reputation, legal identity, or corporate credentials. If a validator acts maliciously, their identity is compromised, subjecting them to professional, contractual, or legal liability.
 
-Validators in PoS protocols lock up (stake) a native digital asset within the protocol to earn the right to propose and validate new blocks. Selection is typically pseudo-random, weighted heavily by the size of the stake. As a PoW, miners compete in a cryptographic race of trial-and-error to find a specific nonce (number once used) that produces a block hash below a target difficulty threshold to ensure deep and pervasive computation on document data. PoW security is maintained by the immense capital and energy investment required to execute the hardware computations. The first miner to solve the puzzle broadcasts the block, which is instantly verified by the broader network. PoW allows for highly decentralized  and immutable ledgers.
+Validators in PoS protocols lock up (stake) a native digital asset within the protocol to earn the right to propose and validate new blocks. Selection is typically pseudo-random, weighted heavily by the size of the stake. As a PoW, miners compete in a cryptographic race of trial-and-error to find a specific nonce (number once used) that produces a block hash below a target difficulty threshold to ensure deep and pervasive computation on document data. PoW security is maintained by the immense capital and energy investment required to execute the hardware computations. The first miner to solve the puzzle broadcasts the block, which is instantly verified by the broader network. PoW allows for highly decentralized  and immutable ledgers. [ref_gemini_IndianTaxLaw]
 
 ## 5. Conclusion
-Section 35 of the Central GST Act, 2017 and Rules 56 and 57 of the Central GST Rules, 2017 provide for the legal evidentiary liabilities of taxpayers. GST being a consumption tax where each stage is taxed only on the value added by using input tax credit analysis.[ref_gst_chain] For the smooth processing of transactions, each taxable transaction is required for audit to determine the tax assessments of an entity correctly. The GST framework assigns every person a unique GST-Identification-Number which references the proposers and the acceptors of a transaction and such a transaction/ invoice is a block added to the block chain, that is to say, an entry made in the Distributed Ledger in the electronic form. The block/entry is owned as per the consensus protocol assigned to append the block/entry in the blockchain/ledger.
+Section 35 of the Central GST Act, 2017 and Rules 56 and 57 of the Central GST Rules, 2017 provide for the legal evidentiary liabilities of taxpayers. GST being a consumption tax where each stage is taxed only on the value added by using input tax credit analysis.[ref_Concept_Note_GST_Chain] For the smooth processing of transactions, each taxable transaction is required for audit to determine the tax assessments of an entity correctly. The GST framework assigns every person a unique GST-Identification-Number which references the proposers and the acceptors of a transaction and such a transaction/ invoice is a block added to the block chain, that is to say, an entry made in the Distributed Ledger in the electronic form. The block/entry is owned as per the consensus protocol assigned to append the block/entry in the blockchain/ledger.
 
 To better comply with security and personal privacy together with assessment accuracy a legally grounded Distributed Ledger System needs to be available for public audit by government and private organisations. A taxpayer is expected to furnish all tax-related registered digital data (original and hashed versions) when sought for such an audit. Additionally, to ensure efficacy of the system, regular security compliance and accuracy compliance audits must be conducted on the subject matter of: 1. *The Network Logs of Authorized Nodes*: malice-assessment of peers based on of APIs accessed and data provided; 2. *Erroneous Entries and Front-End Validations*: prevention of frequent data-entry errors and adequate override mechanisms for tax officers; 3. *Thinking Logs, Prompts and Output of AI models*: human oversight of AI model to reduce instances of AI hallucinations and ensure consistent positive training; 4. *Intelligence Assessment of AI Models*: assess the thinking approach for AI-led features such as input tax credit match, refunds and compliance deviations.
 
 ## References
-[int_ref_iks||]
-[int_ref_2]
-
-
-Shweta Desai and Kumkum Shah: Gst As A Tool To Curb Black Money, 9 CPJLJ (2019) 288
-
-[int_ref_1], [ti_ref_1]. Jt. Comm. on the Personal Data Protection Bill, 2019, Report on the Personal Data Protection Bill, 2019, 17th Lok Sabha (2021) (Chairperson: P. P. Chaudhary).
-
-[int_ref_2]. reference to bitcoin paper by Satoshi Nakamoto
-
-[int_ref_3], [ti_ref_2]. virtCurrnc2019
-
-[int_ref_4]. art_egov
-
-[lr_ref_1]. 73rprt_stand_commi_finance
-
-[ti_ref_3], [mata_ref_1]. cag_report_2026
-
-[ti_ref_4]. gemini_blockchainArticle_link, bare Acts
+- *ref_gemini_iks*
+- *ref_2008_bitcoin*: Satoshi Nakamoto, "Bitcoin: A Peer-to-Peer Electronic Cash System"
+- *ref_virtCurrnc2019*: Report of the Committee to propose specific actions to be taken in relation to Virtual Currencies, Office order: F No 7/2/2014-Cy.II, Government of India, Ministry of Finance, Department of Economic Affairs,
+- *ref_jpc_personalDataBill*: LOK SABHA REPORT OF THE JOINT COMMITTEE ON THE PERSONAL DATA PROTECTION BILL, 2019 SEVENTEENTH LOK SABHA
+- *ref_art_egov*: Anhad Singh, Emerging E-Governance: Its Role in Citizen-Centric Governance, 18.2 UILS (2024) 241
+- *ref_73rprt_stand_commi_finance*: SEVENTY THIRD REPORT STANDING COMMITTEE ON FINANCE (2012-2013) (FIFTEENTH LOK SABHA) THE CONSTITUTION (ONE HUNDRED FIFTEENTH AMENDMENT) BILL, 2011
+- *ref_gemini_blockchainArticle_link*:
+- ref_bare_Acts:
+    - IT Act, 2000;
+    - IT (CA) Rules, 2000;
+    - Digital Personal Data Protection Act, 2023;
+    - IT (SPDI) Rules, 2011;
+    - Central GST Act, 2017;
+    - CGST Rules, 2017;
+    - Bharatiya Sakshaya Adhiniyam, 2023
+- *ref_NationalStrategyBCT_Jan2021_final_0*: National Strategy on Blockchain, Government of India, Ministry of Electronics and Information Technology (MeitY), January 2021
+- *ref_Concept_Note_GST_Chain*: Concept Paper on GST Chain, Center of Excellence in Block Chain Technology, National Informatics Center, Bengaluru
+- *ref_cag_report_2026*: Report of The Comptroller and Auditor General of India for the period ended March 2024, Union Government, Department of Revenue (Indirect Taxes - Goods and Services Tax), Report No. 20 of 2026 (Compliance Audit - Civil)
+- *ref_steeringComm*: Report of the Steering Committee on Fintech Related Issues [1st January, 2019]
+- *ref_sec36_cgstAct2017*
+- *ref_gemini_IndianTaxLaw*
