@@ -78,7 +78,7 @@ Case Laws §7
   - 7 judges bench
   - §7. arbitration agreement when void ab-initio?
       - Download from SCC
-      - FILE: TP_2025_interplay
+      - FILE: TP_2025_interplay: [text](../../../WIP_LegalMashup_Down/downs/cases/TP_2024_interplay_between_arbitral_agreements_inRe.pdf)
 
 2. KK Modi v. KN Modi, 1998
   - SC laid down test on valid agreement
