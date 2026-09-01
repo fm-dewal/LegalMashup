@@ -78,11 +78,13 @@ AsstPP: practice in the Court of Magistrate
 §19(2). one or more assistant public prosecutor
 
 §19(3). without prejudice to §19(1, 2)
-- if no asstPP is available
+- scarcity, if no asstPP is available
 - DM may appoint a person to be in-charge of the case
 - any other person to be asstPP
+    - qualifications: LLB, Bar Council registration,
 - after giving 14 days of notice to the State Government
 
-Proviso: no police officer if
+Proviso: CoI@50: separation of judiciary and executive
+- no police officer if
 - (b) below the rank of inspector
 - (a) participate in the investigation into the offence with respect to which the accused is being prosecuted
