@@ -39,10 +39,10 @@ depending upon violation by mortgagor
 termination of contract upon default of payment: right to foreclose/ sale
 
 (a) conditional sale/ anomalous
-  - may institute suite to foreclose
-  - usufructuary: cannot institute suite for sale
+  - may institute suit to foreclose
+  - usufructuary: cannot institute suit for sale
 
-(b) mortgagor not authorized to institute suite of foreclose
+(b) mortgagor not authorized to institute suit of foreclose
 
 (c) mortgagee of work of public interest cannot foreclose or sale
 
