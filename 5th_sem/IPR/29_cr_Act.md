@@ -208,28 +208,3 @@ concept of compulsory licensing, benefit for disabled
 #### §32A. licencing
 
 #### §32B. termination of licence
-
-### Ch VII. copyright societies §36, §36A
-
-### Ch VIII. broadcast protection rights §37, §38, §39
-
-#### §37
-#### §38
-#### §38B
-#### §39
-
-other important sections: §39A, §50, §51
-
-### Ch IX. international copyright
-
-### Ch X. registration of copyright
-
-### Ch XI. Copyright infringement §52
-
-### Ch XII. Civil remedies
-
-### Ch XIII. offences
-
-### Ch XIV. appeals
-
-### Ch XV. miscellaneous
