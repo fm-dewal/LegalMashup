@@ -49,9 +49,9 @@ Read more at: https://www.scconline.com/blog/post/2021/10/29/where-jail-is-the-r
 
 
 ## Draft
-## IN THE HON"BLE COURT OF THE 3rd ADDL DISTRICT & SESSIONS JUDGE, DEHRADUN
+## IN THE HON'BLE COURT OF THE JUDICIAL MAGISTRATE III, DEHRADUN
 
-CRIMINAL MISC. BAIL APPLICATION NO. ______ OF 2026
+CRIMINAL MISC. BAIL APPLICATION NO. 66 OF 2026
 
 ## IN THE MATTER OF:
 Sri Alok Verma, S/o Late Shri Ramesh Verma,
@@ -85,11 +85,9 @@ Police Station Dalanwala, Dehradun) —————— RESPONDENT
 
 5. THAT the Applicant undertakes to fully cooperate with the ongoing police investigation, appear before the investigating officer or this Hon’ble Court as and when summoned, and will not tamper with any prosecution evidence or influence witnesses in any manner.
 
-6. THAT the Applicant is in judicial custody since 21.09.2026. The police investigation is substantially complete, and the entire recovery of the alleged stolen property has already been effected by the investigating agency[cite: 6].
+6. THAT in light of the settled legal position that bail is the rule and jail is the exception, and given that custodial interrogation is no longer required, there is no impediment in granting the concession of regular bail
 
-7. THAT in light of the settled legal position that bail is the rule and jail is the exception, and given that custodial interrogation is no longer required, there is no impediment in granting the concession of regular bail
-
-8. THAT the principle of criminal jurisprudence dictates that "bail is the rule and jail is the exception," and continued incarceration of the Applicant prior to the commencement of trial would cause irreparable prejudice and violate his fundamental right to personal liberty under Article 21 of the Constitution of India.
+7. THAT continued incarceration of the Applicant prior to the commencement of trial would cause irreparable prejudice and violate his fundamental right to personal liberty under Article 21 of the Constitution of India.
 
 ## PRAYER
 
@@ -101,12 +99,13 @@ PLACE: Dehradun, Uttarakhand
 
 
 APPLICANT / ACCUSED
+
 (Sri Alok Verma)
 
 THROUGH COUNSEL
-[Advocate Signature]
-Counsel for the Petitioner / Accused
-Enrollment No.: UK/2024/______
+
+Counsel for the Applicant / Accused
+Enrollment No.: UK/2024/9283313233
 
 
 ## AFFIDAVIT IN SUPPORT OF BAIL APPLICATION
@@ -114,7 +113,7 @@ Enrollment No.: UK/2024/______
 I, Sri Alok Verma, S/o Late Shri Ramesh Verma, aged about 28 years, resident of 12, Subhash Road, Dehradun, do hereby solemnly affirm and state on oath as under:
 
 1. That I am the applicant/accused in the above-referenced criminal bail application, and as such, am fully conversant with the facts and circumstances of the case.
-2. That the contents of paragraphs 1 to 8 of the accompanying bail application are true and correct to my knowledge and belief, and nothing material has been concealed therefrom.
+2. That the contents of paragraphs 1 to 7 of the accompanying bail application are true and correct to my knowledge and belief, and nothing material has been concealed therefrom.
 
 DEPONENT
 (Sri Alok Verma)
