@@ -29,26 +29,28 @@ The objective of criminal pleadings is to establish penal liability, state inter
 
 Drafting in criminal law is governed by strict tenets designed to prevent ambiguity, eliminate frivolous prosecutions, and ensure procedural fairness. The core principles include:
 
-1. A criminal complaint or petition must state the primary material facts (Facta Probanda) constituting the crime. Facta Probantia (Witnesses, documentary exhibits, and forensic trails) must be listed in the schedule or police report but should not clutter the substantive operative paragraphs of the petition or complaint.
+1. A criminal complaint or petition must state the primary material facts (Facta Probanda) constituting the crime.
 
-2. Criminal drafts must state material facts with absolute exactness regarding dates, times, locations, and specific overt acts attributed to each accused person. Vague or generalized accusations ("the accused persons used to harass...", "on several occasions over a period of time") vitiate the credibility of the draft and prejudices the accused's right to mount a meaningful defense (violating the principle of fair trial).
+2. Facta Probantia (Witnesses, documentary exhibits, and forensic trails) must be listed in the schedule or police report but should not clutter the substantive operative paragraphs of the petition or complaint.
 
-3. Every substantive criminal petition, complaint, or bail application must conclude with a formal verification clause and a duly sworn supporting affidavit, affirming that the contents are true to personal knowledge and belief.
+3. Criminal drafts must state material facts with absolute exactness regarding dates, times, locations, and specific overt acts attributed to each accused person. Vague or generalized accusations ("the accused persons used to harass...", "on several occasions over a period of time") vitiate the credibility of the draft and prejudices the accused's right to mount a meaningful defense (violating the principle of fair trial).
 
-4. Audi alteram partem (Hear the other side)
+4. Every substantive criminal petition, complaint, or bail application must conclude with a formal verification clause and a duly sworn supporting affidavit, affirming that the contents are true to personal knowledge and belief.
 
-5. Actus reus non facit reum nisi mens sit rea (An act does not make a person guilty unless the mind is also guilty)
+5. Audi alteram partem (Hear the other side)
 
-6. Allegans contraria non est audiendus (A person alleging contradictory facts is not to be heard)
+6. Actus reus non facit reum nisi mens sit rea (An act does not make a person guilty unless the mind is also guilty)
+
+7. Allegans contraria non est audiendus (A person alleging contradictory facts is not to be heard)
   - A litigant cannot blow hot and cold in the same breath.
 
-7. Nemo tenetur seipsum accusare (No person is bound to accuse themselves)
+8. Nemo tenetur seipsum accusare (No person is bound to accuse themselves)
 
-8. Iura novit curia (The court knows the law)
+9. Iura novit curia (The court knows the law)
 
-9. Verba intentioni, non contra, debent inservire (Words ought to be subservient to the intent)
+10. Verba intentioni, non contra, debent inservire (Words ought to be subservient to the intent)
 
-10. Expressio unius est exclusio alterius (Express mention of one thing implies the exclusion of another)
+11. Expressio unius est exclusio alterius (Express mention of one thing implies the exclusion of another)
 
 
 ## 5. LEADING CASE LAWS SHAPING CRIMINAL PLEADING & SCRUTINY
