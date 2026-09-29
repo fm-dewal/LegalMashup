@@ -46,3 +46,7 @@ Reliefs
 Signature and verification
 - to comply with perjury
 - Truthfulness vow
+
+## assignment
+assignment DPC:
+general principles of drafting in BNSS
