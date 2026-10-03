@@ -175,7 +175,7 @@ Procedural law is auxiliary and adjective in character. As affirmed in **Maneka 
 |                       |                        |                        | for offences carrying 7+ yrs prison.|
 | Search & Seizure      | Manual Inventory       | Section 105 & 185 BNSS | Mandatory audio-video recording of  |
 |                       |                        |                        | search, seizure & inventory.        |
-| Mode of Proceedings   | Physical Presence      | Section 532 BNSS       | All trials, inquiries & depositions |
+| Mode of Proceedings   | Physical Presence      | Section 530 BNSS       | All trials, inquiries & depositions |
 |                       |                        |                        | allowed via electronic/video mode.  |
 | Victim Safeguards     | Limited Notice Rights  | Section 230 & 360 BNSS | Mandatory progress updates; victim  |
 |                       |                        |                        | hearing prior to withdrawal of case.|
@@ -187,9 +187,10 @@ Procedural law is auxiliary and adjective in character. As affirmed in **Maneka 
     • Short Title: Bharatiya Nagarik Suraksha Sanhita, 2023 (Act No. 46 of 2023) .
     • Extent: Applies to the whole of India .
     • Statutory Exceptions (Section 1(2)): The provisions of BNSS—other than those relating to Chapters IX, XI, and XII—shall NOT apply to :
-1. The State of Nagaland .
-2. The Tribal Areas (defined as territories included in the tribal areas of Assam under paragraph 20 of the Sixth Schedule to the Constitution prior to January 21, 1972, excluding Shillong Municipality) .
+        1. The State of Nagaland .
+        2. The Tribal Areas (defined as territories included in the tribal areas of Assam under paragraph 20 of the Sixth Schedule to the Constitution prior to January 21, 1972, excluding Shillong Municipality) .
 Note on Chapters IX, XI, and XII: These three chapters apply uniformly across Nagaland and Tribal Areas :
+
     • Chapter IX: Order for maintenance of wives, children, and parents .
     • Chapter XI: Preventive action of the police .
     • Chapter XII: Information to police and their powers to investigate .
@@ -207,17 +208,17 @@ Section 2(1) of BNSS defines essential procedural expressions .
 
                                  +-----------------------------------+
                                  | OFFENCE CATEGORIES                |
-                                 | • Cognizable (*संज्ञेय*) Sec 2(1)(d)|
-                                 | • Non-Cognizable (*असंज्ञेय*) (m) |
-                                 | • Bailable (*जमानतीय*) Sec 2(1)(b)|
+                                 | • Cognizable (*संज्ञेय*) Sec 2(1)(g)|
+                                 | • Non-Cognizable (*असंज्ञेय*) (o) |
+                                 | • Bailable (*जमानतीय*) Sec 2(1)(c)|
                                  +-----------------------------------+
                                                    ^
                                                    |
 +-----------------------------------+              |              +-----------------------------------+
 | PROCEDURAL INSTRUMENTS            |              |              | DIGITAL & TECH DEFINITIONS        |
-| • Complaint (*परिवाद*) Sec 2(1)(e)| <--- [SEC 2 BNSS DEFINITIONS] ->| • Audio-Video Means Sec 2(1)(a)   |
-| • Police Report (*रिपोर्ट*) (n)    |              |              |   (*श्रव्य-दृश्य इलेक्ट्रॉनिक साधन*)  |
-| • Charge (*आरोप*) Sec 2(1)(c)     |              |              | • Electronic Comm. Sec 2(1)(f)    |
+| • Complaint (*परिवाद*) Sec 2(1)(h)| <--- [SEC 2 BNSS DEFINITIONS] ->| • Audio-Video Means Sec 2(1)(a)   |
+| • Police Report (*रिपोर्ट*) (t)    |              |              |   (*श्रव्य-दृश्य इलेक्ट्रॉनिक साधन*)  |
+| • Charge (*आरोप*) Sec 2(1)(f)     |              |              | • Electronic Comm. Sec 2(1)(i)    |
 +-----------------------------------+              v              +-----------------------------------+
                                  +-----------------------------------+
                                  | CASE & ACTOR CLASSIFICATION       |
@@ -307,21 +308,7 @@ BNSS, 2023 gives statutory codification to several landmark rulings of the Supre
     • Ratio: Mandated sworn affidavit supporting applications under Section 156(3) CrPC to curb frivolous criminal applications against public servants and citizens .
     • Codification in BNSS: Section 175(3) BNSS explicitly requires an affidavit supporting applications to Magistrates seeking police investigation .
 
-## SECTION 6: HAND-DRAWABLE VISUAL LEARNING AIDS & DIAGRAMS
-Note for Students: The following 4 visual learning aids are structured using clear geometric boxes, text labels, and directional arrows so you can easily draw them by hand in your answer sheets or assignment submissions.
-VISUAL AID 1: FLOWCHART — HISTORICAL TIMELINE OF CRIMINAL PROCEDURE REFORMS
-(Hand-Drawing Instructions: Draw 5 sequential horizontal rectangular boxes connected by right-pointing arrows).
-
-VISUAL AID 2: DIAGRAM — TRI-STAGE WORKFLOW OF CRIMINAL PROCEEDINGS
-(Hand-Drawing Instructions: Draw 3 vertical rectangular boxes with downward arrows. Add side text indicating the transition authority).
-
-VISUAL AID 3: MIND MAP — CLASSIFICATION OF STATUTORY DEFINITIONS (SEC 2 BNSS)
-(Hand-Drawing Instructions: Draw a central oval titled "SECTION 2 BNSS DEFINITIONS". Draw 4 radiating main branches leading to rectangular category boxes).
-
-VISUAL AID 4: COMPARATIVE MATRIX — CrPC 1973 vs. BNSS 2023
-(Hand-Drawing Instructions: Draw a 4-column comparison table with bold headers).
-
-## SECTION 7: CONCLUSION & CRITICAL EVALUATION
+## SECTION 6: CONCLUSION & CRITICAL EVALUATION
 The Bharatiya Nagarik Suraksha Sanhita, 2023 represents the most significant procedural reform in Indian criminal jurisprudence since 1973 .
 
 By statutorily embedding digital evidence, mandating forensic scene examination for grave crimes, codifying Zero FIR and e-FIR, and establishing time-bound procedural deadlines, BNSS addresses long-standing systemic delays and modernizes evidence gathering .
