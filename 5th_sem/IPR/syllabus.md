@@ -33,3 +33,17 @@ Branch : null
 Recommended References
 1. Legal Research Methodology, Dr. S.R. Myneni, (T1)
 2. Legal Education in India- Challenges and Perspectives, Prof. G. Manohar Rao, Prof. K. Shrinivas Rao,(R1)
+
+
+## 5. Intellectual Property Rights
+
+* **Course Details**: LL.B. (Hons.), Year/Sem: 5, Faculty of Law, College Dehradun, Uttaranchal University.
+
+
+* **Introduction to Intellectual Property Rights**: Property versus intellectual property, theories, need for protection, national and international perspectives, socio-economic development, types of IP, and major international instruments (Paris Convention 1883, Berne Convention 1886, WIPO Convention 1967, TRIPS Agreement 1994).
+
+
+* **Copyright**: Meaning, nature, subject matter (original literary, dramatic, musical, artistic works, cinematograph films, sound recordings), ownership, assignment, license, adaptation, registration, infringement, remedies (civil, criminal, administrative), and Copyright Board powers/functions.
+
+
+* **Patent, GI, Industrial Design and Plant Variety**: Protection meaning/nature, patentability criteria, registration procedure, term, grants, patentee rights, revocation, infringement, compulsory licensing, and an overview of the Geographical Indications of Goods Act, 1999.

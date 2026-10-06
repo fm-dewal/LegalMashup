@@ -18,3 +18,26 @@ Branch : null
 Recommended References
 1. Legal Research Methodology, Dr. S.R. Myneni, (T1)
 2. Legal Education in India- Challenges and Perspectives, Prof. G. Manohar Rao, Prof. K. Shrinivas Rao,(R1)
+
+## 2. Law of Crimes II (Bharatiya Nagrik Suraksha Sanhita)
+
+* **Course Details**: LL.B. (Hons.), Year/Sem: 5, Faculty of Law, College Dehradun, Uttaranchal University.
+
+
+* **Introduction**: History and objectives of the Bharatiya Nagrik Suraksha Sanhita, nature, scope, extent, definitions, constitution of criminal courts, public prosecutors, aid to magistrates and police, local jurisdiction, and zero lecture.
+
+
+* **Arrest and Bail**: Meaning and kinds of arrest, distinction between arrest and custody, arrest without warrant, procedure, duties of arresting officer, post-arrest procedure, rights of the arrested person, non-compliance consequences, meaning and object of bail, types of bail, and provisions for bail and bail bonds.
+
+
+* **Investigation Procedure & Process for Appearance**: Information in cognizable and non-cognizable cases, investigation powers and procedure, witness examination, confessions, statements, medical examination, remand, case diary, police report, inquest, summons, warrants, search warrants, search and seizure, proclamation, attachment of property, and e-FIR.
+
+
+* **Miscellaneous Proceedings**: Maintenance proceedings (conditions, alteration, cancellation, enforcement), security for keeping peace and good behavior, disposal of properties, unlawful assemblies, public nuisance, urgent cases of apprehended danger, and preventive police actions.
+
+
+* **Recommended References**: *Legal Research Methodology* by Dr. S.R. Myneni; *Legal Education in India - Challenges and Perspectives* by Prof. G. Manohar Rao and Prof. K. Shrinivas Rao.
+
+
+
+---

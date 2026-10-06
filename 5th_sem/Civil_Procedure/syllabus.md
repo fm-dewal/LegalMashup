@@ -19,3 +19,27 @@ Branch : null
 Recommended References
 1. Legal Research Methodology, Dr. S.R. Myneni, (T1)
 2. Legal Education in India- Challenges and Perspectives, Prof. G. Manohar Rao, Prof. K. Shrinivas Rao,(R1)
+
+
+## 3. Civil Procedure Code and Limitation Act I
+
+* **Course Details**: LL.B. (Hons.), Year/Sem: 5, Faculty of Law, College Dehradun, Uttaranchal University.
+
+
+* **Unit 1**: Definitions (decree, judgment, order, mesne profit, foreign court/judgment, decree holder, judgment debtor, suit of civil nature), Res-subjudice, Res-judicata, jurisdiction and objections, place of suing, and zero lecture.
+
+
+* **Unit 2**: Parties to suit, joinder of parties, framing and institution of suits, joinder of causes of action, affidavits, notices, representative suits, pleadings, plaint, and written statement.
+
+
+* **Unit 3**: Suits by or against the government or public officers, minors, persons of unsound mind, family matters, indigent persons, interpleader suits, mortgages of immovable property, outside court settlements, friendly suits, and public nuisance.
+
+
+* **Unit 4**: Adjournments, appearance of parties, consequences of non-appearance, ex-parte decrees, and setting aside ex-parte decrees.
+
+
+* **Recommended References**: *Legal Research Methodology* by Dr. S.R. Myneni; *Legal Education in India - Challenges and Perspectives* by Prof. G. Manohar Rao and Prof. K. Shrinivas Rao.
+
+
+
+---
