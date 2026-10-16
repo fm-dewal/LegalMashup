@@ -1,8 +1,8 @@
 Prof. Dr. Priyadarshini Tiwari (10+ years of experience)
 - professor of procedure
-- Law of Crimes - I: BNSS-I
-- Law of Crimes - II: BNSS-II
-- Law of Crimes - III: BSA
+- Law of Crimes - II: BNSS-I
+- Law of Crimes - III: BNSS-II
+- Law of Crimes - IV: BSA
 
 Books:
 1. SN Mishra
