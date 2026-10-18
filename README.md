@@ -28,3 +28,5 @@ tips:
 1. to be too good is very expensive for the self
 2. aapko ache hone ki keemat to chukani padegi
 3. being is a habit
+
+2056  find . *.pdf -type f -exec chmod -x {} \;

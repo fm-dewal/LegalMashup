@@ -59,9 +59,18 @@
 ### 1.3 Genesis and Statutory Philosophy of Bharatiya Nagarik Suraksha Sanhita, 2023
 * **Legislative Trajectory:** In May 2020, the Ministry of Home Affairs constituted the Committee for Reforms in Criminal Laws (headed by Dr. Ranbir Singh). After nationwide consultations, the BNSS Bill was referred to the Parliamentary Standing Committee on Home Affairs (Report No. 247). Received Presidential Assent on December 25, 2023, and came into force on **July 1, 2024** (repealing the 1973 Code).
 * **Four Statutory Pillars of BNSS, 2023:**
-  1. **Speedy & Time-Bound Justice (*समयबद्ध न्याय*):** Establishes strict timelines across stages — 14-day preliminary inquiry for specified offences under Section 173(3), framing of charges within 60 days of first hearing, and pronouncement of judgment within 30 to 45 days of trial completion.
-  2. **Forensics & Technological Integration (*फॉरेंसिक और प्रौद्योगिकी एकीकरण*):** Mandatory forensic expert visits for crime scenes carrying offences punishable with 7 years or more of imprisonment (Section 176(3)); compulsory audio-video recording of searches and seizures (Sections 105 & 185); and electronic service of summons/warrants (Sections 71, 94 & 530).
-  3. **Citizen-Centric & Victim-Oriented Framework (*नागरिक-केंद्रित और पीड़ित-उन्मुख व्यवस्था*):** Statutory recognition of **Zero FIR** (filing at any police station regardless of jurisdiction) and **e-FIR** under Section 173(1); mandatory progress updates to victims within 90 days; and mandatory victim hearing prior to state withdrawal of prosecution in serious offences.
+  1. **Speedy & Time-Bound Justice (*समयबद्ध न्याय*):** Establishes strict timelines across stages
+      * §173(3): 14-day preliminary inquiry for specified offences under Section 173(3)
+      * §251(1)(b): framing of charges within 60 days of first hearing, and
+      * §393(1): pronouncement of judgment within 45 days of trial completion.
+  2. **Forensics & Technological Integration (*फॉरेंसिक और प्रौद्योगिकी एकीकरण*):**
+      * Mandatory forensic expert visits for crime scenes carrying offences punishable with 7 years or more of imprisonment (Section 176(3));
+      * compulsory audio-video recording of searches and seizures (Sections 105 & 185); and
+      * electronic service of summons/warrants (Sections 71, 94 & 530).
+  3. **Citizen-Centric & Victim-Oriented Framework (*नागरिक-केंद्रित और पीड़ित-उन्मुख व्यवस्था*):**
+      * Statutory recognition of **Zero FIR** (filing at any police station regardless of jurisdiction) and **e-FIR** under Section 173(1);
+      * §230: mandatory progress updates to victims within 90 days; and
+      * §360: mandatory victim hearing prior to state withdrawal of prosecution in serious offences.
   4. **Humanization of Legal Language (*विधि शब्दावली का मानवीकरण*):** Replaces archaic colonial terms (e.g., replacing "lunatic" with "person with mental illness" and "asylum" with "public mental health establishment" under Chapter XXVII).
 * **Penological Shift:** Transitions Indian procedural jurisprudence from colonial punitive deterrence toward reformative and rehabilitative justice.
 
