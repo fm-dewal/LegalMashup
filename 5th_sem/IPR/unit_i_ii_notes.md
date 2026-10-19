@@ -45,9 +45,9 @@ The full note file **`unit_i_ii_notes.md`** has been published to your **Studio 
    - ***Govindam v. Gopalakrishnan (1959)***: Concise digests and compilations are protected derivative works.
 
 4. **Infringement, Fair Dealing & Remedies**:
-   - **Infringement (Section 51)**: Unauthorized exercise of Section 14 exclusive rights. Tested via the **Lay Observer Test** (*Associated Electronic v. Sharp Tools*) and the **Pith & Substance Test** (***R.G. Anand v. Delux Films***).
+   - **Infringement (Section 51)**: Unauthorized exercise of Section 14 exclusive rights. Tested via the **Lay Observer Test** (*Associated Electronic v. Sharp Tools*) and the **Pith & Substance Test** (***R.G. Anand v. Delux Films, 1978***).
    - **Fair Dealing (Section 52)**: Protects private research, criticism, current event reporting, and educational instruction. In the **DU Photocopy Case** (***Rameshwari Photocopy Services, 2016***), preparing educational course packs was held to be non-infringing fair dealing under Sec 52(1)(i).
-   - **Remedies**: Civil injunctions/damages (Sec 55), criminal penalties (Sec 63), and real-time **Dynamic Injunctions** against rogue piracy websites (*Sony Pictures v. Sportsala*).
+   - **Remedies**: Civil injunctions/damages (Sec 55), criminal penalties (Sec 63), and real-time **Dynamic Injunctions** against rogue piracy websites (*Sony Pictures v. Sportsala, 2021*).
 
 5. **Key Doctrines**:
    - **Doctrine of Merger**: Expression merges with idea when only one way exists to express it (*Herbert Rosenthal Jewelry*).
@@ -79,7 +79,25 @@ Would you like me to turn these midterm notes into a practice quiz or flashcards
 
 ---
 
-### 2. Theoretical Foundations of Intellectual Property Rights
+### 2. Need for Protecting Intellectual Property: National and International Perspectives
+
+#### A. National & Socio-Economic Perspective
+* **Encouraging Innovation & R&D**: High upfront costs in creation and R&D paired with negligible marginal costs of distribution create market failure without legal protection. Statutory protection guarantees creators can appropriate the economic value of their efforts.
+* **Socio-Economic Development**: A robust IPR framework attracts Foreign Direct Investment (FDI), stimulates domestic trade, creates high-skilled employment, and increases state tax revenues.
+* **Prevention of Free-Riding**: Prevents market opportunists from copying works without bearing initial development costs.
+* **Incentive to Disclose & Commercialize**: Under disclosure theory, creators share technical know-how publicly in exchange for statutory monopolies. Commercialization incentives grant businesses the investment security required to manufacture and distribute innovations to the public.
+
+#### B. International Perspective
+* **Globalized Trade**: Modern commerce involves global competition, rapid technological evolution, and short product life cycles requiring harmonized protection.
+* **Key Multilateral Instruments**:
+  * **Paris Convention (1883)**: Governs industrial property, establishing priority rights and national treatment across member countries.
+  * **Berne Convention (1886)**: Governs copyright, enforcing automatic protection without mandatory formalities and national treatment.
+  * **WIPO Convention (1967)**: Defines IP fields under Article 2(vii) and coordinates international administrative cooperation.
+  * **TRIPS Agreement (1994)**: Enforces global minimum protection standards, enforcement protocols, and WTO dispute settlement mechanisms.
+
+---
+
+### 3. Theoretical Foundations of Intellectual Property Rights
 - **1. Natural Rights Theory (John Locke)**:
   - *Core Concept*: Individuals possess a natural property right in the fruits of their physical and intellectual labor.
   - *Mechanism*: When a creator mixes their mental labor with an unowned idea or raw resource, their labor becomes amalgamated with the resulting work, establishing an inherent right of ownership that cannot be severed without causing harm.
@@ -94,7 +112,7 @@ Would you like me to turn these midterm notes into a practice quiz or flashcards
   - *Mechanism*: Protection is justified because damage to or unauthorized exploitation of a person's creative work inflicts unquantifiable personal harm.
 - **5. Ethics and Rewards Theory**:
   - *Core Concept*: Statutory protection acts as a societal reward and moral recognition for creators who bestow beneficial knowledge on society.
-  - *Judicial Citation*: *William T. Graham v. John Deere Co.* (US SC) citing Thomas Jefferson's 1813 letter to Isaac McPherson, emphasizing that patent monopolies are social inducements to bring forth new public knowledge.
+  - *Judicial Citation*: *William T. Graham v. John Deere Co.* (US SC 1966) citing Thomas Jefferson's 1813 letter to Isaac McPherson, emphasizing that patent monopolies are social inducements to bring forth new public knowledge.
 - **6. Economic Theory & Free-Rider Principle**:
   - *Core Concept*: Addresses market failure caused by the "free-rider problem."
   - *Mechanism*: Intellectual creations carry high initial creation costs but low marginal reproduction costs. Without exclusive IP rights, free-riders could copy works at minimal cost, undercutting creators and destroying incentives to invest in R&D.
@@ -105,7 +123,7 @@ Would you like me to turn these midterm notes into a practice quiz or flashcards
 
 ---
 
-### 3. Categories and Types of Intellectual Property
+### 4. Categories and Types of Intellectual Property
 - **Copyright**: Protects original literary, dramatic, musical, artistic works, cinematograph films, and sound recordings (Term: Life + 60 years).
 - **Patents**: Protects novel, non-obvious, and industrially applicable inventions (products or processes) (Term: 20 years).
 - **Trademarks**: Distinctive signs, words, symbols, shapes, or packaging identifying goods/services and brand goodwill (Term: Potentially perpetual through 10-year renewals).
@@ -116,7 +134,7 @@ Would you like me to turn these midterm notes into a practice quiz or flashcards
 
 ---
 
-### 4. Major International Conventions & Instruments
+### 5. Major International Conventions & Instruments
 - **Paris Convention for the Protection of Industrial Property (1883)**:
   - *Scope*: Patents, trademarks, industrial designs, and utility models.
   - *Pillars*: National Treatment, Right of Priority (12 months for patents, 6 months for trademarks/designs), and common standards across member states.
@@ -150,7 +168,37 @@ Would you like me to turn these midterm notes into a practice quiz or flashcards
 
 ---
 
-### 2. Subject Matter of Copyright (Section 13)
+### 2. Copyright Board / Appellate Board: Powers, Functions, and Limitations
+
+#### A. Statutory Evolution & Composition (Chapter II, Sections 9–12)
+* **Administrative Evolution**: Originally established as the Copyright Board under Section 11, its functions were merged into the Intellectual Property Appellate Board (IPAB) under the Finance Act 2017, and later transferred to High Courts and Commercial Courts under the Tribunals Reforms Act 2021.
+
+#### B. Civil Court Powers (Sections 12 & 74)
+* **Civil Court Status**: Deemed a civil court for criminal procedure purposes, with proceedings classified as judicial proceedings under IPC Sections 193 and 228.
+* **Powers (Section 74)**:
+  1. Summoning and enforcing attendance of witnesses under oath.
+  2. Requiring discovery and production of documents.
+  3. Receiving evidence on affidavits.
+  4. Issuing commissions for examining witnesses or documents.
+  5. Requisitioning public records from courts or offices.
+
+#### C. Core Functions & Jurisdiction
+1. **Adjudication of Publication Disputes (Section 6)**: Decides disputes regarding publication status, publication dates, or comparative copyright terms in foreign countries.
+2. **Assignment Disputes (Section 19A)**: Inquires into complaints of unexercised or disputed assignments and passes orders regarding royalty recovery or assignment revocation.
+3. **Grant of Compulsory & Statutory Licenses (Sections 31, 31A, 31B, 32, 32A)**: Evaluates unreasonable refusals, fixes royalty rates, and directs the Registrar to issue licenses.
+4. **Tariff Scheme Adjudication (Section 33A)**: Hears appeals against tariff schemes published by registered Copyright Societies and corrects unreasonable elements.
+5. **Rectification of Register (Section 50)**: Orders removal or correction of erroneous entries in the Register of Copyrights.
+6. **Determination of Resale Share Rights (Section 53A)**: Fixes the author's share in resale prices (up to 10%) for original visual art and manuscripts.
+
+#### D. Limitations
+* Cannot re-write private contracts beyond statutory parameters.
+* Final orders are appealable before the High Court within three months (Section 72).
+
+---
+
+Would you like me to generate a set of scenario-based case law questions or problem questions based on these topics to test your exam readiness?
+
+### 3. Subject Matter of Copyright (Section 13)
 - **Class 1: Original Works**:
   - *Literary Works*: Prose, poetry, novels, textbooks, tables, compilations, computer software programs, and electronic databases (Sec 2(o)).
   - *Dramatic Works*: Choreographic works, plays, dumb shows, scenic arrangements fixed in writing (Sec 2(h)).
@@ -163,7 +211,7 @@ Would you like me to turn these midterm notes into a practice quiz or flashcards
 
 ---
 
-### 3. Ownership and Authorship
+### 4. Ownership and Authorship
 - **Author Defined (Section 2(d))**:
   - Literary/Dramatic work: Writer/Author.
   - Musical work: Composer.
@@ -180,7 +228,29 @@ Would you like me to turn these midterm notes into a practice quiz or flashcards
 
 ---
 
-### 4. Assignment & Licensing of Copyright
+### 5. Registration and Licensing under The Copyright Act, 1957
+
+#### A. Registration of Copyright (Chapter X, Sections 44–50A)
+* **Register of Copyrights (Section 44)**: Maintained at the Copyright Office containing titles of works and names and addresses of authors, publishers, and owners.
+* **Application Procedure (Section 45)**: Authors, publishers, or interested persons apply in the prescribed form with prescribed fees. Applications for artistic works used on goods require a clearance certificate from the Registrar of Trade Marks.
+* **Legal Effect & Evidentiary Value (Section 48)**: Registration is **not mandatory** for copyright subsistence, as copyright arises automatically upon creation. However, the Register serves as **prima facie evidence** of the particulars entered therein in all courts without requiring further proof.
+* **Rectification (Section 50)**: The Appellate Board or Commercial Court may order rectification on application by aggrieved persons regarding omitted, wrong, or defective entries.
+
+#### B. Licensing of Copyright (Chapter VI, Sections 30–32D)
+* **Voluntary Licenses (Section 30)**: Copyright owners or prospective owners of future works may grant any interest in the right by license in writing.
+* **Compulsory Licenses**:
+  * **Section 31**: Granted when a published work is unreasonably withheld from the public by the owner.
+  * **Section 31A**: Granted for unpublished or published works withheld where the author is dead, unknown, or untraceable.
+  * **Section 31B**: Granted to adapt and publish works in accessible formats for persons with disabilities.
+* **Statutory Licenses**:
+  * **Section 31C**: Governs cover versions of sound recordings made after 5 years from the original recording's release.
+  * **Section 31D**: Governs public broadcasting of published literary/musical works and sound recordings subject to statutory royalty rates.
+* **Instructional & Translation Licenses (Sections 32 & 32A)**: Permit producing translations or reproducing published works for systematic instructional activities.
+
+---
+
+
+### 6. Assignment & Licensing of Copyright
 - **Assignment (Sections 18 & 19)**:
   - *Requirements*: Must be in writing, signed by assignor or authorized agent (Sec 19(1)).
   - *Mandatory Terms*: Must specify the work, assigned rights, duration, territorial extent, and royalty/consideration (Sec 19(2)-(3)).
@@ -194,7 +264,7 @@ Would you like me to turn these midterm notes into a practice quiz or flashcards
 
 ---
 
-### 5. Adaptation, Abridgment & Originality Thresholds
+### 7. Adaptation, Abridgment & Originality Thresholds
 - **Adaptation (Section 2(a))**: Includes converting dramatic to non-dramatic, converting literary/artistic to dramatic, pictorial versions, musical transcriptions, or re-arrangements.
 - **Originality Standards & Judicial Precedents**:
   - *Walter v. Lane (1900 AC 539)*: Traditional English "Sweat of the Brow" doctrine—copyright granted based on expended labor, skill, judgment, and capital.
@@ -205,7 +275,7 @@ Would you like me to turn these midterm notes into a practice quiz or flashcards
 
 ---
 
-### 6. Infringement, Statutory Exceptions & Remedies
+### 8. Infringement, Statutory Exceptions & Remedies
 - **Infringement (Section 51)**: Occurs when any person, without a license, exercises exclusive rights granted under Sec 14 or commercially distributes, exhibits, or imports infringing copies.
 - **Tests for Infringement**:
   - *Lay Observer Test (Associated Electronic v. Sharp Tools)*: Whether an average viewer/reader, after viewing both works, is unambiguously of the opinion that the second work is a copy of the first.
@@ -222,7 +292,14 @@ Would you like me to turn these midterm notes into a practice quiz or flashcards
 
 ---
 
-### 7. Key Copyright Doctrines
+### 9. Key Copyright Doctrines
 - **Doctrine of Merger**: Where an idea and its expression are so inextricably linked that there is only one or very few ways to express the idea, expression merges with idea and receives no copyright protection (*Herbert Rosenthal Jewelry Corp.*).
 - **Doctrine of First Sale / Exhaustion**: The copyright owner's distribution right over a lawfully acquired physical copy exhausts upon its first authorized sale.
 - **Droit de Suite (Resale Share Right, Section 53A)**: Grants visual artists and authors an inalienable right to share in the resale price (up to 10%) of original paintings, sculptures, drawings, or original manuscripts.
+
+
+I have supplemented your midterm notes with these three topics. An updated, complete note file — **`unit_i_ii_notes-v2.md`** — has been published to your **Studio panel** for your exam preparation.
+
+Here is the detailed legal overview for your revision:
+
+---
