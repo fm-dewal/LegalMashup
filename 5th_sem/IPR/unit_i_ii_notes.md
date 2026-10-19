@@ -1,3 +1,65 @@
+I have compiled a set of notes for your midterms covering **Unit I (Introduction to Intellectual Property Rights)** and **Unit II (Copyright Law)**, grounded in your syllabus, lecture materials, statutory acts, and case law summaries.
+
+The full note file **`unit_i_ii_notes.md`** has been published to your **Studio panel** for study and export.
+
+---
+
+### **High-Yield Executive Summary for Midterm Revision**
+
+#### **UNIT I: INTRODUCTION TO INTELLECTUAL PROPERTY RIGHTS**
+
+1. **Concept of Property vs. Intellectual Property**:
+   - **Property Rights**: Encompass ownership, title, possession, use, enjoyment, and the right to alienate (sell, lease, mortgage, assign, or license). In ***R.C. Cooper v. Union of India (1970)***, the Supreme Court ruled that property extends beyond physical lands and goods to encompass intangible rights like trademarks, copyrights, and patents that hold economic value.
+   - **Core Features of IP**: Statutory creation, transferability/assignability, fragmentability across mediums/regions, and territoriality (enforceable within national borders, except copyright under international conventions).
+
+2. **Theories of Intellectual Property Rights**:
+   - **Natural Rights Theory (John Locke)**: Individuals have an inherent natural right over the fruits of their intellectual and physical labor.
+   - **Utilitarian / Incentive Theory (Jeremy Bentham & J.S. Mill)**: Focuses on "the greatest good for the greatest number" by granting a statutory monopoly to encourage technological and artistic creation.
+   - **Social Contract Theory**: A bilateral compact where the creator discloses public know-how in exchange for a limited statutory monopoly.
+   - **Personhood Theory (Hegel / Radin)**: Creative works reflect personal identity; unauthorized exploitation causes unquantifiable personal harm.
+   - **Ethics & Reward Theory**: Monopolies serve as societal rewards for public knowledge (*William T. Graham v. John Deere Co.* citing Thomas Jefferson).
+   - **Economic Theory & Free-Rider Principle**: Prevents opportunists from copying works without incurring initial R&D and creation costs.
+   - **Incentive to Disclosure & Commercialize Theories**: Discourages trade secrecy and provides investment security needed to bring innovations to market.
+
+3. **Types of IP & International Conventions**:
+   - **Categories**: Copyright (Life + 60 yrs), Patents (20 yrs), Trademarks (Perpetual via 10-yr renewals), Geographical Indications (10-yr renewals), Industrial Designs (10 + 5 yrs), Trade Secrets (Infinite while secret), and IC Layout-Designs (10 yrs).
+   - **International Instruments**: **Paris Convention (1883)** (industrial priority/national treatment), **Berne Convention (1886)** (automatic protection & national treatment for copyright), **WIPO Convention (1967)** (Art. 2(vii) definitions & administrative body), and **TRIPS Agreement (1994)** (WTO minimum standards & enforcement mechanisms).
+
+---
+
+#### **UNIT II: COPYRIGHT LAW (THE COPYRIGHT ACT, 1957)**
+
+1. **Meaning & Subject Matter**:
+   - **Meaning (Section 14)**: Exclusive statutory right to reproduce, perform, publish, translate, adapt, or communicate works.
+   - **Form vs. Idea Doctrine**: Copyright protects original tangible *expression*, not raw ideas, facts, or scientific principles (***Joffery v. Boosey***; ***Donoghue v. Allied Newspapers***).
+   - **Subject Matter (Section 13)**: Original literary (including software and databases), dramatic, musical, and artistic works, plus derivative works (cinematograph films and sound recordings).
+
+2. **Ownership, Assignment & Licensing**:
+   - **Ownership (Section 17)**: Author is the first owner (Sec 2(d)). Exceptions include newspaper employment (publisher owns print, author retains other rights), commissioned photos/films (person paying is first owner), and employment contracts.
+   - **Assignment (Sections 18–19)**: Must be in writing. Authors of underlying literary/musical works in films/soundtracks retain non-waivable rights to equal royalty shares for secondary utilization (2012 Amendments).
+   - **Licensing (Sections 30–32D)**: Covers voluntary licenses (Sec 30), compulsory licenses for withheld works (Sec 31), accessible formats for disabled persons (Sec 31B), cover versions (Sec 31C), and broadcasting (Sec 31D).
+
+3. **Adaptation, Abridgment & Key Precedents**:
+   - ***McMillan & Co. v. K.J. Cooper (1924)***: A genuine abridgment requires concise compression of authorial thoughts in the abridger's language, not selective copy-pasting.
+   - ***Eastern Book Company v. D.B. Modak (2008)***: Supreme Court rejected pure "sweat of the brow" (*Walter v. Lane*) in favor of a "modicum of creativity" standard. Court judgments remain in the public domain, but editorial headnotes and case summaries satisfy originality.
+   - ***Govindam v. Gopalakrishnan (1959)***: Concise digests and compilations are protected derivative works.
+
+4. **Infringement, Fair Dealing & Remedies**:
+   - **Infringement (Section 51)**: Unauthorized exercise of Section 14 exclusive rights. Tested via the **Lay Observer Test** (*Associated Electronic v. Sharp Tools*) and the **Pith & Substance Test** (***R.G. Anand v. Delux Films***).
+   - **Fair Dealing (Section 52)**: Protects private research, criticism, current event reporting, and educational instruction. In the **DU Photocopy Case** (***Rameshwari Photocopy Services, 2016***), preparing educational course packs was held to be non-infringing fair dealing under Sec 52(1)(i).
+   - **Remedies**: Civil injunctions/damages (Sec 55), criminal penalties (Sec 63), and real-time **Dynamic Injunctions** against rogue piracy websites (*Sony Pictures v. Sportsala*).
+
+5. **Key Doctrines**:
+   - **Doctrine of Merger**: Expression merges with idea when only one way exists to express it (*Herbert Rosenthal Jewelry*).
+   - **First Sale Doctrine**: Owner's distribution right exhausts upon first authorized sale.
+   - **Droit de Suite (Section 53A)**: Resale share right (up to 10%) for visual artists/authors on resale of original works or manuscripts.
+
+---
+
+*Note on Online Verification*: Your uploaded sources already cover the full statutory provisions, rules, and landmark judgments required for the syllabus. If you would like to run web research to gather recent 2024–2026 judicial rulings on AI copyright or digital enforcement, just let me know!
+
+Would you like me to turn these midterm notes into a practice quiz or flashcards to test your recall before the exam?
+
 # Midterm Revision Notes: Intellectual Property Rights & Copyright Law (Unit I & Unit II)
 
 ---
@@ -33,14 +95,12 @@
 - **5. Ethics and Rewards Theory**:
   - *Core Concept*: Statutory protection acts as a societal reward and moral recognition for creators who bestow beneficial knowledge on society.
   - *Judicial Citation*: *William T. Graham v. John Deere Co.* (US SC) citing Thomas Jefferson's 1813 letter to Isaac McPherson, emphasizing that patent monopolies are social inducements to bring forth new public knowledge.
-- **6. Moral Desert Theory**:
-  - *Core Concept*: Compensates creators for their persistence, industriousness, skill, time spent, and risk undertaken during the creative process.
-- **7. Economic Theory & Free-Rider Principle**:
+- **6. Economic Theory & Free-Rider Principle**:
   - *Core Concept*: Addresses market failure caused by the "free-rider problem."
   - *Mechanism*: Intellectual creations carry high initial creation costs but low marginal reproduction costs. Without exclusive IP rights, free-riders could copy works at minimal cost, undercutting creators and destroying incentives to invest in R&D.
-- **8. Incentive to Disclosure Theory**:
+- **7. Incentive to Disclosure Theory**:
   - *Core Concept*: Prevents technological secrecy. Without patent/IP protection, inventors would keep know-how secret, stalling technological advancement.
-- **9. Incentive to Commercialize Theory**:
+- **8. Incentive to Commercialize Theory**:
   - *Core Concept*: Inventions require commercial production, investment, and market distribution to benefit society. IP protection assures enterprises that their market investments will not be eroded by immediate knock-offs.
 
 ---
