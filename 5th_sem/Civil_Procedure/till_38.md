@@ -42,18 +42,33 @@
 
 ---
 
-### **2. Jurisdiction of Civil Courts & Suits of Civil Nature (§ 9)**
+### **2. Suits of Civil Nature (§ 9), Pecuniary Jurisdiction (§6) and Place of Suing (§§ 15–21A)**
 
 * **General Principle**: Civil courts have jurisdiction to try **all suits of a civil nature** excepting suits whose cognizance is either **expressly or impliedly barred**.
 * **"Suits of Civil Nature"**: Pertains to private rights and remedies of a citizen.
   * **Explanations I & II**: A suit contesting the right to **property** or to an **office** is a suit of a civil nature, notwithstanding that the right depends entirely on religious rites/ceremonies, and regardless of whether fees or a specific place are attached to the office.
   * *Included*: Right to worship, right to office, right to processions, accounting between priests.
   * *Excluded*: Purely religious/caste questions, political questions, social boycotts without legal injury.
+* **Pecuniary Jurisdiction (§ 6 & § 15)**: Ordinary jurisdiction of Civil Court provides for the pecuniary limit on the amount or value of the subject-matters in the suit. Every suit must be instituted in the court of the lowest grade competent to try it.
+* **Rules for Place of Suing**:
+  * **Immovable Property (§§ 16–18)**:
+    * Suits for recovery, partition, mortgage, or wrongs to immovable property must be filed where the subject-matter is **situated**.
+    * *Proviso to § 16*: Relief obtainable through personal obedience of defendant can be filed where defendant resides or works for gain.
+    * *Property in multiple jurisdictions (§ 17)*: Can be filed in any court within whose local limits any portion of the property is situated.
+    * *Uncertain local limits (§ 18)*: Court can record a statement of uncertainty and entertain the suit.
+  * **Wrongs to Person or Movables (§ 19)**: Filed at option of plaintiff either where wrong was done OR where defendant resides/works.
+  * **Other Suits / Contracts / Corporations (§ 20)**: Filed where cause of action arises (wholly or in part) OR where defendant resides/carries on business.
 * **Bar on Jurisdiction**:
   * **Express Bar**: Excluded by statutory enactments (e.g., Revenue Courts, DRT, NCLT, Family Courts).
   * **Implied Bar**: Excluded by general principles of law, public policy, or creation of exclusive statutory remedies.
+* **Objections to Jurisdiction (§ 21 & § 21A)**:
+  * No objection as to place of suing or pecuniary limits is allowed by Appellate/Revisional courts unless:
+    1. Objection was taken in the court of first instance at the earliest opportunity.
+    2. Taken at or before settlement of issues.
+    3. There has been a **consequent failure of justice**.
+  * **§ 21A**: Bar on separate suit to set aside a decree on objection as to place of suing.
 * **Leading Precedents (Coram 3+)**:
-  * ⚖️ ***Dhulabhai v. State of M.P.***, AIR 1969 SC 78 — **[Coram: 5-Judge Constitution Bench]**
+  * ⚖️ ***Dhulabhai v. State of M.P.***, 1968 SCCOnline SC 40 — **[Coram: 5-Judge Constitution Bench]**
     * **Held**: Laid down the landmark **7 principles** governing the ouster of civil court jurisdiction:
       1. Exclusion of civil court jurisdiction is **not to be readily inferred**; the statute must explicitly or implicitly bar it.
       2. Where a statute gives finality to orders of special tribunals, civil court jurisdiction is barred **only if** the statute provides full and adequate remedies within its framework.
@@ -61,6 +76,8 @@
       4. If the statutory tribunal fails to comply with fundamental principles of judicial procedure, civil courts retain jurisdiction.
   * ⚖️ ***Premier Automobiles Ltd. v. Kamlekar Shantaram Wadke***, (1976) 1 SCC 496 — **[Coram: 3-Judge Bench]**
     * **Held**: Established the rules on civil court jurisdiction in labor and industrial disputes, holding that where a right or liability is created under the Industrial Disputes Act with a specific remedy, the jurisdiction of the civil court is impliedly barred.
+  * ⚖️ ***Kiran Singh v. Chaman Paswan***, AIR 1954 SC 340 — **[Coram: 4-Judge Bench]**
+    * **Held**: A decree passed by a court without inherent subject-matter jurisdiction is a nullity. However, objections as to pecuniary or territorial jurisdiction are technical and governed strictly by Section 21 principles.
 
 ---
 
@@ -100,42 +117,19 @@
 * **Res Judicata Between Co-Defendants / Co-Plaintiffs**:
   * Applies among co-parties if: (1) there is an actual conflict of interest, (2) it is necessary to decide the conflict to give relief to the plaintiff, and (3) the court actually decides the question.
 * **Leading Precedents (Coram 3+)**:
-  * ⚖️ ***Daryao v. State of U.P.***, AIR 1961 SC 1457 — **[Coram: 5-Judge Constitution Bench]**
-    * **Held**: The rule of Res Judicata is a fundamental rule of law and applies to writ petitions under Article 226 and Article 32.
-  * ⚖️ ***State of U.P. v. Nawab Hussain***, (1977) 2 SCC 806 — **[Coram: 3-Judge Bench]** (P.N. Shinghal, Y.V. Chandrachud, P.K. Goswami, JJ.)
-    * **Held**: **Constructive Res Judicata (Explanation IV)** applies fully to writ proceedings and subsequent civil suits. Where a dismissed Sub-Inspector challenged his dismissal via a writ petition but failed to raise an available ground (that his dismissal was by an authority subordinate to the appointing authority under Art. 311(1)), he is legally barred from filing a subsequent civil suit on that omitted ground.
   * ⚖️ ***Satyadhyan Ghosal v. Deorajin Debi***, AIR 1960 SC 941 — **[Coram: 3-Judge Bench]**
     * **Held**: Res Judicata applies between two stages of the same litigation (interlocutory stage vs. final stage) once an issue is decided by a court and not challenged.
+  * ⚖️ ***Daryao v. State of U.P.***, AIR 1961 SC 1457 — **[Coram: 5-Judge Constitution Bench]**
+    * **Held**: The rule of Res Judicata is a fundamental rule of law and applies to writ petitions under Article 226 and Article 32.
+  * ⚖️ ***Iftikhar Ahmed v. Syed Meharban Ali***, (1974) 2 SCC 151 — **[Coram: 2-Judge Bench]** *(reaffirmed by 3-Judge Benches)*: Laid down the 3-condition test for Res Judicata between co-plaintiffs and co-defendants.
+  * ⚖️ ***State of U.P. v. Nawab Hussain***, (1977) 2 SCC 806 — **[Coram: 3-Judge Bench]** (P.N. Shinghal, Y.V. Chandrachud, P.K. Goswami, JJ.)
+    * **Held**: **Constructive Res Judicata (Explanation IV)** applies fully to writ proceedings and subsequent civil suits. Where a dismissed Sub-Inspector challenged his dismissal via a writ petition but failed to raise an available ground (that his dismissal was by an authority subordinate to the appointing authority under Art. 311(1)), he is legally barred from filing a subsequent civil suit on that omitted ground.
   * ⚖️ ***Forward Construction Co. v. Prabhat Mandal***, (1986) 1 SCC 100 — **[Coram: 3-Judge Bench]**
     * **Held**: The rule of Constructive Res Judicata applies to Public Interest Litigations (PIL) and representative suits under Order I Rule 8.
-  * ⚖️ ***Iftikhar Ahmed v. Syed Meharban Ali***, (1974) 2 SCC 151 — **[Coram: 2-Judge Bench]** *(reaffirmed by 3-Judge Benches)*: Laid down the 3-condition test for Res Judicata between co-plaintiffs and co-defendants.
 
 ---
 
-### **5. Jurisdiction and Place of Suing (§§ 15–21A)**
-
-* **Pecuniary Jurisdiction (§ 6 & § 15)**: Every suit must be instituted in the court of the lowest grade competent to try it.
-* **Rules for Place of Suing**:
-  * **Immovable Property (§§ 16–18)**:
-    * Suits for recovery, partition, mortgage, or wrongs to immovable property must be filed where the subject-matter is **situated**.
-    * *Proviso to § 16*: Relief obtainable through personal obedience of defendant can be filed where defendant resides or works for gain.
-    * *Property in multiple jurisdictions (§ 17)*: Can be filed in any court within whose local limits any portion of the property is situated.
-    * *Uncertain local limits (§ 18)*: Court can record a statement of uncertainty and entertain the suit.
-  * **Wrongs to Person or Movables (§ 19)**: Filed at option of plaintiff either where wrong was done OR where defendant resides/works.
-  * **Other Suits / Contracts / Corporations (§ 20)**: Filed where cause of action arises (wholly or in part) OR where defendant resides/carries on business.
-* **Objections to Jurisdiction (§ 21 & § 21A)**:
-  * No objection as to place of suing or pecuniary limits is allowed by Appellate/Revisional courts unless:
-    1. Objection was taken in the court of first instance at the earliest opportunity.
-    2. Taken at or before settlement of issues.
-    3. There has been a **consequent failure of justice**.
-  * **§ 21A**: Bar on separate suit to set aside a decree on objection as to place of suing.
-* **Leading Precedents (Coram 3+)**:
-  * ⚖️ ***Kiran Singh v. Chaman Paswan***, AIR 1954 SC 340 — **[Coram: 4-Judge Bench]**
-    * **Held**: A decree passed by a court without inherent subject-matter jurisdiction is a nullity. However, objections as to pecuniary or territorial jurisdiction are technical and governed strictly by Section 21 principles.
-
----
-
-### **6. Foreign Judgments (§§ 13–14)**
+### **5. Foreign Judgments (§§ 13–14)**
 
 * **Conclusiveness (§ 13)**: A foreign judgment is conclusive as to any matter directly adjudicated upon between the same parties, **EXCEPT** where:
   1. *(a)* Not pronounced by a court of competent jurisdiction.
