@@ -1,6 +1,6 @@
 ## Powers of Courts
 
-### §24. sentence of imprisonment in default of find
+### §24. sentence of imprisonment in default of fine
 2 marks, important
 
 if sentence has component of fine
