@@ -29,11 +29,27 @@
 #### 1.1 Constitutional Imperatives
 - **Article 14**: Guarantees equality before the law and equal protection of laws, prohibiting arbitrary treatment in workplace conditions and entitlement allocation.
 - **Article 19(1)(g)**: Protects the right to practice any profession, trade, or business, subject to reasonable restrictions in the interest of public health and safety.
-- **Article 21**: Right to Life and Personal Liberty. Expanded by the Supreme Court to encompass the **Right to Health**, safe working conditions, and human dignity (*Consumer Education and Research Centre v. Union of India*, 1995).
-- **Article 23**: Prohibits forced labour (*begar*) and human trafficking. Forcing workers to work under hazardous, unhygienic conditions without statutory welfare amenities constitutes forced labour (*PUDR v. Union of India*, 1982).
+- **Article 21**: Right to Life and Personal Liberty. Expanded by the Supreme Court to encompass the **Right to Health**, safe working conditions, and human dignity.
+- **Article 23**: Prohibits forced labour (*begar*) and human trafficking. Forcing workers to work under hazardous, unhygienic conditions without statutory welfare amenities constitutes forced labour.
 - **Article 38 & 39(e)**: Mandates the State to secure a social order for the promotion of public welfare and ensure that the health and strength of workers are not abused.
 - **Article 42**: Directs the State to secure **just and humane conditions of work** and maternity relief.
 - **Article 43**: Mandates the State to secure a living wage, decent standard of life, and social-cultural opportunities for workers.
+- **People's Union for Democratic Rights (PUDR) v. Union of India* AIR 1982 SC 1473**
+    - Supreme Court of India
+    - Art. 23, Art. 21
+    - Contract Labour & BOCW
+    - Forcing workers to work under hazardous, unhygienic conditions without mandatory statutory welfare facilities amounts to **prohibited forced labour (*begar*)** under Art. 23.
+- **Bandhua Mukti Morcha v. Union of India** AIR 1984 SC 802
+    - Supreme Court of India
+    - Art. 21, 42; Mines & Bonded Labour Safety
+    - Right to live with human dignity under Art. 21 includes mandatory enforcement of statutory health, drinking water, and safety provisions in mines and hazardous sites.
+- **Consumer Education and Research Centre (CERC) v. Union of India* (1995) 3 SCC 42**
+    - Supreme Court of India
+    - Art. 21, 32, 38, 42;
+    - OSH in Hazardous Industries
+    - **Right to Health is a Fundamental Right** under Art. 21.
+    - Occupier has **Absolute Liability** for occupational diseases.
+    - Mandated 50-year health records storage and health checks.
 
 #### 1.2 Legislative Amalgamation
 - **OSHWC Code, 2020 (Act No. 37 of 2020)**: Consolidated **13 legacy Central labour laws** (including the *Factories Act, 1948*, *Mines Act, 1952*, *BOCW Act, 1996*, *Contract Labour Act, 1970*, *Inter-State Migrant Workmen Act, 1979*, *Plantations Labour Act, 1951*, *Motor Transport Workers Act, 1961*, etc.) into 143 sections.
@@ -44,31 +60,64 @@
 ### 2. UNIT I: OCCUPATIONAL SAFETY, HEALTH AND WORKING CONDITIONS CODE, 2020
 
 #### 2.1 Statutory Definitions under Section 2
-- **Factory (§ 2(w))**: Any premises (including precincts) where manufacturing process is carried on:
+- **Factory (§ 2(1)(w))**: Any premises (including precincts) where manufacturing process is carried on:
   - With the aid of power: **20 or more workers** (raised from 10 under Factories Act, 1948).
   - Without the aid of power: **40 or more workers** (raised from 20 under Factories Act, 1948).
   - *Exclusions*: Mines, mobile units of Armed Forces, railway running sheds, hotels/restaurants.
   - *Explanations*: All workers across different shifts/relays in a day are counted. Mere installation of EDP/computer units does not make a premises a factory unless a manufacturing process is carried on.
-- **Adolescent (§ 2(a)) & Adult (§ 2(b))**:
+  - Statutory Threshold for Defining a Factory (§ 2(1)(w))
+```text
+                      [PREMISES & MANUFACTURING PROCESS ASSESSMENT]
+                                           |
+                                           v
+                   Is a 'Manufacturing Process' (§ 2(zi)) carried on?
+                           /                               \
+                     (NO) /                                 \ (YES)
+                         v                                   v
+             [NON-FACTORY ESTABLISHMENT]               Is Power Used?
+             (Subject to OSHWC Code)                      /        \
+                                                    (YES)/          \(NO)
+                                                        v            v
+                                                  Worker Count   Worker Count
+                                                    >= 20?         >= 40?
+                                                    /    \         /    \
+                                             (YES) /      \(NO)(YES)/      \(NO)
+                                                  v        v       v        v
+                                            [FACTORY]  [NON-FACTORY ESTABLISHMENT]
+```
+
+- **Adolescent (§ 2(1)(a)) & Adult (§ 2(1)(b))**:
   - *Adolescent*: A person who has completed 14 years of age but has not completed 18 years (refers to Child & Adolescent Labour Act, 1986).
   - *Adult*: A person who has completed 18 years of age.
-- **Building or Other Construction Work (§ 2(h))**: Construction, alteration, repair, maintenance, or demolition of buildings, roads, railways, airfields, dams, canals, bridges, pipelines, towers, etc.
+
+- **Building or Other Construction Work (§ 2(1)(h))**: Construction, alteration, repair, maintenance, or demolition of buildings, roads, railways, airfields, dams, canals, bridges, pipelines, towers, etc.
   - *Exclusions*: Work related to factories/mines, or private residential construction for personal use costing up to **₹50 Lakhs** or employing fewer workers as notified.
-- **Contractor (§ 2(n)) & Contract Labour (§ 2(m))**:
+
+- **Contractor (§ 2(n)) & Contract Labour (§ 2(1)(m))**:
   - *Contractor*: A person who undertakes to produce a given result for an establishment (other than mere supply of goods) through contract labour, or supplies contract labour as human resource.
   - *Contract Labour*: A worker hired in connection with the work of an establishment through a contractor. *Excludes* regular full-time employees of a contractor with standardized pay, increments, and social security.
 - **Manufacturing Process (§ 2(zi))**: Any process for making, altering, repairing, finishing, packing, washing, cleaning, breaking up, demolishing, or adapting any article; pumping oil, water, or sewage; generating/transmitting power; printing (letterpress, lithography, 3D/4D printing); constructing/repairing ships; preserving articles in cold storage.
-- **Occupier (§ 2(zs))**: The person who has **ultimate control over the affairs** of the factory/establishment.
+
+- **Occupier (§ 2(1)(zs))**: The person who has **ultimate control over the affairs** of the factory/establishment.
   - *Firm/Association*: Any partner or member.
   - *Company*: Any director (excluding independent directors under Companies Act, 2013).
   - *Government/Local Authority Factory*: The person(s) appointed to manage the factory's affairs.
   - *Ship in Dry Dock*: Dock owner is occupier for dock safety; ship owner for ship-specific conditions.
-- **Industry (§ 2(zd))**: Systematic activity carried on by cooperation between employer and worker for production, supply, or distribution of goods/services to satisfy human wants (applying the *Triple Test* from *Bangalore Water Supply case*).
-- **Hazardous Process (§ 2(za))**: Any process or activity in relation to an industry/plantation specified in the **First Schedule** (40 listed industries) where raw materials, intermediate/finished products, by-products, waste, or effluents would:
+
+- **Industry (§ 2(1)(zd))**: Systematic activity carried on by cooperation between employer and worker for production, supply, or distribution of goods/services to satisfy human wants.
+    - **A. Rajappa v. Bangalore Water Supply and Sewerage Board** AIR 1978 SC 548
+        - Supreme Court of India
+        - Formulated the **Triple Test** and **Dominant Nature Test**
+            - systematic activity
+            - employer-employee cooperation
+            - production of goods/services
+        - to define statutory industry/establishment.
+
+- **Hazardous Process (§ 2(1)(za))**: Any process or activity in relation to an industry/plantation specified in the **First Schedule** (40 listed industries) where raw materials, intermediate/finished products, by-products, waste, or effluents would:
   - Cause material impairment to the health of persons engaged therein; or
   - Result in pollution of the general environment.
 
-#### 2.2 Occupational Safety & Health Institutional Architecture
+#### 2.2 Ch IV. Occupational Safety & Health Institutional Architecture
 - **National OSH Advisory Board (§ 16)**:
   - Apex tri-partite advisory body constituted by Central Government.
   - *Composition*: Secretary Labour (Ex-officio Chairperson), DG Factory Advice Service, DG Mines Safety, CPCB Chairman, Chief Labour Commissioner, 4 State Labour Secretaries (by rotation), 5 employer representatives, 5 employee representatives, OSH experts.
@@ -100,7 +149,7 @@ Mandatory obligations on every employer to maintain safe working conditions:
 - **Specific Responsibilities (§ 85)**:
   - Maintain accurate and up-to-date **health records** accessible to workers (§ 85(a)).
   - Appoint qualified experts competent to supervise handling of hazardous substances (§ 85(b)).
-  - Provide compulsory **medical examination** of every worker: (i) before assigning hazardous jobs; (ii) periodically at least once every **12 months** while on the job; and (iii) after cessation of employment (§ 85(c)).
+  - Provide compulsory **medical examination** of every worker: (i) before assigning hazardous jobs; (ii) periodically at least once every **12 months** while on the job and after cessation of employment (§ 85(c)).
 
 #### 2.5 Welfare Amenities & Employee Threshold Hierarchy (§ 24)
 - **Universal Welfare Facilities** (Applies to ALL establishments regardless of worker count):
@@ -110,11 +159,26 @@ Mandatory obligations on every employer to maintain safe working conditions:
   - Sitting arrangements for standing workers.
   - First-aid boxes (at least 1 per 150 workers).
 - **Threshold-Based Welfare Facilities**:
-  - **50+ Workers**: Mandatory **Restrooms, Shelters & Lunchrooms** (in factories, mines, and motor transport halts) (§ 24(2)(iii)).
-  - **50+ Workers**: Mandatory **Creche Facility** for children under 6 years (§ 24(3)).
-  - **100+ Workers**: Mandatory **Canteen Facility** (includes contract labour) (§ 24(1)(v)).
-  - **250+ Workers**: Mandatory appointment of qualified **Welfare Officer** (§ 24(2)(iv)).
-  - **500+ Workers**: Mandatory **Ambulance Room** with medical and nursing staff (§ 24(2)(i)).
+  - **§ 24(2)(iii) 50+ Workers**:  Mandatory **Restrooms, Shelters & Lunchrooms** (in factories, mines, and motor transport halts)
+  - **§ 24(3)      50+ Workers**:  Mandatory **Creche Facility** for children under 6 years
+  - **§ 24(1)(v)   100+ Workers**: Mandatory **Canteen Facility** (includes contract labour)
+  - **§ 24(2)(iv)  250+ Workers**: Mandatory appointment of qualified **Welfare Officer**
+  - **§ 24(2)(i)   500+ Workers**: Mandatory **Ambulance Room** with medical and nursing staff
+- **State of Bombay v. Ali Sabeh Kashim Tamboli** AIR 1960 SC 133
+  - Supreme Court of India | Factories Act / OSHWC Code, Occupier Liability
+  - Liability of an occupier for maintaining statutory workplace safety, health, and welfare amenities is **absolute and non-delegable**.
+- Statutory Welfare Amenities by Worker Population (§ 24)
+```text
+    +-------------------------------------------------------------------------------+
+    | WORKER COUNT | MANDATORY STATUTORY WELFARE AMENITIES (§ 24)                   |
+    +--------------+----------------------------------------------------------------+
+    | 500+ Workers | Ambulance Room with Licensed Medical & Nursing Staff           |
+    | 250+ Workers | Qualified Welfare Officer (§ 24(2)(iv))                        |
+    | 100+ Workers | Hygienic Canteen Facility (Includes Contract Labour)           |
+    |  50+ Workers | Creche Facility (Children < 6 yrs) + Restrooms & Lunchrooms    |
+    |   1+ Workers | Washing/Bathing Rooms, First-Aid Boxes, Sitting Arrangements   |
+    +-------------------------------------------------------------------------------+
+```
 
 #### 2.6 Hours of Work, Overtime & Annual Leave with Wages (§§ 25–32)
 - **Daily & Weekly Working Hours (§ 25)**: Max **8 hours a day**, **48 hours a week**. Maximum spread-over limit of **12 hours** (inclusive of breaks). Continuous work capped at 5 hours before a mandatory 30-minute rest break.
@@ -171,6 +235,30 @@ Mandatory obligations on every employer to maintain safe working conditions:
   4. **Dependants' Benefit (§ 32(1)(d))**: Periodical cash payments to dependants (§ 2(24)) of an insured person dying from employment injury.
   5. **Medical Benefit (§ 32(1)(e), § 39)**: Medical treatment and attendance for insured workers and their families.
   6. **Funeral Expenses (§ 32(1)(f))**: Lump-sum payment to eldest surviving family member (or person incurring expenses) towards funeral costs (min ₹15,000).
+```text
+                           [ESIC BENEFIT FRAMEWORK (§ 32)]
+                                          |
+       +--------------+--------------+----+--------------+--------------+
+       |              |              |                   |              |
+       v              v              v                   v              v
+  [SICKNESS]     [MATERNITY]   [DISABLEMENT]        [DEPENDANTS]    [MEDICAL & FUNERAL]
+   (Cash for      (Cash for     (Work Injury Cash)   (Injury Death   (Treatment & Min
+  Illness)        Confinement)  (Temp/Permanent)      Periodical)    ₹15,000 Funeral)
+```
+- **Rukiyabai v. George D'Cruz** 1961 Ker LT 701
+    - Kerala High Court
+    - Sec. 2(1)(l), Total Disablement Concept
+    - Severe spinal injury disabling a manual cargo loader from locomotion equals **Total Disablement** and 100% loss of earning capacity.
+- **Pratap Narain Singh Deo v. Srinivas Sabata** (1976) 1 SCC 289
+    - Supreme Court of India
+    - Sec. 4A, Employee's Compensation / Injury Adjudication
+    - Employer's liability to pay compensation **accrues immediately on the date of the accident**.
+    - Amputation of an arm of a carpenter constitutes **100% loss of earning capacity** (Functional Disablement).
+- **State of Rajasthan v. Ram Prasad** (2001) 9 SCC 395
+    - Supreme Court of India
+    - Employee's Compensation, *Vis Major* Defense
+    - Rejects defense of *Vis Major* (Act of God).
+    - Death of a worker by lightning while working on an open site arises **out of and in the course of employment** due to increased environmental hazard.
 
 #### 3.4 Employees Insurance Court (EI Court) Jurisdiction & Procedure (§§ 48–52)
 - **Constitution (§ 48)**: State Government constitutes EI Courts for specified local areas.
@@ -204,51 +292,11 @@ Mandatory obligations on every employer to maintain safe working conditions:
 
 ### 4. EASY-TO-REMEMBER STRUCTURAL MAPS & DECISION TREES
 
-#### 4.1 Decision Tree: Statutory Threshold for Defining a Factory (§ 2(w))
-```text
-                      [PREMISES & MANUFACTURING PROCESS ASSESSMENT]
-                                           |
-                                           v
-                   Is a 'Manufacturing Process' (§ 2(zi)) carried on?
-                           /                               \
-                     (NO) /                                 \ (YES)
-                         v                                   v
-             [NON-FACTORY ESTABLISHMENT]               Is Power Used?
-             (Subject to OSHWC Code)                      /        \
-                                                    (YES)/          \(NO)
-                                                        v            v
-                                                  Worker Count   Worker Count
-                                                    >= 20?         >= 40?
-                                                    /    \         /    \
-                                             (YES) /      \(NO)(YES)/      \(NO)
-                                                  v        v       v        v
-                                            [FACTORY]  [NON-FACTORY ESTABLISHMENT]
-```
+#### 4.1 Decision Tree:
 
-#### 4.2 Hierarchy Matrix: Statutory Welfare Amenities by Worker Population (§ 24)
-```text
- +-------------------------------------------------------------------------------+
- | WORKER COUNT | MANDATORY STATUTORY WELFARE AMENITIES (§ 24)                   |
- +--------------+----------------------------------------------------------------+
- | 500+ Workers | Ambulance Room with Licensed Medical & Nursing Staff           |
- | 250+ Workers | Qualified Welfare Officer (§ 24(2)(iv))                        |
- | 100+ Workers | Hygienic Canteen Facility (Includes Contract Labour)           |
- |  50+ Workers | Creche Facility (Children < 6 yrs) + Restrooms & Lunchrooms    |
- |   1+ Workers | Washing/Bathing Rooms, First-Aid Boxes, Sitting Arrangements   |
- +-------------------------------------------------------------------------------+
-```
+#### 4.2 Hierarchy Matrix:
 
-#### 4.3 Flowchart: ESIC Six Statutory Benefits Architecture (§ 32)
-```text
-                           [ESIC BENEFIT FRAMEWORK (§ 32)]
-                                          |
-       +--------------+--------------+----+--------------+--------------+
-       |              |              |                   |              |
-       v              v              v                   v              v
-  [SICKNESS]     [MATERNITY]   [DISABLEMENT]        [DEPENDANTS]    [MEDICAL & FUNERAL]
-   (Cash for      (Cash for     (Work Injury Cash)   (Injury Death   (Treatment & Min
-  Illness)        Confinement)  Temp/Permanent)      Periodical)    ₹15,000 Funeral)
-```
+#### 4.3 Flowchart:
 
 ---
 
@@ -256,14 +304,13 @@ Mandatory obligations on every employer to maintain safe working conditions:
 
 | S.No. | Landmark Case Law | Judicial Forum | Primary Subject & Statutory Provision | Key Legal Ratio & Outcome |
 |---|---|---|---|---|
-| **1** | *Consumer Education and Research Centre (CERC) v. Union of India* (1995) 3 SCC 42 | Supreme Court of India | Art. 21, 32, 38, 42; OSH in Hazardous Industries | **Right to Health is a Fundamental Right** under Art. 21. Occupier has **Absolute Liability** for occupational diseases. Mandated 50-year health records storage and health checks. |
-| **2** | *A. Rajappa v. Bangalore Water Supply and Sewerage Board* AIR 1978 SC 548 | Supreme Court of India | Sec. 2(zd), Industry & Establishment Definition | Formulated the **Triple Test** (systematic activity, employer-employee cooperation, production of goods/services) and **Dominant Nature Test** to define statutory industry/establishment. |
-| **3** | *State of Bombay v. Ali Sabeh Kashim Tamboli* AIR 1960 SC 133 | Supreme Court of India | Factories Act / OSHWC Code, Occupier Liability | Liability of an occupier for maintaining statutory workplace safety, health, and welfare amenities is **absolute and non-delegable**. |
-| **4** | *Pratap Narain Singh Deo v. Srinivas Sabata* (1976) 1 SCC 289 | Supreme Court of India | Sec. 4A, Employee's Compensation / Injury Adjudication | Employer's liability to pay compensation **accrues immediately on the date of the accident**. Amputation of an arm of a carpenter constitutes **100% loss of earning capacity** (Functional Disablement). |
-| **5** | *State of Rajasthan v. Ram Prasad* (2001) 9 SCC 395 | Supreme Court of India | Employee's Compensation, *Vis Major* Defense | Rejects defense of *Vis Major* (Act of God). Death of a worker by lightning while working on an open site arises **out of and in the course of employment** due to increased environmental hazard. |
-| **6** | *Rukiyabai v. George D'Cruz* 1961 Ker LT 701 | Kerala High Court | Sec. 2(1)(l), Total Disablement Concept | Severe spinal injury disabling a manual cargo loader from locomotion equals **Total Disablement** and 100% loss of earning capacity. |
-| **7** | *People's Union for Democratic Rights (PUDR) v. Union of India* AIR 1982 SC 1473 | Supreme Court of India | Art. 23, Art. 21; Contract Labour & BOCW | Forcing workers to work under hazardous, unhygienic conditions without mandatory statutory welfare facilities amounts to **prohibited forced labour (*begar*)** under Art. 23. |
-| **8** | *Bandhua Mukti Morcha v. Union of India* AIR 1984 SC 802 | Supreme Court of India | Art. 21, 42; Mines & Bonded Labour Safety | Right to live with human dignity under Art. 21 includes mandatory enforcement of statutory health, drinking water, and safety provisions in mines and hazardous sites. |
-
+| **1** | *
+| **2** | *
+| **3** | *
+| **4** |
+| **5** |
+| **6** |
+| **7** | *
+| **8** |
 ---
 *Note: Prepared for LL.B. Labour and Industrial Law II Mid-Term Examinations adhering strictly to LCD Syllabus Units I & II.*
