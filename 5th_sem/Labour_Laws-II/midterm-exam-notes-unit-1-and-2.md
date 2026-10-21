@@ -34,6 +34,8 @@
 - **Article 38 & 39(e)**: Mandates the State to secure a social order for the promotion of public welfare and ensure that the health and strength of workers are not abused.
 - **Article 42**: Directs the State to secure **just and humane conditions of work** and maternity relief.
 - **Article 43**: Mandates the State to secure a living wage, decent standard of life, and social-cultural opportunities for workers.
+
+#### 1.2 Judicial Precedents
 - **People's Union for Democratic Rights (PUDR) v. Union of India* AIR 1982 SC 1473**
     - Supreme Court of India
     - Art. 23, Art. 21
@@ -51,7 +53,7 @@
     - Occupier has **Absolute Liability** for occupational diseases.
     - Mandated 50-year health records storage and health checks.
 
-#### 1.2 Legislative Amalgamation
+#### 1.3 Legislative Amalgamation
 - **OSHWC Code, 2020 (Act No. 37 of 2020)**: Consolidated **13 legacy Central labour laws** (including the *Factories Act, 1948*, *Mines Act, 1952*, *BOCW Act, 1996*, *Contract Labour Act, 1970*, *Inter-State Migrant Workmen Act, 1979*, *Plantations Labour Act, 1951*, *Motor Transport Workers Act, 1961*, etc.) into 143 sections.
 - **Code on Social Security, 2020 (Act No. 36 of 2020)**: Amalgamated **9 Central social security statutes** (including *ESI Act, 1948*, *EPF Act, 1952*, *Payment of Gratuity Act, 1972*, *Maternity Benefit Act, 1961*, *Employees' Compensation Act, 1923*, *Unorganised Workers' Social Security Act, 2008*, etc.).
 
@@ -96,7 +98,8 @@
 - **Contractor (§ 2(n)) & Contract Labour (§ 2(1)(m))**:
   - *Contractor*: A person who undertakes to produce a given result for an establishment (other than mere supply of goods) through contract labour, or supplies contract labour as human resource.
   - *Contract Labour*: A worker hired in connection with the work of an establishment through a contractor. *Excludes* regular full-time employees of a contractor with standardized pay, increments, and social security.
-- **Manufacturing Process (§ 2(zi))**: Any process for making, altering, repairing, finishing, packing, washing, cleaning, breaking up, demolishing, or adapting any article; pumping oil, water, or sewage; generating/transmitting power; printing (letterpress, lithography, 3D/4D printing); constructing/repairing ships; preserving articles in cold storage.
+
+7- **Manufacturing Process (§ 2(zi))**: Any process for making, altering, repairing, finishing, packing, washing, cleaning, breaking up, demolishing, or adapting any article; pumping oil, water, or sewage; generating/transmitting power; printing (letterpress, lithography, 3D/4D printing); constructing/repairing ships; preserving articles in cold storage.
 
 - **Occupier (§ 2(1)(zs))**: The person who has **ultimate control over the affairs** of the factory/establishment.
   - *Firm/Association*: Any partner or member.
