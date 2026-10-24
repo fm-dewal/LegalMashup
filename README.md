@@ -6,9 +6,15 @@ Corrections are most welcome. \
 To err is to human, to forgive, divine.
 
 Symbols used and their unicodes
-  Ctrl + Shift > provide code > press Enter
+  Ctrl + Shift + u > provide code > press Enter
 ₹ 20b9
 § 00a7
+© 00a9
+£ 00a3
+¥ 00a5
+± 00b2
+µ 00b5
+Ø 00d8
 
 lectures to pdf: /usr/share/doc/pandoc/README.Debian
 
