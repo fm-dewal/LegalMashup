@@ -496,13 +496,13 @@ State Government shall establish District & State Control Rooms and designate an
 ## 5. RIGHTS OF ARRESTED PERSONS & LANDMARK PRECEDENTS
 
 ### 5.1 Statutory and Constitutional Rights Architecture
-1. **Right to Grounds of Arrest:** Mandatory disclosure of full offence particulars (Section 47(1) BNSS & Article 22(1) Constitution).
-2. **Right to Intimation of Bail:** Right to be informed of bail availability in bailable offences (Section 47(2) BNSS).
-3. **Right to Inform Kin:** Right to notify relative/friend of arrest and location (Section 36(c) & Section 48 BNSS).
-4. **Right to Legal Counsel:** Right to meet an advocate of choice during interrogation (Section 38 BNSS & Article 22(1)).
-5. **Right to Medical Examination:** Right to immediate medical exam and report copy (Section 53 BNSS).
-6. **Right Against Excessive Restraint & Torture:** Protection against unnecessary physical restraint or violence (Section 46 BNSS & Article 21).
-7. **Right to Production within 24 Hours:** Absolute guarantee against detention beyond 24 hours without magisterial order (Section 57 BNSS & Article 22(2)).
+3. **Section 36(c) & 48 BNSS: Right to Inform Kin:** Right to notify relative/friend of arrest and location (Section  ).
+4. **Section 38 BNSS: Right to Legal Counsel:** Right to meet an advocate of choice during interrogation ( & Article 22(1)).
+6. **Section 46 BNSS: Right Against Excessive Restraint & Torture:** Protection against unnecessary physical restraint or violence ( & Article 21).
+1. **Section 47(1) BNSS: Right to Grounds of Arrest:** Mandatory disclosure of full offence particulars ( & Article 22(1) Constitution).
+2. **Section 47(2): Right to Intimation of Bail:** Right to be informed of bail availability in bailable offences ( BNSS).
+5. **Section 53 BNSS: Right to Medical Examination:** Right to immediate medical exam and report copy ().
+7. **Section 57 BNSS: Right to Production within 24 Hours:** Absolute guarantee against detention beyond 24 hours without magisterial order ( & Article 22(2)).
 
 ### 5.2 Landmark Judicial Precedents Codified in BNSS
 1. ***D.K. Basu v. State of West Bengal (1997):*** Formulated 11 mandatory guidelines regarding arrest memos, control rooms, legal counsel, and medical exams to prevent custodial violence — statutorily codified in Sections 36, 37, 38, and 53 of BNSS.

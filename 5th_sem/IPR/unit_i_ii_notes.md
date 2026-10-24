@@ -159,22 +159,26 @@ Would you like me to turn these midterm notes into a practice quiz or flashcards
 ### 1. Meaning, Nature & Core Characteristics of Copyright
 - **Statutory Definition (Section 14)**: Copyright means the exclusive statutory right to do or authorize the doing of specified acts (reproduction, publication, performance, communication to public, translation, adaptation, commercial rental) in respect of a work or substantial part thereof.
 - **Key Characteristics**:
-  1. *Creation of Statute*: Non-common law right; strictly created and governed by Section 16 of the Copyright Act, 1957.
-  2. *Form vs. Idea Doctrine*: Copyright subsists ONLY in the tangible expression of thought, NOT in ideas, concepts, raw facts, or historical events.
-     - *Joffery v. Boosey (1854)*: Copyright protects form, not ideas.
-     - *Donoghue v. Allied Newspapers Ltd (1937)*: Adopting ideas or information from another is no infringement, provided there is no copying of the language or expressive style.
-  3. *Bundle of Rights*: Comprises economic rights (reproduction, adaptation, distribution, royalty sharing) and moral rights (paternity and integrity under Sec 57).
-  4. *Neighbouring / Related Rights*: Includes Performer's Rights (Sec 38/38A) and Broadcast Reproduction Rights (Sec 37).
+  1. *§16. Creation of Statute*: Non-common law right; strictly created and governed by Section 16 of the Copyright Act, 1957.
+  2. *§13. Form vs. Idea Doctrine*: Copyright subsists ONLY in the tangible expression of thought, NOT in ideas, concepts, raw facts, or historical events.
+  3. *Chapter IV. Bundle of Rights*: Comprises economic rights (reproduction, adaptation, distribution, royalty sharing) and moral rights (paternity and integrity under Sec 57).
+  4. *§§ 37, 38, 38A. Neighbouring / Related Rights*: Includes Performer's Rights (Sec 38/38A) and Broadcast Reproduction Rights (Sec 37).
+
+- *Joffery v. Boosey (1854)*: Copyright protects form, not ideas.
+- *Donoghue v. Allied Newspapers Ltd (1937)*: Adopting ideas or information from another is no infringement, provided there is no copying of the language or expressive style.
+- *Krishika v. Shyam (2016)*: There can be no copyright over titles.
 
 ---
 
-### 2. Copyright Board / Appellate Board: Powers, Functions, and Limitations
+### 2. Copyright Office / Appellate Board: Powers, Functions, and Limitations
 
 #### A. Statutory Evolution & Composition (Chapter II, Sections 9–12)
-* **Administrative Evolution**: Originally established as the Copyright Board under Section 11, its functions were merged into the Intellectual Property Appellate Board (IPAB) under the Finance Act 2017, and later transferred to High Courts and Commercial Courts under the Tribunals Reforms Act 2021.
+- §9. copyright office: seal, superintendence of Central Government
+- §10. registrars and deputy registrars of copyrights appointed by Central Government
+- §§ 11, 12. The Copyright Appellate Board under Section 11 was merged into the Intellectual Property Appellate Board (IPAB) under the Finance Act 2017, and later transferred to High Courts and Commercial Courts under the Tribunals Reforms Act 2021.
 
 #### B. Civil Court Powers (Sections 12 & 74)
-* **Civil Court Status**: Deemed a civil court for criminal procedure purposes, with proceedings classified as judicial proceedings under IPC Sections 193 and 228.
+* **Civil Court Status**: proceedings classified as judicial proceedings under CPC 1908.
 * **Powers (Section 74)**:
   1. Summoning and enforcing attendance of witnesses under oath.
   2. Requiring discovery and production of documents.
@@ -224,6 +228,7 @@ Would you like me to generate a set of scenario-based case law questions or prob
   - *Proviso (a) Newspaper Employment*: Publisher owns copyright for publication in periodicals; author retains rights for all other formats.
   - *Proviso (b) Commissioned Works*: Person commissioning a photograph, portrait, or film for valuable consideration is the first owner.
   - *Proviso (c) Contract of Service*: Employer is first owner for works made during employment under a contract of service.
+  - *Proviso (cc) person delivering the speech*
   - *Proviso (d)/(dd) Government & Public Undertakings*: Government or public enterprise is the first owner.
 
 ---
@@ -239,11 +244,11 @@ Would you like me to generate a set of scenario-based case law questions or prob
 #### B. Licensing of Copyright (Chapter VI, Sections 30–32D)
 * **Voluntary Licenses (Section 30)**: Copyright owners or prospective owners of future works may grant any interest in the right by license in writing.
 * **Compulsory Licenses**:
-  * **Section 31**: Granted when a published work is unreasonably withheld from the public by the owner.
+  - *Compulsory Licensing (Sec 31)*: Granted by Appellate Board if published work is unreasonably withheld from public.
   * **Section 31A**: Granted for unpublished or published works withheld where the author is dead, unknown, or untraceable.
   * **Section 31B**: Granted to adapt and publish works in accessible formats for persons with disabilities.
 * **Statutory Licenses**:
-  * **Section 31C**: Governs cover versions of sound recordings made after 5 years from the original recording's release.
+  * **Section 31C**: Governs cover versions of sound recordings made after 5 years from the original recording's release under fixed conditions and royalties.
   * **Section 31D**: Governs public broadcasting of published literary/musical works and sound recordings subject to statutory royalty rates.
 * **Instructional & Translation Licenses (Sections 32 & 32A)**: Permit producing translations or reproducing published works for systematic instructional activities.
 
@@ -255,12 +260,6 @@ Would you like me to generate a set of scenario-based case law questions or prob
   - *Requirements*: Must be in writing, signed by assignor or authorized agent (Sec 19(1)).
   - *Mandatory Terms*: Must specify the work, assigned rights, duration, territorial extent, and royalty/consideration (Sec 19(2)-(3)).
   - *2012 Amendments*: Authors of literary/musical works incorporated into cinematograph films or sound recordings CANNOT waive or assign their equal right to receive royalties for non-cinema exploitation (Sec 18, Sec 19(9)-(10)).
-- **Licensing (Sections 30–32)**:
-  - *Voluntary Licensing (Sec 30)*: Owner grants interest in right in writing.
-  - *Compulsory Licensing (Sec 31)*: Granted by Appellate Board if published work is unreasonably withheld from public.
-  - *Compulsory License for Disabled (Sec 31B)*: Grants license to publish works in accessible formats for persons with disabilities.
-  - *Statutory License for Cover Versions (Sec 31C)*: Allows cover recordings after 5 years of original release under fixed conditions and royalties.
-  - *Statutory License for Broadcasting (Sec 31D)*: Permits radio/TV broadcasting of published literary/musical works and sound recordings upon paying prescribed Appellate Board royalties.
 
 ---
 
