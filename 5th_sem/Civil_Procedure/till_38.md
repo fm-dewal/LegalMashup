@@ -194,11 +194,12 @@
   2. Plead **material facts** only, not evidence (*facta probanda*, not *facta probantia*).
   3. Facts must be stated in a **concise form**.
 * **Particulars Required (Rule 4)**: Full particulars must be pleaded in cases of fraud, misrepresentation, breach of trust, or undue influence.
-* **Verification (Rule 15 & Rule 15A)**: Pleadings must be verified on affidavit / Statement of Truth.
+* **Verification (Rule 14, 15 & Rule 15A)**: Pleadings must be verified on affidavit / Statement of Truth and provide address for service of notice.
 * **Striking Out Pleadings (Rule 16)**: Court may strike out unnecessary, scandalous, frivolous, vexatious matter or abuse of process.
-* **Amendment of Pleadings (Rule 17)**:
+* **Amendment of Pleadings (Rule 17, 18)**:
   * Court may at any stage allow amendment of pleadings on just terms as necessary for determining the real questions in controversy.
   * **Post-Trial Proviso**: No amendment allowed **after trial has commenced** unless the court concludes that despite **due diligence**, the party could not have raised the matter earlier.
+  * Must amend plaint within 30 days after such order to amend
 * **Leading Precedents (Coram 3+)**:
   * ⚖️ ***Salem Advocate Bar Association v. Union of India***, (2005) 6 SCC 344 — **[Coram: 3-Judge Bench]** (Y.K. Sabharwal, D.M. Dharmadhikari, Tarun Chatterjee, JJ.)
     * **Held**: Upheld the constitutional validity of the 1999 and 2002 CPC Amendments, including the Order VI Rule 17 post-trial amendment proviso and Order VIII Rule 1 time limits.
