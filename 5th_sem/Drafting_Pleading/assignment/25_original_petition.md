@@ -1,3 +1,65 @@
+#### 6. Special Statutory Rules for Matrimonial and Family Pleadings
+Family law pleadings occupy a distinct position in civil practice:
+* **Order XXXII-A of the CPC:** Enacted to govern suits concerning the family (including matrimonial relief, declaration of marital status, custody, and maintenance). Under **Order XXXII-A, Rule 3 & 5**, courts are mandated to assist parties in arriving at a settlement, adopt informal procedures, and inquire into real facts beyond formalistic pleadings.
+* **Execution of Decrees for Restitution of Conjugal Rights:** Under **Order XXI, Rule 32(1) & Rule 33 CPC**, a decree for restitution of conjugal rights cannot be executed by imprisonment or bodily detention; enforcement is restricted to attachment of property or periodical financial payments.
+
+---
+
+#### PART I (ADDENDUM): LEADING JUDICIAL PRECEDENTS SHAPING PLAINTS & RESTITUTION OF CONJUGAL RIGHTS
+##### 2. Leading Case Laws on Restitution of Conjugal Rights (RCR) & Matrimonial Pleadings
+
+```
+           RESTITUTION OF CONJUGAL RIGHTS (RCR) JURISPRUDENTIAL EVOLUTION
+
+  [T. Sareetha v. T. Venkata Subbaiah]       [Harvinder Kaur v. Harmander Singh]
+          (AIR 1983 AP 356)                           (AIR 1984 Del 66)
+    • Declared §9 HMA unconstitutional           • Upheld §9 HMA; object is cohabitation,
+    • Viewed RCR as bodily invasion              not state-enforced sexual intercourse
+                    \                                  /
+                     \                                /
+                      ▼                              ▼
+                       [Saroj Rani v. Sudarshan Kumar Chadha]
+                              ((1984) 4 SCC 90)
+                • Overruled T. Sareetha; approved Harvinder Kaur
+                • Upheld Section 9 HMA as constitutionally valid
+                • Held RCR serves social purpose: preserving marriage
+```
+---
+
+A. Constitutional Validity of Section 9 (Hindu Marriage Act, 1955)
+* ***T. Sareetha v. T. Venkata Subbaiah (AIR 1983 AP 356):***
+  The Andhra Pradesh High Court held Section 9 of the HMA to be unconstitutional, ruling that a decree for restitution of conjugal rights compelled sexual cohabitation against an individual's will, violating the right to bodily autonomy, personal dignity, and privacy under Article 21 of the Constitution.
+* ***Harvinder Kaur v. Harmander Singh Choudhry (AIR 1984 Del 66):***
+  The Delhi High Court disagreed with *T. Sareetha*, observing that the primary purpose of a decree under Section 9 is **cohabitation and consortium** (consisting of mutual companionship, emotional solace, and common domestic management), not merely sexual intercourse. The court held that civil remedies promoting marital preservation do not violate fundamental rights under Articles 14 and 21.
+* ***Saroj Rani v. Sudarshan Kumar Chadha (AIR 1984 SC 1562 / (1984) 4 SCC 90):***
+  Resolving the judicial conflict, the Supreme Court **overruled *T. Sareetha*** and **approved *Harvinder Kaur***, firmly establishing that:
+  1. Section 9 of the Hindu Marriage Act, 1955 does not violate Article 14 or Article 21 of the Constitution of India.
+  2. The statutory decree for restitution of conjugal rights serves a legitimate social and legislative purpose: to prevent the hasty dissolution of valid marriages and provide a cooling-off period for reconciliation.
+  3. The sanction behind an RCR decree is not physical coercion or bodily arrest, as Order XXI, Rule 32 and Rule 33 of the CPC specifically limit execution to attachment of property or periodical financial payments [Passage 186, 187, 188].
+
+---
+
+B. Burden of Proof and "Reasonable Excuse" in RCR Petitions
+* ***Bipin Chander Jaisinghbhai Shah v. Prabhawati (AIR 1957 SC 176 / 1956 SCR 838):***
+  The Supreme Court examined the dual essential elements of desertion:
+  1. **The factum of separation** (physical living apart); and
+  2. **The *animus deserendi*** (the clear intention to permanently bring cohabitation to an end without consent or reasonable cause).
+  This benchmark governs Section 9 plaints to test whether the respondent's withdrawal from society was truly without reasonable excuse.
+* ***Suman Kapur v. Sudhir Kapur ((2009) 1 SCC 422):***
+  The Supreme Court clarified the shifting burden of proof under Section 9 of the HMA:
+  * **Initial Burden:** The petitioner must plead and prove that a valid marriage subsists and that the respondent has withdrawn from the petitioner's society.
+  * **Shifting Burden:** Once withdrawal from society is admitted or established, the statutory burden shifts entirely onto the respondent to prove that there was a **reasonable excuse** (such as cruelty, adultery, or unbearable matrimonial misconduct) for living separately.
+
+---
+
+C. Procedural Fairness & Conciliation Mandate in Family Pleadings
+* ***Rajnesh v. Neha ((2021) 2 SCC 324):***
+  In matrimonial litigation involving maintenance claims under civil and personal laws, the Supreme Court mandated that every petition and response must be accompanied by a standardized, sworn **Affidavit of Assets and Liabilities** (incorporating the principles of Order VI, Rule 15A CPC) to prevent suppression of facts and ensure early, transparent determination of interim claims [Passage 98, 374].
+* ***K.A. Abdul Jaleel v. T.A. Shahida ((2003) 4 SCC 166):***
+  Emphasized that the Family Courts Act, 1984 read with Order XXXII-A of the CPC was specifically enacted to adopt an informal, conciliatory approach [Passage 216, 218]. The rigid technicalities of civil pleadings must not impede the court’s statutory duty to explore mediation and resolve disputes holistically.
+
+---
+
 
 ### PART II: PRACTICAL MODEL DRAFT OF A PLAINT / PETITION FOR RESTITUTION OF CONJUGAL RIGHTS (RCR)
 
