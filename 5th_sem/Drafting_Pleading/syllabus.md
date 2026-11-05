@@ -49,14 +49,14 @@ Premnagar, Dehradun (Uttarakhand) INDIA-248007
 1. General Rules Relating to Drafting in Conveyancing,
 2. Affidavit,
 3. Power of Attorney,
-4. Will,
+4. **Will**,
 5. Agreements |
 
 
 ## UNIT IV Conveyancing Part-2** | *(blank)* |
-1. Sale Deed,
+1. **Sale Deed**,
 2. Mortgage Deed,
-3. Lease Deed,
+3. **Lease Deed**,
 4. Gift Deed,
 5. Partnership Deed |
 
