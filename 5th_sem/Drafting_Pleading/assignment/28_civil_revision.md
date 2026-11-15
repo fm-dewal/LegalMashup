@@ -70,12 +70,12 @@ CIVIL REVISION PETITION NO. ______ OF 2026
 IN THE MATTER OF:
 
 Sri Mahendra Negi, S/o Sri Ballu Negi,
-R/o House No. 84, Mohan Road, Dehradun.         ... REVISIONIST / DEFENDANT
+R/o House No. 84, Mohan Road, Dalanwala, Dehradun.         ... REVISIONIST
 
                                     VERSUS
 
 Sri Vikram Rawat, S/o Late Sri Harish Rawat,
-R/o Village Dhoolkot, P.O. Selaqui, Dehradun.               ... RESPONDENT / PLAINTIFF
+R/o Village Dhoolkot, P.O. Selaqui, Dehradun.               ... RESPONDENT
 
 ---
 
@@ -101,7 +101,7 @@ THE HUMBLE PETITION OF THE REVISIONIST ABOVE-NAMED MOST RESPECTFULLY SHOWETH:
 
 2. BRIEF FACTS OF THE CASE:
    (a) The Respondent filed O.S. No. 142 of 2026 seeking cancellation of a registered
-       Sale Deed dated 12.01.2009 executed 17 years prior, alleging non-receipt of
+       Sale Deed dated 12.01.2008 executed 18 years prior, alleging non-receipt of
        consideration.
    (b) The Revisionist filed an application under Order VII Rule 11(d) CPC praying
        for rejection of the plaint as ex-facie barred by Article 59 of the Limitation
@@ -122,7 +122,7 @@ THE HUMBLE PETITION OF THE REVISIONIST ABOVE-NAMED MOST RESPECTFULLY SHOWETH:
       to reject the plaint at the threshold.
 
    C. BECAUSE the Trial Court failed to appreciate that the cause of action accrued
-      on 12.01.2009 upon execution of the deed, and filing a suit in 2026 without
+      on 12.01.2008 upon registration of the deed, and filing a suit in 2026 without
       pleading any legal disability is barred by Article 59 of the Limitation Act.
 
    D. BECAUSE the impugned order suffers from patent illegality and jurisdictional
@@ -176,7 +176,7 @@ Mahendra Negi                                          ... Revisionist
                                 VERSUS
 Vikram Rawat                                           ... Respondent
 
-AFFIDAVIT of Sri Mahendra Negi, aged 21 years, S/o Sri Ballu Negi, R/o House No. 84, Mohan Road, Dehradun.
+AFFIDAVIT of Sri Mahendra Negi, aged 48 years, S/o Sri Ballu Negi, R/o House No. 84, Mohan Road, Dalanwala, Dehradun.
 
 I, the deponent abovenamed, do hereby solemnly affirm and state on oath:
 1. I am the Revisionist in the accompanying Civil Revision Petition and am fully conversant with the facts of the case.
