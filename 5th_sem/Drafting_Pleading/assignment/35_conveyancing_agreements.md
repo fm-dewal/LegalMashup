@@ -60,20 +60,20 @@ THIS AGREEMENT TO SELL IS EXECUTED AT DEHRADUN ON THIS THE 21ST DAY OF NOVEMBER,
 
 BY AND BETWEEN
 
-Sri Vikramaditya Rawat, son of Late Sri Harish Chandra Rawat, aged about 52 years,
-by religion Hindu, by occupation Agriculturist, holding PAN: ABCPR1234K and
-Aadhaar No. 4512-8921-3341, resident of Village Dhoolkot, Post Office Selaqui,
-Tehsil Vikas Nagar, District Dehradun, Uttarakhand – 248011
+Sri Suresh Kumar Sharma, son of Sri Ram Prakash Sharma, aged about 45 years,
+by religion Hindu, by occupation Business, holding PAN: BXYZS9876M and
+Aadhaar No. 7821-4412-9901, resident of House No. 52, Rajpur Road,
+Dehradun, Uttarakhand – 248001
 (hereinafter referred to as the "VENDOR", which expression shall, unless excluded by or
 repugnant to the context, include his heirs, executors, administrators, and legal representatives)
 of the FIRST PART;
 
 AND
 
-Sri Suresh Kumar Sharma, son of Sri Ram Prakash Sharma, aged about 45 years,
-by religion Hindu, by occupation Business, holding PAN: BXYZS9876M and
-Aadhaar No. 7821-4412-9901, resident of House No. 52, Rajpur Road,
-Dehradun, Uttarakhand – 248001
+Sri Vikramaditya Rawat, son of Late Sri Harish Chandra Rawat, aged about 52 years,
+by religion Hindu, by occupation Agriculturist, holding PAN: ABCPR1234K and
+Aadhaar No. 4512-8921-3341, resident of Village Dhoolkot, Post Office Selaqui,
+Tehsil Vikas Nagar, District Dehradun, Uttarakhand – 248011
 (hereinafter referred to as the "PURCHASER", which expression shall, unless excluded by or
 repugnant to the context, include his heirs, executors, administrators, and legal representatives)
 of the SECOND PART.
@@ -161,21 +161,21 @@ WITNESSES:
    R/o Village Dhoolkot, Dehradun.
 
                                                                  VENDOR
-                                                        (Sri Vikramaditya Rawat)
+                                                        (Sri Suresh Kumar Sharma)
 
                                                                 PURCHASER
-                                                         (Sri Suresh Kumar Sharma)
+                                                         (Sri Vikramaditya Rawat)
 
 ---
 
 MEMORANDUM OF EARNEST MONEY RECEIPT
 
-Received with thanks from the Purchaser, Sri Suresh Kumar Sharma, the sum of Rs. 5,00,000/-
+Received with thanks from the Purchaser, Sri Vikramaditya Rawat, the sum of Rs. 5,00,000/-
 (Rupees Five Lakhs Only) as earnest money advance via RTGS (UTR No. PNBH126112100451 dated
 21.11.2026, Punjab National Bank, Dehradun).
 
                                                                  VENDOR
-                                                        (Sri Vikramaditya Rawat)
+                                                        (Sri Suresh Kumar Sharma)
 ```
 
 ---
