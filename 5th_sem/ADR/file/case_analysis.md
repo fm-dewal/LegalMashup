@@ -30,4 +30,6 @@ Case Analysis for LL.B. (Hons.) V, Sec-A
 | 41 - 45 | Afcon Infrastructure v/s Cherian Verkey 2010, SC |
 | 46 - 50 | Vidya Droliya v/s Durga Trading 2021, SC |
 | 51 - 55 | Renusagar Power Co. v/s General Electric Co. 1994, SC |
+
+
 Instruction: All the students are hereby informed that the cases allotted to them shall be analysed according to the format as discussed in the class.
