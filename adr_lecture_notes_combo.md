@@ -1,3 +1,127 @@
+# Taxation Laws Day 42
+
+Assessment and it's kinds: Unit IV
+- meaning
+- kinds of assessment
+    - self assessment
+    - summary assessment
+    - scruitny assessment
+    - best judgment assessment
+    - re-assessment
+
+it is the process of collecting and reviewing the information filed by assessee in their ITR. Therefore, an income tax assessment would happen subsequent to the filing of an ITR done by ITO/ Assessing Officers - evidences submitted at time of filing
+
+1st chance to recheck by assessee: self-assessment
+
+summary: by assessing officer, corrections to be done, incorrect/missing evidence
+
+scruitny: bifurcate the default, not finished after notice of self-assessment
+
+best-judgment: by assessing officer, no appeal lies to such, as per the officer's best opinion
+
+re-assessment: income-escaping assessment, wherein income was hidden, case of tax evasion, no time limit, even if ITR was filed 20 years ago
+
+### Self-Assessment
+where tax is payable on the basis of any return required to be furnished after taking into account
+1. amount of tax if any if already paid under any provisions
+2. any tax deducted or collected at source
+3. any relief of tax or deduction of tax claiomed under double taxation.
+4. any tax credit claimed to be set-off in accordance with the provisions.
+5. The assesseee shall be liable to pay such tax together with interest and fee payable under any provisions of the act.
+
+If the payment made by the assessee falls short of his actual liability the payment shall be adjusted towards interest payable and the balance amount shall be adjusted towards tax payable.
+
+After a regular assessment/ self-assessment if made any amount paid shall be deemed to have been paid towards regular assessment.
+
+Failure to pay tax and interest shall result in the assessee being treated as an 'assessee-in-default'
+
+### Summary Assessment
+where a return has been made and if any tax or interest is found due on the basis of such return after adjustment of any TDS or advance payment, an intimation shall be sent to the assessee specifying the sum so payable and such intimation shall be deemed to be a 'notice of demand'
+
+made by the assessing officer upon cross-check and unpaid amounts
+
+### Scruitny Assessment
+It is the assessment of return filed by an assessee by giving him an opportunity to substantiate the declared income and expense along with the claims of deduction, losses, exemtptions, etc in return with the help of evidence and it is managed by the committee.
+
+The Assessing Officer gets an opportunity to conduct an inquiry and aim to check whether the income shown in the return is correct or not.
+
+# CPC 1908, Day 41
+Pleadings: material fact, not law, not evidence
+
+P1: executor of will of P2
+- pays for tuition of P2's son P21
+- P21 demands execution of will
+- set-off of tuition fees from will not allowed
+- instead, can be counter-claim
+
+counter-offer v/s cross-offer
+- what is?
+- cross-valid (original offer)?
+- counter-offer: invalidates original offer
+
+Counter-Claim: survives even if plaint is withdrawn, unlike WS
+- WS: no court fees paid
+- counter-claim: stands on its own legs
+- pays the court fees: the defendance; for the counter-claim
+
+set-off, counter-claim: collective liability on the group
+- it only on part of the party thereof, new plaint, not capable of counter-claim to select plaintiffs
+- exceptions: partners
+    - Partnership Act s27
+    - case law os Tower Cabinet Co
+    
+    
+# Labour Laws - II, Day 31
+### s55. nomination: chapter V. Gratuity
+[imp] 2 marks
+- (1) 1 year of service: shall make a nomination; prescribed form and manner within such time
+- (2) may distribute to more than one nominee
+- (3) if employee has family, nomination is void if nominee not part of family
+- (4) time of nomination: no family, outsider nominee
+    - later, has family
+    - earlier nominated outsider void/ invalid
+    - shall make nominee as prescribed: time, form, manner
+- (5) nomination: can be modified by employee at any time by notification to employer
+- (6) if nominee predeceases before employee: fresh nominations
+- (7) every nomination, fresh nomination, alteration by employee: kept by employer in safe custody
+
+### s 57. compulsory insurance
+securing right to gratuity of employee
+1. from date notified, every employer, except State: obtain insuance for liability of gratuity payment
+    - 1999, IRDA Act s 2(1)(b): insurance, regulatory and development authority approved
+2. approved gratuity fund
+    - gratuity: a trust as prescribed by government 
+    - employer enabled to only contribute
+    - only if #employee greater than 500
+        - unless gratuity fund existed before enactment of the Act
+- insurance: type of indemnity contract
+    - has premium
+    - varies with member of insurers, esp if 500+
+3. mandatory to secure liability
+    - to get operational go-ahead
+4. government to to prescribe manner and time to gratuity payable
+    - board of trustees
+5. failure ot pay premium: pay amount of gratuity to competent authority
+    - section 2(5) of the Income Tax Act, 1961
+    
+### s58. competent authority
+1. by notification, central government
+    - appoint any officer
+    - qualification and experience
+    - eg. DM of such area
+2. more than one competent authority
+    - regulate distribution of business
+    - appropriate government
+3. competent authority
+    - power to seek assistance
+    - one or more persons possessing special knowledge
+    
+# IPC Day 43
+## Trademark
+
+
+
+
 International Arbitration
 
 Islamic Republic of Pakistan: Indus Water Treaty
