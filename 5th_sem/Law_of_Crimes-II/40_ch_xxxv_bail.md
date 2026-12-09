@@ -1,3 +1,5 @@
+
+
 Last week arrest: court trainings
 - rights of arrested person
 - arrest

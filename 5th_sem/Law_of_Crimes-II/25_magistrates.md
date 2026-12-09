@@ -1,3 +1,5 @@
+
+
 ## §12(3). local jurisdiction of judicial magistrates
 magistrates u/ §9 (JMIC, JMIIC), §11 (SJM)
 

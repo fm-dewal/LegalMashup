@@ -1,3 +1,5 @@
+
+
 Session Court can pass any punishment allowed by law
 - death sentences must be confirmed by a division bench of high court
 

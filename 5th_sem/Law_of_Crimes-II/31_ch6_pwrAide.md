@@ -1,3 +1,5 @@
+
+
 # LOC-II, BNSS-I Day 31
 ## Ch IV. Powers of Superior Officers of Police and aid to the Magistrates and the Police
 ### s30. superior in rank to police in-charge
@@ -116,4 +118,3 @@ inquired into or tried by a Court having jurisdiction over any of such local are
 
 ### §199. offence triable where act is done or consequence ensues
 inquired into or tried by a Court, within whose local jurisdiction such thing has been done or such consequence has ensued
-

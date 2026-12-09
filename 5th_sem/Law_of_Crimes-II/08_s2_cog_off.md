@@ -1,3 +1,5 @@
+
+
 ## §2(1)(q). offence
 forbidden act or obligation omitted
 - by law, any and for the time being in force

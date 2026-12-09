@@ -1,3 +1,5 @@
+
+
 ## Chapter II. Constitution of Criminal Courts
 - §6. classes of criminal courts
 - §7. territorial divisions
@@ -35,4 +37,3 @@ additional Courts:
           - number
       - of such divisions and districts
   - alterations are for the purpose of judicial access
-

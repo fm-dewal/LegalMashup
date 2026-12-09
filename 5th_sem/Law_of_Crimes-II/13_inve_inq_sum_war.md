@@ -1,4 +1,6 @@
-class coordinator
+
+
+professor is also the class coordinator
 
 ## §2. definitions
 

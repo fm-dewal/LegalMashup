@@ -1,3 +1,5 @@
+
+
 the terms investigation, inquiry and trial denotes three different stages of a criminal proceedings.
 
 investigation

@@ -1,3 +1,5 @@
+
+
 ## §2(1)(b). bail
 release of a person, accused or suspect
 - does not guarantee being set on liberty, rather a temporary release

@@ -1,3 +1,5 @@
+
+
 ## §11. special judicial magistrate
 1. HC may
   - if requested by central government or state government
