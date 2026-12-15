@@ -1,3 +1,9 @@
+Important sections for 12 marks questions
+1. Unit I: 18, (23+24), 25, 32
+2. Unit II: 25, 29, 32, 49, 53, 54, 56
+3. Unit III: 74, 76, 81, 82
+4. Unit IV: 59, 60, 62, 72
+
 incidental/ ancillary: provide support to the main functions/ procedures
 
 strike: concerted refusal to work

@@ -36,3 +36,6 @@ tips:
 3. being is a habit
 
 2056  find . *.pdf -type f -exec chmod -x {} \;
+
+get combined lecture notes
+- rm total_combo.txt; touch total_combo.txt; for i in *.md; do echo "------------------------------------" >> total_combo.txt; echo $i >> total_combo.txt;  echo "------------------------------------" >> total_combo.txt;  cat $i >> total_combo.txt;  echo "==========================================" >> total_combo.txt;  done

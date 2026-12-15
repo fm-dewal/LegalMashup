@@ -1,3 +1,6 @@
+------------------------------------
+01_intro.md
+------------------------------------
 ### types of taxes
 1. direct: on income
     - salary
@@ -115,6 +118,10 @@ redefined boundaries between
 Decline of Westminister Doctrine
 - doctrine allowed for tax payers to arrange affairs solely to minimize tax
 - signalled a stronger stricter judicial approach to aggressive tax avoidance
+==========================================
+------------------------------------
+02_intro.md
+------------------------------------
 important terms
 - tax planning: legal
 - tax avoidance: legal
@@ -204,6 +211,10 @@ direct: salary
   - study management of the household income
 
 4. **Convenience**: to be convenient for tax payers
+==========================================
+------------------------------------
+03_canons.md
+------------------------------------
 #### McDowell v. CIT
 - 1977, 1994
 - decline of Westminister Doctrine
@@ -288,6 +299,10 @@ economy: as per Adam Smith, every tax has to be correct in both manner
 
 convenience: the tax system must be convenient to the tax payer so that the amount deducted at source of the salaries person must be in a convenient manner.
   - eg. TDS
+==========================================
+------------------------------------
+04_canons_bastable.md
+------------------------------------
 - social welfare: policy making
 - welfare of society: execution of policy: duty of the State
 
@@ -326,6 +341,10 @@ cannons of Adam Smith: equality, certainty, economy, convenience
   - therefore, a coordination must be established between different levels of government for the collection of tax
 
 ## Next: definitions
+==========================================
+------------------------------------
+05_definitions.md
+------------------------------------
 ## Definition
 1. Total Income: Apr 01 - Mar 31
 2. Assessee: natural or legal
@@ -388,6 +407,10 @@ seed part of agricultural produce?
 court held that, agricultural income has been defined in @366(1) of the Constitution of India which means that the purpose of relating income tax with the word agriculture income should be used in the same manner as given in Schedule 7 List II Entry 14: sowing of seed and harvest of produce, for exemption of tax on agricultural income.
 
 Crop must originate from seed source. Ready crops not considered.
+==========================================
+------------------------------------
+06_cases_nonAgroincm.md
+------------------------------------
 Types of ITR: homework
 - form 1 to form 7
 
@@ -419,6 +442,10 @@ share of profit: earned by partner from firm engaged in purely agricultural oper
 8. interest on arrears of rent payable in respect of agricultural land
 
 nxt: constitutional provisions
+==========================================
+------------------------------------
+07_consti_provs.md
+------------------------------------
 ## Constitutional Provisions
 - taxation and fundamental rights
     - @13, @14, @27
@@ -492,6 +519,10 @@ The Court decided, the constitutional validity of the provisions of States of Ke
 types of acts/ omissions
 - illegal: punishable by Courts
 - unlawful: against public policy
+==========================================
+------------------------------------
+08_consti_provs.md
+------------------------------------
 ## @19
 court would not intervene and strike-down any taxing statute merely on the ground that the taxes would cause large erosion of profits.
 
@@ -570,6 +601,10 @@ volume 3, page 357
 double taxation
 - foreign income: tax paid in both countries: place of income, native country
 - depends on Treaty between the states concerned
+==========================================
+------------------------------------
+09_consti_provs.md
+------------------------------------
 #### Avinder Singh v. State of Punjab, AIR 1979 SC 321
 it was held that there is nothing in
 - @265 of the Constitution of India which
@@ -637,6 +672,10 @@ no money out of consolidated fund shall be appropriated except in accordance wit
 - ensure appropriate use and for purposes enlisted
 
 @265 - @275
+==========================================
+------------------------------------
+10_consti_provs.md
+------------------------------------
 @266. consolidated funds
 
 @266(2). public accounts
@@ -690,6 +729,10 @@ custody and use of said funds
     - ~~HOMEWORK~~
         - check slabs
 - what is taxable income and how are taxes collected with the 12.75lakh illustration on tax exemption
+==========================================
+------------------------------------
+11_consti_provs.md
+------------------------------------
 multiple slabs applicable on car based on
 - road price
 - engine capacity
@@ -747,6 +790,10 @@ multiple slabs applicable on car based on
 nxt
 - @275 to @281
 - doctrine of immunity
+==========================================
+------------------------------------
+12_consti_provs.md
+------------------------------------
 @279-A. GST Council
 
 @280. Finance Commission
@@ -823,6 +870,10 @@ nxt
 - actions, taken or plans to take
 
 next: doctrine of immunity
+==========================================
+------------------------------------
+13_immunity_doc.md
+------------------------------------
 ## Doctrine of Immunity @285 to @289
 
 ### @285. exemption of union property from state taxation
@@ -880,6 +931,10 @@ SC: coal: union list: parliament is competent to make law
 - immunity not applicable
 
 Court held that Parliament is competent to acquire State property and therefore the coal bearing areas (acquisition and development) Act is valid and Court refused to apply the Doctrine of Immunity as per the provisions of @289
+==========================================
+------------------------------------
+14_resident_status.md
+------------------------------------
 VERY IMPORTANT
 
 ## Residential Status of an Assessee
@@ -957,6 +1012,10 @@ Taxation doctrine
 - colourable legislation
 - public welfare
 - immunity
+==========================================
+------------------------------------
+15_resident_status.md
+------------------------------------
 ## §6. Income Tax Act, 2025: Residential Status of an Assessee
 - Individual: R/OR, NOR, NRI
 - HUF: OR, NOR, NRI
@@ -1037,6 +1096,10 @@ under §6(9) of the IT Act, 2025
   - and controls their affairs
   - outside India
   
+==========================================
+------------------------------------
+16_tax_incidence.md
+------------------------------------
 ## MNC's residential status and tax liabilities in India
 can be topic of assignment
 
@@ -1074,6 +1137,10 @@ on the basis of residential status
 ## next
 §11 of IT Act, 2025
 - income exempt from taxation
+==========================================
+------------------------------------
+17_incm_exempt.md
+------------------------------------
 ### Incomes exempt from taxation and deduction
 - deduction to be studied later
 - taxation exemptions under §11
@@ -1145,6 +1212,10 @@ tax free
 
 Taxed
 1. Paytm UPI gold coins
+==========================================
+------------------------------------
+18_partly_exempt.md
+------------------------------------
 Incomes Partly Exempt from Taxation: IT Act, 2025
 
 1. income of minor child u/ §99
@@ -1197,6 +1268,10 @@ rule applicable: 85 + 15
 | house loan interest | not applicable | ₹2 lakhs |
 
 ## Unit-I done
+==========================================
+------------------------------------
+19_income_salary.md
+------------------------------------
 ## Income from salaries §15 to §19
 
 - Concept of wages and salaries
@@ -1277,6 +1352,10 @@ Types of Payment
       - greater control over employee's finances
 
 nxt: meaning of salaries
+==========================================
+------------------------------------
+20_salary_income.md
+------------------------------------
 ## Income from Salaries: §15 to §19
 - concept of wages and salaries
 - types of payment
@@ -1361,6 +1440,10 @@ perquisites are a gain or profit incidently made from employment in addition to 
 ### §18. allowances
 
 ### §19. deductions
+==========================================
+------------------------------------
+21_perquisites.md
+------------------------------------
 ## perquisites: additional benefits
 attached with position, not to be confused with allowance
 - allowances have compulsory element: HRA, DA, TA
@@ -1435,6 +1518,10 @@ Partly-Taxable Perquisites:
 - latest Finance Act: 50% obligation of employer
 
 next: allowances
+==========================================
+------------------------------------
+22_allowances.md
+------------------------------------
 ## assignment topics
 1. finance commission and its goals
 2. GST laws and GST council
@@ -1549,6 +1636,10 @@ There are 3 types of allowances
 Sep 09, 2026
 - Dr. Bhawna Arora
 - Associate Professor
+==========================================
+------------------------------------
+23_allowances.md
+------------------------------------
 ## Allowances
 ### non taxable
 1. allowances paid to government employees abroad
@@ -1593,6 +1684,10 @@ Death-cum-Retirement gratuity
   - employee is fully exempt from tax (government employee)
 2. employees under payment of gratuity Act
 3. other employees
+==========================================
+------------------------------------
+24_retirement_benefits.md
+------------------------------------
 ## Retirement Benefits
 
 ### Death-cum-Retirement Gratuity
@@ -1696,6 +1791,10 @@ if the amount in hand less than tax, individual may choose to rather pay the amo
   - no for contributions to PPF
   - rest all
   - now taxable: home, education, others
+==========================================
+------------------------------------
+25_house_income.md
+------------------------------------
 ## Income from House Property §20 to §25
 
 §20. basis of charge \
@@ -1779,6 +1878,10 @@ deemed: husband considered deemed
 - because income from house clubbed with salary of husband
 
 ### Basis of Charge
+==========================================
+------------------------------------
+26_basis_charge.md
+------------------------------------
 Basis of Charge
 
 Essentials
@@ -1813,6 +1916,10 @@ government building on lease
 - now, minimum 12 years
 - such person considered deemed owner
 - earlier was 90, but property goes into succession
+==========================================
+------------------------------------
+27_house_income.md
+------------------------------------
 Essentials: income from house property
 
 (2) assess should be owner, registered or deemed
@@ -1865,6 +1972,10 @@ Essentials: income from house property
         - (c) buyer should acquire actual physical possession of that property
 
 ~Homework: Sushma Rani Basant v. CIT, (2007) ITR 145 (Del)
+==========================================
+------------------------------------
+28_house_income.md
+------------------------------------
 ### Essentials of house income
 
 Part Performance
@@ -1938,6 +2049,10 @@ law: if you have one property, living in it
 
 person moves from native place, paying rent
 - can claim exemption based on value so as to lessen double burdening
+==========================================
+------------------------------------
+29_computation_house.md
+------------------------------------
 ## Income Tax Act, 2025
 
 ### 21. determination|computation of annual value of House Property
@@ -2002,6 +2117,10 @@ if use of property: (a, c): getting becomes part of total income
 - property not included in computation
 
 ### next: deduction of joint property ownership
+==========================================
+------------------------------------
+30_house_income.md
+------------------------------------
 ## s23. special provision for arrears of rent and unrealised rent received
 
 1. amount of arrears for rent received from a tenant or the unrealized rent realized subsequently from the tenant
@@ -2044,6 +2163,10 @@ Incomes from
 4. capital gain
 5. other source
     - eg. interest received from bank
+==========================================
+------------------------------------
+31_u3_business_incm.md
+------------------------------------
 Unit III
 - A. income from business or profession
     - what is the concept
@@ -2114,6 +2237,10 @@ the word profession impled preferred attainments in special knowledge which dist
 that is, special knowledege which is to be acquired only after completing such professional degree
 
 eg. registration as an advocate without qualifying AIBE only for 2 years
+==========================================
+------------------------------------
+32_chargeability.md
+------------------------------------
 ## Business Income
 - not from employer
 - not payment received as an employee
@@ -2142,6 +2269,10 @@ Profession
 8. any sum received under a keyman insurance policy including the sum allocated by way of onus on such policy
 9. any fair market value of inventory as on date on which it is converted into or treated as capital asset in the prescribed manner
   - eg. stock purchase and sale: deduction claimed on loss, if any
+==========================================
+------------------------------------
+33_account_method.md
+------------------------------------
 ## Meanings
 vocation: it means that is a person carried any activity not on the basis of ability or knowledge acquired through professional degree or diploma but on account of inborn talent or skill, any income derived therefore shall be considered as professional income under this head.
 
@@ -2209,6 +2340,10 @@ neither allowed nor disallowed
 - computation
     - mehlotra HC
     - girish ahuja
+==========================================
+------------------------------------
+34_deduc_allowd.md
+------------------------------------
 ## Neither specifically allowed nor disallowed Deductions
 ### conditions to classify as under neither specifically allowed or disallowed
 1. the losses should in revenue by nature
@@ -2273,6 +2408,10 @@ Conditions for Depreciation
     - eg. IPR (added on Apr 01, 2021), goodwill
 
 Goodwill: reputation of a brand
+==========================================
+------------------------------------
+35_busi_income.md
+------------------------------------
 ## Income from business or profession
 Income Tax Act, 2025: §22 to §66
 
@@ -2358,6 +2497,10 @@ high international demand
 - retains control over broadcastings
 
 ## next: deductions specifically disallowed
+==========================================
+------------------------------------
+36_deduc_disall.md
+------------------------------------
 ## Deductions specifically disallowed
 (a) depreciation and development rebate
 - government allowed exemptions at the time of purchase
@@ -2419,6 +2562,10 @@ high international demand
 ## next:
 - bad debts
 - other issues
+==========================================
+------------------------------------
+37_bad_debts.md
+------------------------------------
 ## §31. bad debts (earlier §36)
 debtors fail to make payment to their creditors
 
@@ -2467,6 +2614,10 @@ Accounts
 9. Bad debts recovered but disallowed earlier
   - if any bad debt was disallowed earlier by the assessing officer
   - then the amount realised shall not be treated as income as it was already taxed earlier
+==========================================
+------------------------------------
+38_other_issues.md
+------------------------------------
 till here in mid terms
 
 ## Business and Professional Income
@@ -2519,50 +2670,1150 @@ till here in mid terms
       - employment
       - output
   - if company via a treaty: companies considered accordingly
-Day 39 TODO October 06, 2026
-Faculty of Law College Dehradun (LCD) \
-www.uudoon.in \
-Premnagar, Dehradun (Uttarakhand) INDIA-248007 \
-7248477771,0135-2770354 0135-2771461 \
-Syllabus \
-Course :LL.B. (Hons.) \
-Subject :PRINCIPLES OF TAXATION LAW \
-Year/Sem : 5 \
-Branch : null
+==========================================
+------------------------------------
+39_u3-other_sources.md
+------------------------------------
+## Unit 3(c)
 
-| Unit | Sub Unit | Topic |
-| -- | -- | -- |
-| 1 | | Zero Lecture Basic Concepts and Canon of Taxation. , Constitutional Persceptive of Taxation Laws , Definitions: Income, Assesses, Assessment Year, Previous year, Non-Resident, Total Income and Agricultural Income , Residential status of an assesses and scope of total income. Incidences of Income Non Taxable Incomes and General Deductions. |
-| 2 | | Concept of Salary and wages. Chargeability of income from salary (Basic Concept) , Allowances and Perquisites , Profits in lieu of salary - Retirement benefits , Subject matter & essential conditions , Annual value (Computation , Deductions allowed under income from house property |
-| 3 | | Income from Business & Profession: Applicability & subject matter , Deductions allowed and disallowed fro Income from Business and profession , Bad debts under Business and Professsion , Capital Gains: Introduction and Definitions , Short term assets and short term capital gains , Long term assets and long term capital gains , Transfer under capital gains and Transactions not amounting to transfer , Modes of computation & deductions under Capital gains , Income from other sources : Meaning and definition , Subject matter of Income from Other sources , Income from other sources: Computation & deductions , income of other person included in the total income of assessee (clubbing of income) , set off and carry forward of losses |
-| 4 | | Search and seizure procedure provisions , Assessment & its kinds , Appeal, Reference and Revision , Penalties offence and prosecution , Income tax authorities: Powers and Functions. GST: Salient Features |
+Income from other sources
+- §91 to §97 of the Income Tax Act, 2025
+- meaning
+- income included under 'other sources'
+- income chargeable under 'other sources'
+- deductions
+- inadmissible expenditure
+- deemed income
 
-Recommended References
-1. Legal Research Methodology, Dr. S.R. Myneni,(T1)
-2. Legal Education in India- Challenges and Perspectives, Prof. G. Manohar Rao, Prof. K. Shrinivas Rao,(R1)
+income from other source
+- residuary income not categorized under the other four heads
+    - salary
+    - house
+    - capital
+    - business
+- includes
+    - windfall gains
+        - eg. lottery, KBC
+        - no surety of income
+        - not regular
+    - dividends
+        - received when company makes profit
+        - first distributed to preferred and debenture holders
+        - investment in another's business
+    - furnishing charges of a rental building
+    - houses in premises: rental of such
+    - dispensary/ laundry in a hospital
 
+all residuary income which does not specifically fall under any one of the other heads of income is considered as income from other sources.
 
-Here is the extracted syllabus information from the provided course documents:
+as per §91, the following incomes are also included in the head of other incomes
+1. income from subletting
+2. interest on bank deposits and loans
+3. income from royalty
+4. ground rent (eg. parking, tent)
+5. agricultural income from a place outside India
+6. insurance commission
+7. interest on securities issued by foreign government
+8. interest received on securities of a cooperative society
+    - generally in control of government
+    - investment means interest, not dividend [AI_check]
+9. family pension [AI-check]
+    - tax deduction (1/3rd)
+    - on behalf to someone in the family
+10. income from indisclosed sources
 
-## 1. Principles of Taxation Law
+Income Chargeable under Other Sources
+1. dividend
+2. windfall gains
+3. income by way of interest on securities if not chargeable under business income
+4. income from letting of plant, machinery or furniture along with the building
+    - collecting of electricity charges
+    - land lord charges ₹8/unit, pays ₹6/unit
+5. any sum received under a keyman insurance policy including bonus
+==========================================
+------------------------------------
+40_capital_assets.md
+------------------------------------
+## Capital Assets
 
-* **Course Details**: LL.B. (Hons.), Year/Sem: 5, Faculty of Law, College Dehradun, Uttaranchal University.
+§72. mode of computation
+- short-term capital gains (stgc)
+    - full value of consideration
+    - less than 36 months
+    - expenses incurred exclusively in relation to transfer
+    - cost of acquisition
+        - at what price it was acquired
+        - eg. 2 years back
+        - includes depreciation, if any
+    - cost of improvement
+    - deductions and exemptions
 
+- long-term capital gains (ltgc)
+    - full value of consideration
+    - greater than 36 months
+    - expenses incurred fully or partly in relation to transfer
+    - index cost of acquisition
+        - could of zero, as in case of diesel cars in Delhi
+    - index cost of improvement
+    - deductions and exemptions
 
-* **Unit I (Introduction)**: Zero lecture, basic concepts and canons of taxation, direct versus indirect tax, Income Tax Act overview (definitions of income, assessee, assessment year, previous year, tax year, gross income, total income), residential status, agricultural and non-agricultural income, non-taxable income, general deductions, and constitutional perspectives.
+gain as related to asset, realized at the time of sale
 
+expenditures at the time of transfer deducted: affidavits, documents, etc
 
-* **Unit II (Heads of Income-I)**: Income from salaries (concept, chargeability, allowances, perquisites, retirement benefits/profits in lieu of salary), and income from house property (subject matter, conditions, deductions, annual value).
+eg. realization value: 2 lakhs
+- acquisition: 1,10,000
+- expenses - transfer: 10,000
+- improvement: 10,000
+- deduct: 10,000
+- gain: 50,000
 
+## Deductions
+1. reinvested capital gain on transfers of long term residential house property
+    - §§ 82, 85 and 86
+    - within time span of 2 years
+    - sometimes can extend to 3 years
+    - if profits retained beyond 2 years: taxable
+    - [AI] illustration please
+    - Capital Gain arising from sale or transfer of long-term residential house property is exempt from tax up to the extent of reinvestment
+        - purchase of another residential house property within 1 year before or, 2 years after sale
+        - construction of new residential house within 3 years after the sale of house
 
-* **Unit III (Heads of Income-II)**: Profits and gains of business or profession (applicability, deductions allowed/disallowed, bad debts), capital gains (short-term and long-term assets/gains, transfer transactions, computation and deductions), and income from other sources.
+2. reinvested capital gain on transfer of self-cultivated agricultural land
+    - capital gaini as either short of long term arising from the transfer of agricultural land which assessee or his parents have been using for agricultural purposes for a period of at least 2 years immediately preceding the year of transfer is exempt from tax up to the extent of reinvestment in the purchase of agricultural land within a period of 2 years
 
+3. reinvested capital gain on compulsory acquisition of land and building forming part of industrial undertaking
+    - purchase of land or building
+    - capital gain arising from compulsory acquisition of any land or building forming part of an industrial undertaking
+    - the assessee can claim such amount is exempt from tax
+    - if he has been using such land or building for at least 2 years immediately preceding the acquisition and if he reinvest such amount within a period of 3 years
+    - either for the purchase of land
+    - or for construction of purchase of a building
 
-* **Unit IV (Major Provisions)**: Clubbing of income, set-off and carry forward of losses, assessment procedures, search and seizure provisions, authorities' powers and functions, appeals, reference, revision, penalties, offences, prosecution, and salient features of Goods and Services Laws and the CGST Act, 2017.
+4. long term capital gain invested in specified bond, debentures, shares of a public limited company or units of mutual fund
+    - capital gain shall be exempt if the investment in the specified
+    - within six months from the date of transfer
 
+5. long-term capital gains invested in specific assets notified by the CBDT
+    - central board for direct taxes: apex body
+    - capital gains arising from the transfer of long-term assets shall be exempted
+    - up to the extent of investment in any assets notified by the CBDT
+    - within six months from the date of transfer
 
-* **Recommended References**: *Legal Research Methodology* by Dr. S.R. Myneni; *Legal Education in India - Challenges and Perspectives* by Prof. G. Manohar Rao and Prof. K. Shrinivas Rao.
+6. capital gain not to be charged on investment in certain bons
+    - (i) long term capital assets is transferred by an assessee during the relevant previous year
+    - (ii) within six months from the date of transfer assessee should invest in long-term specified assets
+        - eg. NABARD or NHAI bonds or so on
+    - (iii) if the cost of specified asset is not less than the capital gain
+        - the whole amount shall be exempted
+    - (iv) if the specified assets are transferred within 3 years from the date of their acquisitions
+        - amount of capital gain arising from such transfer will not be charged to tax
+==========================================
+------------------------------------
+41_capital_deductions.md
+------------------------------------
+## Deductions
+7. Capital Gain on transfer of certain listed securities or unit not to be charged in certain cases
+    - where capital gain arises from the transfer of long term capital asset, being listed securities or units and the assessee has within a period of 6 months after the date of transfer can claim exemption up to the extent of investment
 
+8. Capital Gain not to be charged on investment in the units of a specified fund
+    - where capital gain arises from the transfer of long-term capital assets
+    - an assessee has at any time within a period of six months
+    - invested the whole or part of capital gain
+    - such assets shall be exempted from tax
 
+9. long term capital gains reinvested in the purchase of residential house property
+    - capital gain arising from sale or transfer of a long term capital asset in the purchase or construction of residential house
+    - will be exempt from tax within a period of three years
+
+10. reinvestment of capital gains arising from shifting industrial undertaking from urban areas to non-urban areas
+    - if project started 1 year prior and till 3 years after
+    - amount invested can be claimed as exemption
+    - from date of transfer
+==========================================
+------------------------------------
+42_assessment.md
+------------------------------------
+Assessment and it's kinds: Unit IV
+- meaning
+- kinds of assessment
+    - self assessment
+    - summary assessment
+    - scruitny assessment
+    - best judgment assessment
+    - re-assessment
+
+it is the process of collecting and reviewing the information filed by assessee in their ITR. Therefore, an income tax assessment would happen subsequent to the filing of an ITR done by ITO/ Assessing Officers - evidences submitted at time of filing
+
+1st chance to recheck by assessee: self-assessment
+
+summary: by assessing officer, corrections to be done, incorrect/missing evidence
+
+scruitny: bifurcate the default, not finished after notice of self-assessment
+
+best-judgment: by assessing officer, no appeal lies to such, as per the officer's best opinion
+
+re-assessment: income-escaping assessment, wherein income was hidden, case of tax evasion, no time limit, even if ITR was filed 20 years ago
+
+### Self-Assessment
+where tax is payable on the basis of any return required to be furnished after taking into account
+1. amount of tax if any if already paid under any provisions
+2. any tax deducted or collected at source
+3. any relief of tax or deduction of tax claiomed under double taxation.
+4. any tax credit claimed to be set-off in accordance with the provisions.
+5. The assesseee shall be liable to pay such tax together with interest and fee payable under any provisions of the act.
+
+If the payment made by the assessee falls short of his actual liability the payment shall be adjusted towards interest payable and the balance amount shall be adjusted towards tax payable.
+
+After a regular assessment/ self-assessment if made any amount paid shall be deemed to have been paid towards regular assessment.
+
+Failure to pay tax and interest shall result in the assessee being treated as an 'assessee-in-default'
+
+### Summary Assessment
+where a return has been made and if any tax or interest is found due on the basis of such return after adjustment of any TDS or advance payment, an intimation shall be sent to the assessee specifying the sum so payable and such intimation shall be deemed to be a 'notice of demand'
+
+made by the assessing officer upon cross-check and unpaid amounts
+
+### Scruitny Assessment
+It is the assessment of return filed by an assessee by giving him an opportunity to substantiate the declared income and expense along with the claims of deduction, losses, exemtptions, etc in return with the help of evidence and it is managed by the committee.
+
+The Assessing Officer gets an opportunity to conduct an inquiry and aim to check whether the income shown in the return is correct or not.
+==========================================
+------------------------------------
+43_assessments_kinds.md
+------------------------------------
+Topics
+1. clubbing of incomes
+2. set-off and carry-forward
+3. appeal, revision, reference
+4. GST
+5. IT Authorities
+
+PDF sections on offences, penalties
+
+### Assessment Kinds
+8. Best Judgment Analysis
+- (i) the assessing officer (AO) after considering all the relevant material gathered by him is under an obligation to make an assessment of the total income to the best of his judgment under the following cases
+    - (a) if the person fails to make a return and does not make a revise return
+    - (b) if any persons fails to comply with the terms of notice or the directions requiring him to get his account audited
+    - (c) if any person after having filed a return failed to comply with the terms of notice which require him to produce document or evidence with his presence
+    - (d) if AO is not satisfied with the correctness or completeness of the accounts or an assessee regularly changes his method of computing for income or losses
+    - then AO shall give best judgment in such case
+    - methods of computing/accounting: cash, accrual, mercantile
+- (ii) the provisions for best judgment are mandatory in nature
+- (iii) it can only be made after giving assessee the opportunity of being heard followed by the issuance of notice
+- (iv) an assessment shall be completed within 2 years from the end of the relevant assessment year
+- (v) an assessee has the right to file an appeal or make an application for revision
+- (vi) a refund cannot be granted under best judgment assessment
+
+9. Reassessment/ Income Escaping Assessment
+- If assessing officer has reason to believe reassessment or income escaping
+- that income chargeable to tax has been escaped from assessment in any assessment year, then he has power to reassess or re-compute the income or turn-over which has escaped from assessment.
+==========================================
+------------------------------------
+44_it_authorities.md
+------------------------------------
+### IT Authorities and their Powers
+
+#### Hierarchy of IT Authorities
+
+Appointed by Central Government
+- CBDT: Central Board of Direct Taxes
+- Principal Director General or Principal Chief Conservator
+- Director General or Chief Commissioner
+- Principal Director or Principal Commissioner
+- Director or Commissioner
+- Additional Director or Additional Commissioner
+- Joint Director or Joint Commissioner
+- Deputy Director or Deputy Commissioner
+- Assistant Director or Assistant Commissioner
+
+Appointed by rank above Director|Commissioner
+- Income Tax Officers
+- Tax Recovery Officers
+- Income Tax Inspectors
+
+Central Government may appoint such person, regulating the conditions of service for persons in public services and posts.
+
+The CBDT \
+The Central Government may authorize the CBDT, director general or Commissioner to appoint IT authorities below the rank of Assistant Commissioner
+
+#### Powers: General Powers of IT Authorities
+1. power of authorities regarding discovery and production of evidence under §246 and present to Commissioner or Inquiry Committee in proceedings conducted
+
+2. search and seizure §247 (done on friday, was absent, Take help from AI to complete this! please help)
+
+3. Presumptions: circumstances based evidence obtained assumed to be related
+    - eg. assumption of benami document
+    - it may be drawn in regard to book of accounts or other documents or valuable articles or things found in the possession oor control of any person
+    - assumed to be in account of assessee
+
+4. manner of utilisation for the assets seized §259
+    - (i) assets retained shall be adjusted towards the existing liability and the amount of liability determine on completion of re-assessment for all the relevant assessment of previous year
+    - (ii) if assets other than money are retained, such assets may be sold by the authority
+    - (iii) the assets which remain after the liability discharge shall be returned or paid to the person (make it realize) from whose custody the asset was seized.
+        - Central Government shall pay simple interest at the rate of 6% per annum on the excess amount retained from the date of auction immediately following the expiry of the period (six months) from the date of order.
+        - note: commissioner bound to pass order within 60 days from date of seizure
+
+5. power to call any person for information under §252 for production of documents
+
+6. power to conduct survey under §253
+    - society, circle, partners, corporates, company
+    - door-to-door survey under §254
+    - within close circuit: neighbors, relatives, friends
+    - generally if income hiding, black money: suspicion: earned/ transfer
+    - in preparation to raid
+
+7. power to inspect register of companies §255
+    - indoor management: does not apply to IT authorities
+    - indoor management: AoA, MOA
+        - internal persons can only check account statements
+        - to secure company information
+    - constructive notice
+        - allowed for RTI to gather information upon notice
+
+8. proceedings before IT authorities to be judicial §257
+    - any proceeding before IT Authority shall be deemed to be a judicial proceeding within the meaning of §257(1)
+    - for BNS provisions as follows: 229, 233, 267
+    - and status of IT Authorities to be presumed as the status of Civil Court as per §257(2)
+    - further as per §229 (BNS): IT Authorities have power to give punishment for false evidence
+        - BNS§267: intentionally insult or interrupt the judicial proceedings of any public servant
+        - BNS§233: use of evidence known to be false
+
+### Next: powers: CBDT, Authorities, General Powers
+==========================================
+------------------------------------
+45_cbdt.md
+------------------------------------
+### Powers of CBDT and Composition
+
+#### Composition
+1. chariman (ex-officio special secretary to Government of India)
+2. six members
+    - (a) Member of Income Tax Department
+    - (b) Member of Legislative and Computerization
+    - (c) Member of Revenue
+    - (d) Member of Personnel and Vigilance
+    - (e) Member of Investigation
+    - (f) Member (audit and judicial)
+
+#### Powers
+1. declaration of any association as a company whether incorporated or not
+    - companies: registration certificate, commencement certificate
+2. to declare to be a company in which public are substantially interested if it is a company having no share capital
+3. to direct the income derived from the property held under trust shall not be included in the total income of a person
+4. to notify in the official gazette to keep and maintain such books of account or other documents by carrying every person under their profession
+5. to issue instructions and orders to other IT authorities
+6. to determine the jurisdiction of various authorities
+7. to transfer the case from one IT officer to another IT officer
+8. to direct the person deducting any sum in accordance with the provision within the prescribed time
+9. to forward the certificate for recovery of tax in pursuance of agreements with foreign companies
+    - to tax recovery officer especially for foreign income
+10. to issue any order, instructions and directions to other IT Authorities from time-to-time for proper administration of the Act
+11. to prescribe educational qualifications of any person to qualify authorized representation
+12. to condone for sufficient reason in any delay for obtaining approval
+13. to give consent to the notice proposed to be issued by the IT Officer for re-assessment after the end of 8 years
+
+## Next:
+general powers: IT Officers, Commissioners
+==========================================
+------------------------------------
+46_powers_commr_othr.md
+------------------------------------
+### General Powers of Commissioner
+1. power regarding discovery and production of evidence
+2. power to call for information
+3. power to sell-off returns against tax liability
+4. power to dispose-off appeal
+5. power to impose penalty
+
+### Powers of IT Offier/ Tax Recovery Officer
+1. to impose additional income tax on the undistributed income of the company
+    - eg. undisclosed
+2. application for retained assets for assessments
+3. power to conduct survey
+4. power to inspect register of companies
+5. power to impose penalties
+6. power to access income which is escaped from assessment
+    - income escaping/ reassessment
+    - permission from CBDT if older than 8 years
+7. to grant refunds and to demand advanced payment of tax
+
+### Powers of Other Authorities
+Principal Director General, Director General or Director, Chief Commissioner, ...
+
+1. to appoint IT Authorities (inspector, officer) below the rank of Assistant Commissioner
+2. to give instructions to their subordinates
+3. to conduct inquiry or investigate in case of concealment of income or its disclosure
+    - fraud: active concealment of fact
+4. to conduct search and seizure
+5. transfer case from one assessing officer subordinate to them to other officer
+6. to demand any books of accounts for verification
+
+## Next: Clubbing of income
+==========================================
+------------------------------------
+47_income_clubbing.md
+------------------------------------
+### Clubbing of Income §96 to §100
+
+1. concept and reason for clubbing of income
+2. §96. when income transferred without asset
+3. §97 revocable transfer and its exceptions
+4. §98. deemed to be revocable transfer
+5. §99. transfer of assets in favour of spouse, son's wife, minor child and HUF
+6. §100. levy and collection of taxes
+
+income transferred
+- to save from income tax slabs
+- such transfer and no reverse transfer
+    - clubbed and included as part of income of such transferor
+- eg. wife: PAN, accounts: periodic transfer, payments
+    - no job, business
+    - amount above a certain limit
+    - assumed income of
+        - sleeping partner
+        - minor: then probably okay to transfer for tax avoidance
+    - else taxable to earning member
+
+Concept: clubbing of income means an income of any person is clubbed or included in the total income of the tax payer while computing his tax liability
+
+Reason: tax payers often attempted to reduce their income tax liability by transferring their incomes and assets to their family members in such way that most of the income fall under the taxable amount
+- therefore clubbing of income is done to ensure taxation under such practices
+
+§96. when income transferred alone without taxing of asset, then such income is to be considered as income of transferor
+
+§97. revocable transfer: all income arising to any person by virtue of revocable transfer of asset shall be included in the total income of the transferor and taxed accordingly.
+    - eg. benami transactions: revocable
+    - Exceptions
+        - (i) if transfer is by way of trust which is not revocable during the lifetime of the beneficiary
+        - (ii) if it is not revocable during the lifetime of the transferee
+        - (iii) if transfer is made prior to April 01, 1962
+            - is not revocable for a period exceeding six years, then not considered as revocable
+        - IT Act, 1961 enforced on March 1962: tenure counted after
+
+§98. a transfer is deemed to be revocable if it contains any provision for the retransfer of the income or assets to the transferor or it gives the transferor a right to re-assume power over the income or asset.
+==========================================
+------------------------------------
+48_s99_income_clubbing.md
+------------------------------------
+### §99. transfer of assets in favour of spouse, son's wife, minor child and HUF
+1. remuneration of Spouse
+    - (i) while computing total income of any individual, there shall be included all such income arising directly or indirectly to the spouse in the following circumstances
+        - (a) where salary commission, fees or any other form of remuneration from a concern in which such individual has substantial interest
+        - (b) where arrest is transferred to the spouse without adequate consideration
+            - year 2026: case of income evasion in case of Jalsa property gift by Amitabh Bachhan in-lieu of payment of the move Satte-par-Satta
+        - (c) where remuneration is solely attributable to the application of technical, professional knowledge or experience such income cannot be clubbed.
+        - (d) where both husband and wife have substantial interest in a concern (company, firm, business) and both are in receipt of income by way of salary, such income will be included in the total income of any spouse whose total income including such income is greater than the other.
+        - (e) an individual shall be deemed to have substantial interest in a concern if
+            - (i) where concern is a company and he by himself, along with other relatives, holds equity shares carrying not less than 20% voting power
+                - case of Solomon v. Solomon
+                    - not a public company, rather sole proprietor
+                    - held 94% shares, rest given to family members
+                    - minimum requirement of public company fulfilled: 7 members
+            - (ii) in other cases, where 20% voting power is not applicable
+                1. if assets are transferred without marriage
+                2. if assets are transferred for adequate consideration
+                3. if assets are transferred in connection with an agreement to live apart
+                4. if assets are transferred when transferee is not the spouse of the transferror
+                    - date of accrual income: both cash and credit
+        - (f) if property is transferred by the Karta of the HUF, gifting co-parcenary property
+        - (g) if property is acquired by spouse out of pin money
+            - pin money: excess amount saved by house makers
+
+2. income from asset transferred to son's wife
+    - (i) in computing total income, all such income arising directly or indirectly to the son's wife from assets transferred other than for adequate consideration by that individual
+    - (ii) while computing total income of any individual, there shall be included all such income to any person or Association of Persons from assets transferred other than adequate consideration for the benefit of spouse or son's wife
+        - i.e. benefits arising from such property included in the income
+    - (iii) where assets are transferred, are invested by the transferee
+        - (a) in any business, proportionate income arising to the transferee attributable to the investment
+        - (b) in the nature of capital contribution in the firm
+==========================================
+------------------------------------
+49_s99_income_clubbing.md
+------------------------------------
+### §99. transfer of assets in favour of spouse, son's wife, minor, HUF
+3. income from assets transferred to a person for the benefit of the spouse
+    - where an asset is transferred without adequate consideration to a person or Association of Persons for the immediate or deferred benefits of his or her spouse
+    - income arising from such transfer will be included in the total income of the transferor (son's wife or spouse: transferee)
+
+4. income from assets transferred to a person for the benefits of son's wife transferred without adequate consideration
+    - benefit of son's wife
+    - income part of transferor
+
+5. income of minor child
+    - (i) in the computing total income of an individual, all such income accrued or arises to his minor child shall be included in the computation
+    - (ii) income shall not be clubbed if it arises or accrued to a minor child on account of any
+        - (a) manual work done by him
+        - (b) activity involved in the application of his skill, talent or specialized knowledge and experience
+        - (c) if he is suffering from any disability of the nature, the income of such child shall not be included in the case of parent but shall be assessed as the income of child
+    - (iii) income of the minor will be included in the income of that parent whose total income is greater after clubbing of his or her income from the other parent
+    - (iv) in case of an assessee in whose total income, minor's income is to be clubbed, exemption is given up to ₹1500 in respect of each minor child
+    - (v) child in relation to an individual includes a step-child and an adopted child
+
+6. income of HUF (Hindu Undivided Family)
+    - (i) where a member of HUF has converted or transferred self-acquired property for inadequate consideration into joint family, income arising therefrom is taxable as the income of the transferor
+    - (ii) if the converted property is subsequently partitioned amongst the members of the family, the income derived from such converted property as is received by the spouse of the transferor will be taxable as the income of the transferee
+
+### §100. levy and collection of taxes
+wherever clubbing of income is done, the person in whose hands the income arises shall be liable on the surface of a 'notice of demand' by the assessing officer to pay that portion of tax imposed on the assessment which is attributable to the clubbed income.
+==========================================
+------------------------------------
+50_set-off_carry-forward.md
+------------------------------------
+### Set-off and Carry-forward of Losses §108 to §121
+
+set-off
+- inter-source adjustment §108
+- inter-head adjustment §109
+
+Carry forward of loosed (generally 3 years)
+- carry-forward and set-off of losses from House Property §110 (8 years)
+- loss under 'profit and gains' of business or profession §112 (3 to 8 years)
+
+adjusting losses
+- carry-forward and set-off losses and depreciation under amalgamation and demerger [§116 to §118]
+- losses in speculation business §113
+- losses under Capital Gain §111
+- carry-forward and set-off losses in specified business §114
+- other provisions and special provisions
+
+#### set-off
+- outstanding, excess
+- balance, credit
+
+inter-source adjustment
+- where the net result of computation for any assessment year in respect of any source of income falling under any head is a loss, the assessee shall be entitled to have the amount of such loss set-off against his income from any other sources under the same head
+
+§109. where net result of computation under any head of income in respect of any accounting year is a loss, the assessee shall be entitled to set-off such loss against his income for that assessment year under any other head of income
+
+#### Carry-forward of losses
+- §71-A. repealed
+- §110. house property
+    - where assessee incur any loss under income from house property and such loss is not fully adjusted in the same assessment year then the balance loss shall be allowed to be carried-forward and set-off in subsequent years subject to a limit of eight assessment years against income from house property
+- §112. in case of unabsorbed loss other than speculation loss
+    - the assessee is entitled to carry-forward and set-off such losses in the subsequent years subject to the following conditions
+    - (i) the unabsorbed business loss carried-forward can be set-off only against income under the head 'profit and gain of business or profession'
+    - (ii) such loss can be carried-forward up to the limit of eight assessment years from the end of the year in which the loss is computed first
+    - (iii) in order to carry-forward loss from a business, such business should be continued even during the year in which the loss is sought to be set-off
+    - (iv) unabsorbed depreciation carried-forward will be set-off only after setting off of the brought forward loss
+
+Nomenclatures
+- b/d: brought down
+- c/d: carried down
+- b/f: brought forward
+
+eg. car: ₹10 lakhs
+- per annum depreciation: ₹50 thousand
+- sale after five years: ₹5 lakhs
+- total depreciation over five years: ₹2.5 lakhs
+- unabsorbed losses related to depreciation: ₹10 lakhs minus ₹5 lakhs minus ₹2.5 lakhs
+    - i.e. ₹2.5 lakhs
+==========================================
+------------------------------------
+51_so_cf_losses.md
+------------------------------------
+### Special Provisions: Set-off and Carry-forward
+
+#### §115. losses from purchasing and maintaining race horses
+- somehow related to speculation losses
+
+set-off rule is only applicable against the income from the same nature and if any loss arise then it will be carried forward for up to four tax years
+
+#### §119
+
+(1) where a change has occurred in the constitution of a firm, the loss attributable to the share of a retired or deceased partner remaining unabsorbed shall not be allowed to be carried-forward by the firm
+
+(3) in case of a company in which public are not substantially interested, the unabsorbed business loss relating to any assessment year can be carried forward and set off against the income in a subsequent assessment year
+
+#### §121
+no loss which has not been determined in pursuance of a return filed in accordance with the provision of filing ITR (in case of loss adjustment) shall be carried forward as per the provision of demerger and amalgamation of a company
+==========================================
+------------------------------------
+52_appeal.md
+------------------------------------
+## Appeal
+
+- Right of Appeal
+- Appellate Hierarchy
+- Appeal to Commissioner §356, §357
+- Appealable Orders §362
+- Appeal to Tribunal §362, §364
+- Appeal to High Court §365
+- Appeal to Supreme Court §367
+
+appeal: neither on facts nor addition of facts
+
+tribunal: has power to accept new/ arisen facts if relevant to the matter
+
+appeal is a complaint to a superior Court of an inferior injustice done by an inferior Court. The party complaining must have a right to appeal given expressly under an enactment and not impliedly
+
+Exceptions
+1. whereby a competent enactment such Right of Appeal  is taken away expressly
+
+2. where when the Court in which appeal lay at the time of the commencement of suit, stands abolished
+
+Appellate Authority
+1. taxpayer or assessing officer
+    - to Joint Commissioner (90 days)
+        - to Commissioner (90 days)
+
+2. Commissioner to Tribunal (2 months)
+
+3. Tribunal to High Court to Supreme Court
+
+### Appeal to Commissioner
+§356. Joint Commissioner
+
+§357. Commissioner
+
+First appeal against the order of the assessing officer lies with the commissioner and aggrieved party may appeal any of the following orders of assessing officer to the Commissioner
+1. an order where assessee denies the liability assessed under scrutiny assessment and best judgment assessment
+    - and where he objects to the amount of income or amount of tax or the status under which he is assessed
+
+2. an intimation where assessee objects to the making of adjustments
+
+3. an order of assessment or reassessment (income-escaping) upon permission from Commissioner
+
+4. an order where assessee is treated as an agent of NRI
+
+5. an order relating to succession of business otherwise on death
+
+6. an order relating to refund
+
+7. an order regarding assessment after partition of HUF
+
+### Appealable Orders
+1. order making any rectifications
+
+2. orders imposing penalty
+
+3. order passes by an assessing officer in respect of search for books of accounts or other valuable documents
+
+4. any other passes by the commissioner
+
+### Appeal to Tribunal
+(a) Composition of Tribunal
+    - the tribunal constituted by the Central Government and functions under the Ministry of Law
+    - it consists of two classes of members
+        - (i) Judicial Member
+        - (ii) Accountant
+    - a judicial member shall be a person who has for at least 10 years held judicial officer in the territory of India or who has been a member of Indian Legal Services and held a post of grade II of that service or any equivalent or higher post for at least three years or who has been an advocate for at least ten years
+    - an account shall be a person having 10 years of experience in the practice of accountancy as Chartered Accountant or as a registered accountant under any other law
+
+#### Procedure of Appeal to Tribunal
+1. the powers and functions of the Tribunal may be exercised by benches constituted by the President of the Appellate Tribunal
+
+2. a bench shall consist of 1 judicial member and 1 accountant member
+
+3. the President or any other member if authorized by Central Government may sit single for the disposition of matter
+
+4. if the members of bench differ in opinion the point shall be decided according to the opinion of majority, but if the members are divided equally, such point shall be referred to the President
+
+5. the tribunal shall regulate its own procedure for discharging its function
+
+6. tribunal shall have all powers vested with IT Authorities
+
+7. Central Government may be notification make any scheme for the disposition of appeal
+
+8. Central Government may be notification issue direction that any of the provisions of this Act shall not apply or apply with such exceptions, modifications and alterations
+==========================================
+------------------------------------
+53_appeal_revision.md
+------------------------------------
+### Appeal
+
+#### §365. appeal to High Court
+1. an appeal shall lie to the High Court from every order passes in a plea by the Appellate Tribunal if the High Court is satisfied that the case involves a substantial portion of law. Appeal may be filed by chief commissioner or commissioner or by an assessee against the order passed by the tribunal.
+
+2. in an appeal, the memorandum of appeal shall precisely state the substantial portion and shall be filed within 120 days of the date in which order is communicated
+    - memorandum of appeal: which question of law substantially challenged
+
+3. The High Court may determine any issue which has not been determined by tribunal or has wrongly been determined by the Tribunal or reason of a decision for such question of law, the aggrieved party is of opinion has not been justly remedied or relieved
+
+4. High Court may on petition make for the execution of the order of Supreme Court in respect of any cost awarded thereby, transmit the order for execution to any subordinate Court to the High Court
+
+#### §367. appeal to Supreme Court
+1. the aggrieved party can appeal to the Supreme Court against the judgment delivered by the High Court provided the High Court certifies the case fit for appeal to Supreme Court.
+    - If High Court refuses to certify a case to be fir for appeal to the Supreme Court, party may plead under §136 by special leave petition against the High Court's decision
+
+CIT v. Krishna & Sons, 1968 (70) ITR 733 SC
+- The jurisdiction of the Supreme Court sitting in appeal over the judgment of High Court is advisory
+- the SC only records it's opinion on questions which are referred and not on questions which could have been referred but have not been referred
+- if new facts arise
+    - allowed in Tribunal
+    - not allowed in appeal
+- Supreme Court can only address questions as by the High Court in Certificate of Fitness
+
+### Revision §377, §378
+
+#### §377. revision of orders pre-judicial to the interest of revenue
+(1) commissioner may call for and examine the proceedings if he things that any order passed by the assessing officer is not correct so far as it is pre-judicial to the interest of the revenue
+    - todo: check for a 2018 case where in ~4 crores cash and 18 crores in jewellery was recovered from a home: case of undisclosed income
+
+(2) record includes all records relating to any proceeding available at the time of examination of the file by CIT
+
+(3) order passed by the assessing officer has been the subject matter of any appeal and it cannot be revised by the commissioner
+
+(4) no order shall be made after the expiry of two financial years
+
+(5) an order in revision may be passed at any time in the case of an order which has been passed in consequence of to give effect to any finding or direction contained in an order of the tribunal, High Court or Supreme Court
+
+#### §378. revision in favour of assessee
+(1) an assessee can file appeal against an order passed by an assessing officer to commissioner
+    - and alternatively he can prefer an application for revising any oder passed by assessing officer
+
+(2) the principal commissioner or commissioner can take action only on an order passed by it's subordinate authority
+
+(3) following order cannot be revised by Principal Commissioner
+    - (a) if order is appealable to Tribunal
+    - (b) if an appeal is pending before commissioner
+    - (c) where order has been made subject of an appeal to the commissioner of the tribunal
+        - revisional power comes to an end
+    - (d) commissioner shall not, on his own motion (suo-moto)
+        - revise any order if the order has been passed more than one year ago
+    - (e) commissioner has power to condone the delay if he is satisfied that there is sufficient reason for such delay
+    - (f) the assessee cannot claim right of revision in respect of an earlier year on the basis of a finding of the tribunal for a subsequent year
+==========================================
+------------------------------------
+54_gst.md
+------------------------------------
+### GST
+
+Historical Background
+- passed in 2016
+- 1 July 2017 enforced
+
+Legal Framework
+- Constitutional Provisions
+    - @269-A: GST
+    - @279-A: GST Council
+- Legislative Frameworks
+    - CGST
+    - SGST
+    - IGST
+    - UGST
+
+Salient Features of CGST Act, 2017
+
+Exclusion of Crude Oil, Petroleum, Natural Gas, Diesel and Aviation Fuel
+
+Need
+1. GST: Uniformity of tax: domestically and internationally
+2. earlier: VAT, Service Tax, Service Charge
+    - variations amongst the 28 States and 9 Union Territories
+3. regulate inflation rates within the Country
+
+GST: mostly on packed goods
+- not on loose goods, eg. veggies, lentils, grains (basic amenities)
+
+Salient Features
+1. Dual-GST Structure
+    - both centre and state can impose taxes on a common commodity
+2. Taxable event on supply
+    - taxes are only applicable when there is a sale or supply of any commodity
+    - it replaces the old taxing system
+3. Destination-based consumption
+    - GST revenue accrued to the state where goods or services finally consumed
+4. Input-Tax Credit
+    - businesses can offset the tax paid on business inputs against the tax payable on outputs
+    - generally refund or set-off
+5. Streamlines Tax slabs
+    - AI: please provide the most up to date GST tax slabs
+6. GST Council @279-A
+    - decisions related to GST
+    - recommends Central Government
+    - responsible for all implementations
+7. Threshold exemption and compensation scheme
+    - small businesses with an annual aggregate turnover below
+        - 40 lakhs (for goods)
+        - 20 lakhs (for services)
+        - are exempt from taxes
+    - whereas, businesses less than 20 lakhs (for goods) and 40 lakhs (for services)
+        - are exempt from GST Registration
+8. Digital Compliance
+    - all transactions
+    - either sale or purchase of any goods or services are to be recorded on digital platforms
+9. Items exempt from GST
+    - alcohol for human consumption is outside from GST
+    - and five goods: crude oil, petroleum, natural gas, diesel, aviation fueld
+    - are temporarily excluded until GST Council recommends their inclusion
+==========================================
+------------------------------------
+55_GST_exclusions.md
+------------------------------------
+### GST: reasons for exclusion
+1. crude oil
+2. aviation fuel
+3. diesel
+4. natural gas
+5. petroleum
+
+1. heavy dependence on revenue
+    - few taxes are a primary revenue source for both Centre and State Governments
+    - The Central Government collects substantial excise duty
+    - while, the State Government collects sales tax
+
+2. massive rate gap: %age changes
+    - combined, central and State taxes on petrol and diesel frequently exceed 50%-80% of base price
+    - but if we compare them to GST tax slabs, the highest tax slab stands up to 40%
+
+3. State Fiscal Autonomy
+    - After GST, most of the State indirect taxes are clubbed along with GST
+    - But, taxes on alcohol, petrol, etc
+    - remain the most important commodity where States retain the independent power to set tax rates and raise quick funds during budget deficits or in case of emergencies
+        - eg. Delhi liquor taxes increase 4 times during CoVid to raise State funds
+    - ability to control demand of State Government
+
+4. Price v/s Fixed Duty
+    - global crude oil prices fluctuate daily under current system
+    - same also for precious metals
+    - prices directly related to global prices
+        - rather than government fixed
+    - government: per litre duty to cushion revenue when oil prices fall
+    - avoiding reduction of government revenue as not collected by percentage
+    - cutting excise duty to shield consumers when global prices spike
+    - eg. 2026 Iran-USA war
+
+5. Lack of consent in GST Council
+    - CBDT, Commissioner, Joint Commissioner
+    - Chairman: Finance Minister
+    - Members: State and Union representatives
+    - no conciliation: State does not wish to loose autonomy: maintain sovereignty
+    - including petrol: it requires 3/4th majority vote in GST Council as every State relies heavily on fuel funds
+    - and States constantly oppose bringing it under the umbrella of GST
+    - one of the most important five sources of revenue
+    - State does not wish to submit it as such to the Centre
+==========================================
+------------------------------------
+note_midterms.md
+------------------------------------
+### Unit I: Introduction & General Concepts
+
+#### 1. Key Statutory Definitions
+* **Assessee [Section 2(11)]**: An assessee is any person by whom tax or any other sum of money is payable under the Act. It includes every individual in respect of whom proceedings have been initiated for assessing income, loss, or refund, as well as persons deemed to be an assessee or an assessee in default.
+* **Income [Section 2(49)]**: Income is defined broadly to include profits and gains, dividends, voluntary contributions received by non-profit organizations or educational institutions, perquisites, profits in lieu of salary, special allowances, capital gains, insurance business profits, winnings from lotteries or games, Keyman insurance receipts, fair market value of inventory converted into capital assets, and government subsidies or grants.
+* **Person [Section 2(77)]**: The term includes an individual, a Hindu Undivided Family (HUF), a company, a firm, an Association of Persons (AOP) or Body of Individuals (BOI), a local authority, and every artificial juridical person.
+* **Agricultural Income [Section 2(5)]**: Encompasses any rent or revenue derived from land situated in India used for agricultural purposes; income derived from such land by agriculture or processing/sale by a cultivator to render the produce market-fit; income from farm buildings in the immediate vicinity; and income derived from saplings or seedlings grown in a nursery.
+* **Tax Year [Section 3]**: Defined as the 12-month period of the financial year commencing on the 1st day of April. For a newly set up business, profession, or new source of income, the tax year begins on the date of setup/origin and ends on the subsequent 31st of March.
+* **Gross Total Income [Section 122(10)] & Total Income [Section 2(108), Section 5]**: Gross total income represents total income before making deductions under Chapter VIII. Total income is the aggregate income computed in accordance with the Act.
+
+#### 2. Basis & Scope of Charge
+* **Charge of Income-Tax [Section 4]**: Income-tax is charged for any tax year at the rate or rates enacted by Central Act on the total income of every person.
+* **Scope of Total Income [Section 5]**: For a **resident**, total income includes all income derived from whatever source that is received or deemed received in India, accrues or arises (or is deemed to accrue or arise) in India, or accrues/arises outside India. For a **non-resident**, total income is restricted to income received, deemed received, accrued, or arising in India.
+* **Residential Status [Section 6]**: Governs whether a person is classified as a resident, not ordinarily resident, or non-resident in India for tax purposes.
+
+#### 3. Incomes Exempt / Excluded from Total Income
+* **Exempt Incomes [Section 11 & Schedules II–VIII]**: Incomes enumerated under Schedules II, III, IV, V, VI, VII, and VIII (such as agricultural income, specified partner profit shares, local authority incomes, and approved funds) do not form part of total income, subject to statutory conditions.
+
+#### 4. General Deductions
+* **Deduction Framework [Chapter VIII, Section 123 & Schedule XV]**: An individual or HUF is allowed a deduction up to ₹1,50,000 for aggregate payments towards life insurance premiums, provident fund contributions, deferred annuities, and other approved savings schemes listed in Schedule XV.
 
 ---
+
+### Unit II: Heads of Income – I (Salaries & House Property)
+
+All income for the computation of total income is classified under five heads:
+1. **Salaries**
+2. **Income from house property**
+3. **Profits and gains of business or profession**
+4. **Capital gains**
+5. **Income from other sources**
+
+#### 1. Income from Salaries [Sections 15–19]
+* **Chargeability [Section 15]**: Salary is taxable on a due or receipt basis, whichever is earlier, paid or allowed by an employer or former employer.
+* **Definition of Salary [Section 16]**: Includes wages, annuity, pension, gratuity, fees, commission, perquisites, profits in lieu of salary, advance salary, leave encashment, and annual accretions to a recognized provident fund.
+* **Perquisites [Section 17]**: Includes the value of rent-free or concessional accommodation provided by the employer, any benefit/amenity granted free or at concessional rates, employer-paid obligations, life assurance or annuity premiums, and medical treatment expenditures beyond prescribed limits.
+* **Profits in Lieu of Salary [Section 18]**: Includes compensation due/received regarding termination or modification of employment terms, or sums received under a Keyman insurance policy.
+* **Deductions & Exemptions [Section 19]**:
+  * **Tax on Employment [Section 19(1)]**: Professional tax paid under Article 276(2) of the Constitution is deductible.
+  * **Retirement Benefits [Section 19 Table]**: Statutory deductions/exemptions apply to death-cum-retirement gratuity, commuted pension, retrenchment compensation, voluntary retirement scheme payments, and leave encashment.
+
+#### 2. Income from House Property [Sections 20–25]
+* **Chargeability [Section 20]**: The annual value of property consisting of buildings or lands appurtenant thereto owned by the assessee is chargeable under this head, provided it is not occupied by the owner for their own business or profession.
+* **Determination of Annual Value [Section 21]**: Annual value is determined as the higher of reasonable expected let-out rent or actual rent received/receivable. It is adjusted for vacancy and reduced by municipal taxes actually paid by the owner during the tax year. For up to two self-occupied residential houses, the annual value is taken as **nil**.
+* **Deductions Allowed [Section 22]**:
+  * **Standard Deduction [Section 22(1)(a)]**: A flat deduction of 30% of the annual value.
+  * **Interest on Borrowed Capital [Section 22(1)(b)]**: Interest payable on capital borrowed for acquiring, constructing, repairing, or reconstructing the property. For self-occupied properties, interest deduction is capped at ₹2,00,000.
+* **Arrears of Rent & Unrealized Rent [Section 23]**: Taxable in the year of receipt after allowing a 30% standard deduction.
+* **Co-Owners & Deemed Owners [Sections 24–25]**: Co-owners with definite shares are assessed individually. Deemed ownership applies to transfers to a spouse/minor child without adequate consideration, holders of impartible estates, or long-term lessees (12+ years).
+
+---
+
+### Unit III: Heads of Income – II (Profits & Gains of Business or Profession)
+
+#### 1. Scope & Chargeability [Section 26]
+Incomes chargeable under PGBP include:
+* Profits and gains of any business or profession carried on at any time during the tax year.
+* Compensation for termination or modification of management or agency contracts.
+* Income of trade or professional associations from specific member services.
+* Export incentives (sale of import licenses, cash assistance, duty drawback).
+* Non-compete fees and fees received for not sharing technical know-how or patents.
+* Sums received under Keyman insurance policies and FMV of inventory converted into capital assets.
+
+#### 2. Computation & Allowable Deductions [Sections 27–34]
+Income is computed under Sections 28 to 60:
+* **Rent, Rates, Taxes, Repairs & Insurance [Section 28]**: Deductions allowed for premises, plant, machinery, and furniture used for business (restricted proportionately if used partly for non-business purposes).
+* **Employee Welfare [Section 29]**: Contributions to recognized provident funds, approved superannuation funds, approved gratuity funds, and notified pension schemes (up to 14% of salary).
+* **Bad Debts & Provisions [Section 31]**: Bad debts written off as irrecoverable are deductible if previously included in income or related to a money-lending business. Scheduled banks and financial institutions are allowed bad debt provisions up to 8.5% / 5% of total income.
+* **Bonus, Commission & Interest [Section 32]**: Bonus or commission paid to employees and interest on capital borrowed for business (excluding interest capitalised prior to putting the asset to use).
+* **Depreciation [Section 33]**: Allowed on blocks of tangible assets (buildings, machinery, plant, furniture) and intangible assets (know-how, patents, copyrights, trademarks, licenses, franchises — excluding goodwill). Additional depreciation of 20% is available for new manufacturing machinery/plant.
+* **General Revenue Expenditure [Section 34]**: Any expenditure laid out wholly and exclusively for the business or profession (not being capital or personal expenses) is deductible.
+
+#### 3. Amounts Disallowed / Not Deductible [Sections 35–36]
+* **Disallowances [Section 35]**: Income tax paid; non-working partner remuneration; partner remuneration/interest exceeding partnership deed terms or statutory limits (e.g., interest capped at 12% simple interest p.a.).
+* **Excessive & Cash Payments [Section 36]**: Payments to related/specified persons deemed excessive by the Assessing Officer are disallowed. Cash payments exceeding ₹10,000 in a single day (other than specified banking/online modes) are fully disallowed.
+
+#### 4. Actual Payment Basis & Presumptive Taxation [Sections 37 & 58]
+* **Deduction on Actual Payment [Section 37]**: Taxes, duties, employer welfare contributions, and leave encashment liabilities are allowed as deductions only in the tax year in which they are actually paid.
+* **Presumptive Taxation [Section 58]**: Resident small businesses/professions can offer income on a presumptive basis (e.g., 6%/8% of turnover or fixed sums for goods transport carriages) without maintaining detailed books.
+
+---
+
+### Gaps in Current Sources & Web Research Proposal
+
+
+### **Key themes I noticed:**
+1. **Canons of Taxation & Tax Structure**: Adam Smith's four core canons (Equity, Certainty, Convenience, Economy) alongside modern principles (adequacy, elasticity, diversity) and the fundamental economic distinction between direct tax incidence (un-shiftable) and indirect tax incidence (shiftable to consumers).
+2. **Constitutional Basis of Indian Taxation**: Article 265 (mandatory statutory authority for any tax levy/collection), Article 246 read with Entry 82 of Union List I (Parliament's exclusive power over non-agricultural income tax), Entry 46 of State List II (State power over agricultural tax), and constitutional boundaries under Articles 14, 19(1)(g), 276, and 289.
+3. **Landmark Judicial Precedents**:
+   * **Definition of Income**: *CIT v. Shaw Wallace & Co.* (income as fruit from a tree / crop from a field) and *Navinchandra Mafatlal v. CIT* (interpreting 'Income' in Entry 82 as a term of the broadest constitutional connotation).
+   * **Agricultural Income Test**: *CIT v. Raja Benoy Kumar Sahas Roy* (establishing the mandatory distinction between basic operations on land involving human skill/labor vs. subsequent operations or spontaneous wild growth).
+   * **Constitutional Constraints**: *Kunnathat Thathunni Moopil Nair v. State of Kerala* (holding that taxing statutes are subject to Article 14 equality tests).
+
+📥 The full research report is included as the first source in the import card below — import it to add the comprehensive notes directly into your notebook.
+
+### Source Verification of `total_combo.md`
+
+`total_combo.md` consists of raw class lecture notes from Law College Dehradun (LCD). A thorough cross-verification against statutory sources and judicial precedents reveals:
+
+* **What is Correct & Accurate**:
+  * **Syllabus & Core Topics**: Accurately outlines Units I, II, and III requirements (Definitions, Canons, Direct vs. Indirect, Salaries, House Property, and PGBP).
+  * **Constitutional Articles & Doctrines**: Correctly states Article 265 (No tax except by authority of law), Article 245/246 (Legislative competence), Article 14 (Equality/proportionality), Article 19(1)(g) (Freedom of trade/occupation), Article 27 (Secularism), Article 276 (Professional Tax), and Articles 285–289 (Doctrine of Immunity of State/Union properties).
+  * **Landmark Rulings & Statutory Rules**: Correctly captures key case ratios such as *McDowell v. CIT* (Tax planning vs. evasion), *Devi Das v. State of Punjab* (No delegation without statutory authorization), *State of West Bengal v. Union of India* (State immunity does not override Parliamentary power under List I), *CIT v. National Newsprint Paper Mill* (Incidental letting of property as business income), and *TA Qureshi v. CIT* (No deduction for illegal stock losses).
+
+* **Key Discrepancies & Caution Points for Your Exam**:
+  * **Dual Section Numbering (Income-tax Act 1961 vs. Income-tax Act 2025)**: The notes mix section numbers from the traditional *Income-tax Act, 1961* and the *Income-tax Act, 2025*. For example:
+    * *Assessee*: Section 2(7) in ITA 1961 vs. Section 2(11) in ITA 2025.
+    * *Agricultural Income*: Section 2(1)(a) in ITA 1961 vs. Section 2(5) in ITA 2025.
+    * *Total Income / Income*: Section 2(24)/Section 5 in ITA 1961 vs. Section 2(49)/Section 2(108) in ITA 2025.
+    * *Salaries, House Property & PGBP*: Sections 15–17, 22–27, 28–44 under ITA 1961 vs. Sections 15–19, 20–25, 26–36 under ITA 2025.
+    * *Exam Tip*: Stick primarily to the section scheme specified by your professor or mention both for completeness.
+  * **Informal Slabs & Calculation Notes**: The notes include rough class illustrations regarding tax slabs (e.g. ₹12 lakh / ₹12.75 lakh rebate limits under the New Tax Regime). For statutory answers, state the exact statutory chargeability under Section 4 and Schedule / Finance Act provisions.
+
+---
+
+### Mid-Term LLB Examination Notes
+
+---
+
+### **UNIT I: Introduction, Canons, Definitions & Constitutional Perspectives**
+
+#### 1. Meaning, Purpose & Evolution of Taxation
+* **Definition**: Tax is a compulsory financial contribution imposed by the sovereign authority on citizens' income, property, or transactions, without any direct quid pro quo (direct individual service).
+* **Historical Origins**: Sir James Wilson introduced the first formal Income Tax Act in India in 1860 to recoup government losses from the 1857 Revolt.
+* **Purpose**: Resource allocation, income redistribution via progressive tax slabs, public infrastructure funding, and debt management.
+
+#### 2. Canons of Taxation
+##### A. Adam Smith's Four Classical Canons (*Wealth of Nations*, 1776)
+1. **Canon of Equality / Equity**: Taxpayers should contribute in proportion to their ability to pay (proportional/progressive taxation).
+2. **Canon of Certainty**: The tax liability, time, mode, and place of payment must be clear, non-arbitrary, and predictable.
+3. **Canon of Convenience**: Tax must be collected at the time and in the manner most convenient to the taxpayer (e.g., TDS at source).
+4. **Canon of Economy**: The administrative cost of tax collection should be minimal relative to the revenue raised.
+
+##### B. Bastable's Modern Canons
+* **Elasticity & Flexibility**: Revenue expands/contracts automatically with economic growth or changing emergency needs.
+* **Productivity / Fiscal Adequacy**: Yields sufficient funds to cover state expenditure.
+* **Diversity**: Maintaining a balanced mix of direct and indirect taxes to prevent over-reliance on a single source.
+* **Simplicity & Neutrality**: Simple compliance procedures that avoid distorting market choices.
+* **Expediency**: Evaluates tax policies against social, economic, and political realities (e.g., 100% exemption for agricultural income).
+
+#### 3. Direct vs. Indirect Tax
+| Parameter | Direct Tax (Personal/Corporate Income Tax) | Indirect Tax (GST, Customs Duty) |
+| :--- | :--- | :--- |
+| **Incidence & Impact** | Fall on the same person (cannot be shifted). | Fall on different persons (shifted to the consumer). |
+| **Assessment Basis** | Assessed on earned income, profits, or net wealth. | Assessed on consumption, sales, and services. |
+| **Nature** | Progressive (higher income = higher rate). | Regressive if uniform; balanced by taxing luxury goods higher. |
+| **Regulating Authority**| Central Board of Direct Taxes (CBDT). | Central Board of Indirect Taxes and Customs (CBIC). |
+
+#### 4. Key Statutory Definitions [ITA 1961 / ITA 2025]
+* **Assessee [Section 2(7) / 2(11)]**: Any person by whom tax or any other sum (interest, penalty) is payable, including deemed assessees and assessees in default.
+* **Person [Section 2(31) / 2(77)]**: Includes an Individual, HUF, Company, Firm, AOP, BOI, Local Authority, and Artificial Juridical Person.
+* **Income [Section 2(24) / 2(49)]**: Defined broadly to include profits, gains, dividends, voluntary contributions to charities, perquisites, capital gains, winnings from lotteries, and subsidies.
+* **Tax Year / Previous Year & Assessment Year [Section 3]**: Income earned in the Previous Year (12 months from April 1 to March 31) is assessed to tax in the subsequent Assessment Year.
+* **Agricultural Income [Section 2(1)(a) / 2(5)]**: Any rent/revenue derived from land situated in India used for agricultural purposes, income from agricultural operations, and farm buildings.
+* **Gross Total Income vs. Total Income [Section 5 & Chapter VIII]**: Total income computed under all 5 heads prior to Chapter VIII deductions is Gross Total Income; Total Income is the net taxable amount.
+
+#### 5. Constitutional Perspectives on Taxation
+* **Article 265 (Authority of Law)**: *"No tax shall be levied or collected except by authority of law"*. Requires a valid Act of Parliament/State Legislature; executive orders or circulars cannot impose tax.
+* **Article 246 & Seventh Schedule (Legislative Competence)**:
+  * **List I (Union List)**: Entry 82 (*Taxes on income other than agricultural income*), Entry 83 (*Customs duties*), Entry 85 (*Corporation Tax*).
+  * **List II (State List)**: Entry 46 (*Taxes on agricultural income*), Entry 49 (*Land & building taxes*), Entry 60 (*Professional Tax*).
+* **Article 14 (Equality Before Law)**: Taxing statutes must pass the test of reasonable classification.
+* **Article 19(1)(g)**: Tax laws must not impose unreasonable restrictions that destroy a lawful business or trade.
+* **Article 27**: Tax proceeds from public funds cannot be compelled for promoting any specific religion.
+* **Article 276**: State/local authority tax on professions or trades is capped at ₹2,500 per annum per person.
+* **Articles 285–289 (Doctrine of Immunity)**: Property/income of the Union is exempt from State tax (Art 285); Property/income of a State is exempt from Union tax (Art 289).
+
+#### ASCII Diagram 1: Constitutional Distribution of Taxing Powers
+```
+                     CONSTITUTION OF INDIA (ARTICLE 246)
+                                     │
+                   ┌─────────────────┴─────────────────┐
+                   │                                   │
+          SEVENTH SCHEDULE                    SEVENTH SCHEDULE
+           LIST I (UNION)                      LIST II (STATE)
+                   │                                   │
+      ┌────────────┼────────────┐                      │
+      │            │            │                      │
+   ENTRY 82     ENTRY 83     ENTRY 85               ENTRY 46
+  Taxes on      Customs    Corporation             Taxes on
+  Non-Agri       Duties        Tax                Agricultural
+   Income                                            Income
+```
+
+#### Key Case Laws (Unit I)
+1. ***Navinchandra Mafatlal v. CIT* (AIR 1955 SC 58)**: Held that "Income" in Entry 82 of List I is a term of the widest constitutional amplitude and includes capital gains.
+2. ***CIT v. Shaw Wallace & Co.* (1932 59 IA 206 PC)**: Defined income metaphorically as fruit from a tree or crop from a field, coming in with regularity from a definite source.
+3. ***CIT v. Raja Benoy Kumar Sahas Roy* (1957 32 ITR 466 SC)**: Laid down the **Basic vs. Subsequent Operations Test** for agricultural income. Basic operations (tilling, sowing, planting requiring human skill on the soil) are mandatory; subsequent operations alone (weeding, pruning, guarding) on spontaneous wild growth do not constitute agriculture.
+4. ***Kunnathat Thathunni Moopil Nair v. State of Kerala* (AIR 1961 SC 552)**: Held that taxing statutes are subject to Article 14 judicial review. A flat land tax imposed without regard to land productivity was struck down.
+5. ***McDowell & Co. v. CTO* (1985 154 ITR 148 SC)**: Marked the decline of the Westminster doctrine; drew clear legal boundaries between **Legitimate Tax Planning** (legal), **Tax Avoidance** (using colorable devices/loopholes), and **Tax Evasion** (illegal concealment).
+6. ***Devi Das v. State of Punjab* (1967 SCR 357)**: Held that no tax can be levied or regulated by subordinate legislation unless specifically authorized by the parent statute.
+7. ***State of West Bengal v. Union of India* (AIR 1963 SC 1241)**: Held that Parliamentary power under List I to acquire coal-bearing lands overrides State immunity under Article 289.
+8. ***Western India Theatre v. Cantonment Board* (AIR 1959 SC 582)**: Flat rate tax imposed on cinemas regardless of seating capacity/earnings violates Article 14 equality principles.
+
+---
+
+### **UNIT II: Heads of Income – I (Salaries & House Property)**
+
+Income is classified under **5 Heads of Income**:
+1. Salaries
+2. Income from House Property
+3. Profits and Gains of Business or Profession (PGBP)
+4. Capital Gains
+5. Income from Other Sources
+
+---
+
+### PART A: INCOME FROM SALARIES [Sections 15–19]
+
+#### 1. Chargeability [Section 15]
+Taxable on a **due or receipt basis**, whichever is earlier, provided an **employer-employee relationship** exists.
+
+#### 2. Components of Salary [Section 16 / Section 17]
+* **Wages & Basic Salary**: Fixed monthly remuneration.
+* **Allowances**: Fixed quantities of money granted regularly:
+  * *Fully Taxable*: Dearness Allowance (DA), City Compensatory Allowance (CCA), Overtime Allowance.
+  * *Partly Exempt*: House Rent Allowance (HRA) (exempt up to least of actual HRA, rent paid minus 10% of salary, or 40%/50% of salary).
+  * *Fully Exempt*: Allowances to High Court / Supreme Court judges, sumptuary allowances, and allowances paid to government servants serving abroad.
+* **Perquisites [Section 17(2)]**: Benefits attached to an office in addition to salary (e.g., rent-free accommodation, company car, concessional loans).
+* **Profits in Lieu of Salary [Section 17(3)]**: Compensation for termination/modification of employment, or receipts from Keyman Insurance.
+
+#### 3. Standard Deductions from Salary [Section 19]
+* Professional Tax paid under Article 276(2).
+* Statutory exemptions on retirement benefits: Gratuity, Commuted Pension, Encashment of Earned Leave, and Voluntary Retirement Scheme (VRS) payments.
+
+---
+
+### PART B: INCOME FROM HOUSE PROPERTY [Sections 20–25]
+
+#### 1. Chargeability & Essentials [Section 20]
+1. Property must consist of **buildings or lands appurtenant thereto**.
+2. Assessee must be the **owner** or **deemed owner**.
+3. Property must not be occupied by the owner for their own business or profession.
+
+#### 2. Computation of Annual Value [Section 21]
+* **Gross Annual Value (GAV)**: Higher of Reasonable Expected Rent (Municipal Value / Fair Rent capped by Standard Rent) or Actual Rent Received/Receivable.
+* **Net Annual Value (NAV)**: GAV minus Municipal Taxes actually paid by the owner during the tax year.
+* **Self-Occupied Property**: Annual Value for up to two self-occupied residential houses is taken as **Nil**.
+
+#### 3. Statutory Deductions Allowed [Section 22]
+* **Standard Deduction [Section 22(1)(a)]**: Flat **30% of Net Annual Value** (NAV).
+* **Interest on Borrowed Capital [Section 22(1)(b)]**: Deductible for acquiring, constructing, repairing, or reconstructing the property (capped at ₹2,00,000 for self-occupied property).
+
+#### 4. Deemed Ownership [Section 25]
+Persons deemed as legal owners:
+1. Individual transferring property to spouse or minor child without adequate consideration (except transfer under an agreement to live apart).
+2. Holder of an impartible estate.
+3. Member of a Co-operative Building Society / Company allotted a flat.
+4. Person holding physical possession under Part Performance (Section 53A of Transfer of Property Act).
+5. Lessee holding long-term lease of 12 years or more.
+
+#### ASCII Diagram 2: Computation of Net Annual Value (House Property)
+```
+  [ Municipal Value ]  vs  [ Fair Rent ] ──► Higher Amount
+                                                   │
+  [ Higher Amount ]  vs  [ Standard Rent ] ──────► Expected Rent
+                                                   │
+  [ Expected Rent ]  vs  [ Actual Rent ] ────────► Gross Annual Value (GAV)
+                                                   │
+                             Less: Municipal Taxes Paid by Owner
+                                                   │
+                                         Net Annual Value (NAV)
+                                                   │
+                          ┌────────────────────────┴────────────────────────┐
+                          │                                                 │
+            Less: Standard Deduction (30%)                     Less: Interest on Borrowed
+                   [Section 22(1)(a)]                             Capital [Section 22(1)(b)]
+```
+
+#### Key Case Laws (Unit II)
+1. ***Sushma Rani Basant v. CIT* ((2007) Del)**: Held that property acquired under a long-term hire-purchase / government development scheme constitutes long-term holding for tax purposes based on continuous possession.
+2. ***CIT v. National Newsprint Paper Mill* (1978 114 ITR 388 MP)**: Letting out property to post offices, banks, or police stations near a factory is incidental to core business operations; rental receipts are assessable as business income, not house property income.
+
+---
+
+### **UNIT III: Heads of Income – II (Profits & Gains of Business or Profession - PGBP)**
+
+#### 1. Scope & Chargeability [Section 26]
+Incomes chargeable under PGBP include:
+* Profits and gains of any business, profession, or vocation carried on during the tax year.
+* Compensation received for termination or modification of management/agency contracts.
+* Export incentives (sale of import licenses, cash assistance, duty drawback).
+* Remuneration, interest, or bonus received by a partner from a firm.
+* Non-compete fees and Keyman Insurance policy receipts.
+* Fair Market Value (FMV) of inventory converted into a capital asset.
+
+#### 2. Method of Accounting [Section 276 / ITA 1961 Section 145]
+Income under PGBP must be computed using either the **Cash System** (receipt/payment basis) or **Mercantile System** (accrual/due basis) regularly employed by the assessee. The Assessing Officer may perform a **Best Judgment Assessment** if books are incomplete or unsatisfactory.
+
+#### 3. Allowable Deductions [Sections 28–34]
+* **Premises, Plant & Machinery Expenses**: Rent, rates, taxes, repairs, and insurance.
+* **Depreciation [Section 33]**: Allowed on tangible assets (buildings, machinery, plant, furniture) and intangible assets (patents, copyrights, trademarks, licenses — excluding goodwill).
+* **Employee Welfare**: Employer contributions to recognized provident funds, superannuation funds, and gratuity funds (if paid within due dates).
+* **Bad Debts [Section 31]**: Deductible if written off as irrecoverable in the accounts and previously included in income.
+* **General Business Expenditure [Section 34]**: Revenue expenditure laid out wholly and exclusively for business/profession (non-capital, non-personal).
+
+#### 4. Express Disallowances [Sections 35–36]
+* **Illegal Business Losses**: Expenses or losses from unlawful activities or illegal stock seizures cannot be set off (*TA Qureshi v. CIT*).
+* **Excessive Payments to Related Persons**: Disallowed if non-arm's length or unreasonable.
+* **Cash Payments Exceeding ₹10,000**: Fully disallowed if paid in cash in a single day (must be paid via banking channels/online transfer).
+* **Statutory Liabilities under Section 37 / ITA 1961 Section 43B**: Taxes, duties, employer welfare contributions, and leave encashment are allowed **only upon actual payment** on or before the return filing due date.
+
+#### ASCII Diagram 3: PGBP Expense Deductibility Decision Tree
+```
+                         EXPENSE INCURRED IN BUSINESS
+                                       │
+                      Is it Capital or Personal in nature?
+                                ┌──────┴──────┐
+                              YES             NO
+                               │              │
+                           DISALLOWED     Is it for Illegal Purpose?
+                          (Depreciation        ┌──────┴──────┐
+                            allowed)          YES            NO
+                                               │             │
+                                           DISALLOWED    Is Cash Payment > ₹10,000?
+                                                          ┌──┴──┐
+                                                         YES    NO
+                                                          │     │
+                                                      DISALLOWED ALLOWABLE U/S 34
+```
+
+#### Key Case Laws (Unit III)
+1. ***TA Qureshi v. CIT* ((2006) SC)**: Loss incurred due to search and seizure of illegal drug stocks cannot be claimed as a business loss.
+2. ***Shiv Narayan Karmendra Narayan v. CIT* ((2005) All)**: Losses occurring due to employee embezzlement during regular business operations are incidental revenue losses and allowable as deductions.
+
+---
+
+Good luck with your mid-term LLB examination tomorrow!
+==========================================
