@@ -28,7 +28,6 @@
 #### 2. Statutory Deductions & Allowances
 > **Section 37(1), Income-tax Act, 1961 [Section 34, Income-tax Act, 2025] (General Revenue Expenditure)**:
 > *"Any expenditure (not being expenditure of the nature described in sections 30 to 36 and not being in the nature of capital expenditure or personal expenses of the assessee), laid out or expended wholly and exclusively for the purposes of the business or profession shall be allowed in computing the income chargeable under the head 'Profits and gains of business or profession'."*
-
 * **Rent, Rates, Taxes, Repairs and Insurance [Sections 30 & 31, ITA 1961 / Section 28, ITA 2025]**: Rent, municipal taxes, and current repairs in respect of premises used for the business or profession.
 * **Depreciation [Section 32, ITA 1961 / Section 33, ITA 2025]**:
   * Allowed on **Block of Assets** consisting of:
@@ -91,20 +90,20 @@
 ---
 
 #### 3. Statutory Computation Mechanism
-> **Section 48, Income-tax Act, 1961**:
+> **Section 72, Income-tax Act, 2025 || Section 48, Income-tax Act, 1961**:
 > *"The income chargeable under the head 'Capital gains' shall be computed, by deducting from the full value of the consideration received or accruing as a result of the transfer of the capital asset the following amounts, namely:—*
 > *(i) expenditure incurred wholly and exclusively in connection with such transfer;*
 > *(ii) the cost of acquisition of the asset and the cost of any improvement thereto:"*
 >
 > **Formula**:
-> $$	ext{Capital Gain} = 	ext{Full Value of Consideration} - \left( 	ext{Transfer Expenses} + 	ext{Indexed Cost of Acquisition} + 	ext{Indexed Cost of Improvement} ight)$$
+> $$	ext{Capital Gain} = 	ext{Full Value of Consideration} - \left( 	ext{Transfer Expenses} + 	ext{Indexed Cost of Acquisition} + 	ext{Indexed Cost of Improvement} \right)$$
 
 ---
 
 #### 4. Major Statutory Exemptions
-* **Section 54**: Capital gain on transfer of a long-term residential house exempt if invested in acquiring or constructing another residential house in India within 1 year before or 2 years after transfer (or constructed within 3 years).
-* **Section 54EC**: Capital gain exempt if invested within 6 months in notified long-term specified bonds (National Highways Authority of India or Rural Electrification Corporation bonds), capped at **₹50 Lakh**.
-* **Section 54F**: Capital gain on transfer of any long-term capital asset (other than a residential house) exempt if net consideration is invested in a residential house, provided the assessee does not own more than one residential house on the date of transfer.
+* **Section 82. Profit on sale of property used for residence.**: Capital gain on transfer of a long-term residential house exempt if invested in acquiring or constructing another residential house in India within 1 year before or 2 years after transfer (or constructed within 3 years).
+* **§85. Capital gains not to be charged on investment in certain bonds.**: Capital gain exempt if invested within 6 months in notified long-term specified bonds (National Highways Authority of India or Rural Electrification Corporation bonds), capped at **₹50 Lakh**.
+* **Section 86. Capital gains on transfer of certain capital assets not to be charged in case of investment in residential house**: Capital gain on transfer of any long-term capital asset (other than a residential house) exempt if net consideration is invested in a residential house, provided the assessee does not own more than one residential house on the date of transfer.
 
 ---
 
@@ -114,7 +113,7 @@
 * **Bench / Coram**: **3-Judge Bench** (P.N. Bhagwati, V.D. Tulzapurkar, and R.S. Pathak, JJ.)
 * **Legal Ratio**: Where the cost of acquisition of a capital asset (such as self-generated goodwill) is inherently indeterminable and cannot be conceived, the computation clause under Section 48 fails, and consequently, the charging provision under Section 45 cannot be applied.
 * **Verbatim Judgment Extract**:
-  > *"The charging section and the computation provisions together constitute an integrated code. When there is a case to which the computation provisions cannot apply at all, it is evident that such a case was never intended to fall within the charging section... Goodwill denotes the benefit arising from connection and reputation... None of its elements, enable the thought of its cost to be impelled. It is impossible to contemplate any cost of acquisition in the case of self-generated goodwill... All transactions of transfer of capital assets where the cost of acquisition is incapable of being determined are outside the scope of Section 45."*
+  > *"The charging section and the computation provisions together constitute an integrated code. When there is a case to which the computation provisions cannot apply at all, it is evident that such a case was never intended to fall within the charging section... Goodwill denotes the benefit arising from connection and reputation... None of its elements, enable the thought of its cost to be impelled. It is impossible to contemplate any cost of acquisition in the case of self-generated goodwill... All transactions of transfer of capital assets where the cost of acquisition is incapable of being determined are outside the scope of Section 1961:45::2025:67."*
 
 ##### **2. Vodafone International Holdings B.V. v. Union of India, (2012) 6 SCC 613**
 * **Bench / Coram**: **3-Judge Bench** (S.H. Kapadia, C.J.I., K.S. Radhakrishnan, and Swatanter Kumar, JJ.)
@@ -126,18 +125,18 @@
 * **Bench / Coram**: **5-Judge Constitution Bench** (M.C. Mahajan, C.J., S.R. Das, N.H. Bhagwati, B. Jagannadhadas, and T.L. Venkatarama Ayyar, JJ.)
 * **Legal Ratio**: The word "Income" in Entry 82 of List I of the Seventh Schedule to the Constitution must be given the widest legal amplitude and includes capital gains realized on the transfer of capital assets.
 * **Verbatim Judgment Extract**:
-  > *"The cardinal rule of interpretation, however, is that words should be read in their ordinary, natural and grammatical meaning subject to this rider that in construing a constitution, the widest possible construction according to the ordinary meaning must be given to the words used... 'Income' is a expression of the widest constitutional connotation. It includes capital gains resulting from the disposal of capital assets."*
+  > *"The cardinal rule of interpretation, however, is that words should be read in their ordinary, natural and grammatical meaning subject to this rider that in construing a constitution, the widest possible construction according to the ordinary meaning must be given to the words used... 'Income' is an expression of the widest constitutional connotation. It includes capital gains resulting from the disposal of capital assets."*
 
 ---
 
 ### PART C: INCOME FROM OTHER SOURCES
-**[Sections 91–95, Income-tax Act, 2025 / Sections 56–59, Income-tax Act, 1961]**
+**[Sections 92–95, Income-tax Act, 2025 / Sections 56–59, Income-tax Act, 1961]**
 
 #### 1. Statutory Chargeability — Bare Act Wording
-> **Section 56(1), Income-tax Act, 1961 [Section 91, Income-tax Act, 2025]**:
+> **Section 56(1), Income-tax Act, 1961 [Section 92, Income-tax Act, 2025]**:
 > *"Income of every kind which is not to be excluded from the total income under this Act shall be chargeable to income-tax under the head 'Income from other sources', if it is not chargeable to income-tax under any of the heads specified in section 14, items A to E."*
 
-#### 2. Specific Chargeable Incomes [Section 56(2)]
+#### 2. Specific Chargeable Incomes [Section 92(2)]
 1. Dividends received from foreign or domestic companies.
 2. Keyman insurance policy receipts (if not taxable under Salary or PGBP).
 3. Winnings from lotteries, crossword puzzles, races, card games, or online gaming.
