@@ -1,4 +1,4 @@
-# WIP_LegalMashup
+# LegalMashup
 Experimental study notes for LLB degree
 
 All mistakes (of law or facts) herein are unintentional. \
